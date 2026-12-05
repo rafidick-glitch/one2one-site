@@ -111,3 +111,7 @@ for c, g, n, e, d, col, st, sx, back in LANGS:
         f'<p class="note">{html.escape(T["note"])}</p><div class="foot"><a class="btn" href="index.html">{html.escape(T["back"])}</a></div></main>\n</body>\n</html>\n'
     open(f"{OUT}/{c}.html", "w", encoding="utf-8").write(p)
 print("built", len(LANGS) + 1, "pages")
+
+# Keep live values: mark legal numbers so they are pulled from the admin values table.
+import subprocess, sys
+subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "mark_values.py")], check=True, stdout=subprocess.DEVNULL)

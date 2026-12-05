@@ -6,11 +6,17 @@ ROOT = os.path.join(os.path.dirname(__file__), "..", "public")
 MAP = [
   ("**/Step6c.html", [("710", "permit_fee_nursing+dependency_assessment_fee"), ("370", "permit_fee_nursing"), ("340", "dependency_assessment_fee")]),
   ("**/Step4c.html", [("248", "care_hour_value")]),
+  ("caregivers/*.html", [("150%", "weekly_rest_pay_rate"), ("25%", "deduction_total_cap"), ("12.5%", "pension_replacement_total_rate"),
+                         ("6.5%", "pension_employer_component_rate"), ("6%", "severance_employer_component"), ("1.5", "sick_accrual_monthly"),
+                         ("90", "sick_balance_cap"), ("16", "vacation_days_gross_years_1_5")]),
   ("D4.html", [("1,943", "special_services_50"), ("4,501", "special_services_112"), ("7,181", "special_services_188"), ("9,126", "special_services_235")]),
 ]
 def mark_text(text, lit, key):
-    pat = re.compile(r"(?<![\d.,\w>])" + re.escape(lit) + r"(?![\d\w]|[.,]\d)")
-    return pat.sub(f'<span data-v="{key}">{lit}</span>', text)
+    """lit may end with '%' (only numbers followed by %) and may contain '.' (matches . or , as decimal mark)."""
+    pct = lit.endswith("%"); core = lit.rstrip("%")
+    p = re.escape(core).replace(r"\.", "[.,]")
+    pat = re.compile(r"(?<![\d.,\w>])(" + p + r")(?![\d]|[.,]\d)" + (r"(?=\s?%)" if pct else r"(?!\w)"))
+    return pat.sub(lambda m: f'<span data-v="{key}">{m.group(1)}</span>', text)
 def process(path, pairs):
     s = open(path, encoding="utf-8").read(); orig = s
     head, body = s.split("<body", 1) if "<body" in s else ("", s)
