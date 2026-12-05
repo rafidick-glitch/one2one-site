@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONE2ONE CARE</title>
+<link rel="icon" href="../images/e8cc6ba02cc492b90515a26d2b77f12d.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800&amp;display=swap">
+<style>
+html,body{margin:0;height:100%}
+body{font-family:'Heebo',system-ui,sans-serif;direction:rtl;background:#15294B;color:#FFFFFF}
+.page{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+
+/* photo area: takes all the height left above the small blue band */
+.ph{position:relative;flex:1 1 auto;min-height:420px;overflow:hidden;background:#15294B}
+.slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;opacity:0;transition:opacity 1.2s ease}
+.slide.on{opacity:1}
+.slide.sq{overflow:hidden}
+.slide.sq img{position:absolute;inset:0;width:100%;height:100%}
+.slide.sq .bg{object-fit:cover;filter:blur(28px) brightness(.8);transform:scale(1.15)}
+.slide.sq .fg{object-fit:contain}
+.shade{position:absolute;top:0;left:0;right:0;height:90px;background:linear-gradient(180deg,rgba(21,41,75,.65),rgba(21,41,75,0))}
+
+header.hh{position:absolute;top:0;left:0;right:0;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px 32px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px;letter-spacing:.5px}
+.logo img{height:40px;width:auto;display:block}
+nav.lang{display:flex;flex-wrap:wrap;gap:6px;font-size:13px}
+nav.lang a{padding:3px 10px;border-radius:999px;border:1.5px solid rgba(255,255,255,.75);color:#FFFFFF;text-decoration:none;background:rgba(21,41,75,.25)}
+nav.lang a.cur{background:#FFFFFF;color:#15294B;font-weight:700;border-color:#FFFFFF}
+
+.dots{position:absolute;bottom:14px;left:0;right:0;display:flex;gap:12px;justify-content:center}
+.dot{width:13px;height:13px;border-radius:50%;border:2px solid #FFFFFF;padding:0;cursor:pointer;background:transparent;box-shadow:0 0 4px rgba(0,0,0,.4)}
+.dot.on{background:#FFFFFF}
+.dot:focus-visible{outline:3px solid #FFFFFF;outline-offset:3px}
+
+/* small blue band */
+.hb{flex:0 0 auto;align-content:center;padding:14px 32px 16px;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:center;text-align:center}
+.hb h1{margin:0;font-size:32px;line-height:1.2;font-weight:800;width:100%}
+.hb p{margin:0;font-size:19px;color:#E3F3FE}
+a.btn{display:inline-block;background:#058B11;color:#FFFFFF;text-decoration:none;font-weight:800;font-size:22px;padding:8px 34px;border-radius:12px}
+a.btn:hover{background:#046B0D}
+
+@media (prefers-reduced-motion: reduce){.slide{transition:none}}
+
+/* mobile: show the whole photo width so nobody on the sides is cut */
+@media (max-width:760px){
+.page{position:relative}
+.ph{flex:0 0 auto;min-height:0;aspect-ratio:4/3;margin-top:84px;overflow:visible}
+.slide{overflow:hidden}
+header.hh{position:absolute;top:-84px;height:84px;box-sizing:border-box;padding:8px 12px;justify-content:center;align-content:center;background:#15294B}
+.shade{display:none}
+.logo{font-size:17px}
+.logo img{height:30px}
+nav.lang{font-size:12px;gap:4px;justify-content:center}
+nav.lang a{padding:2px 8px}
+.hb{flex:1 1 auto;padding:20px 16px 24px;gap:14px}
+.hb h1{font-size:26px}
+.hb p{font-size:17px}
+a.btn{font-size:22px;padding:12px 36px}
+}
+.hb .cg{display:block;margin:12px auto 0;max-width:640px;font-size:15px;color:#fff;opacity:.92;text-decoration:none;border:1.5px solid rgba(255,255,255,.6);border-radius:999px;padding:7px 14px;line-height:1.5}
+.hb .cg:hover{opacity:1;background:rgba(255,255,255,.12)}
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- photo area -->
+<div class="ph">
+<img class="slide on" src="../images/6ebc94b773d6eabece32c2bf3fb2a613.jpg" alt="מטפלת מגישה תה לאישה מבוגרת בזמן שבת משפחה לצידן">
+<img class="slide" src="../images/a10be95aff1f2a08d6187e5d19996ee5.jpg" alt="משפחה ומטפלת משוחחות ביחד סביב שולחן המטבח">
+<img class="slide" src="../images/dd6d942dfa207f195a84ac5d9eea63fe.jpg" alt="מטפלת מגישה תה לאדם מבוגר בזמן שבת משפחה מסתכלת בטלפון">
+<div class="shade"></div>
+<header class="hh">
+<span class="logo"><img src="../images/e8cc6ba02cc492b90515a26d2b77f12d.png" alt="">ONE2ONE CARE</span>
+<nav class="lang" aria-label="שפה">
+<a href="../index.html" lang="he">עברית</a><a href="../en/index.html" lang="en">English</a><a href="../ru/index.html" lang="ru">Русский</a><a href="index.html" class="cur" lang="ar">العربية</a>
+</nav>
+</header>
+<div class="dots">
+<button class="dot on" aria-label="תמונה 1"></button>
+<button class="dot" aria-label="תמונה 2"></button>
+<button class="dot" aria-label="תמונה 3"></button>
+</div>
+</div>
+
+<!-- small headline band under the photo -->
+<div class="hb">
+<h1>عندما تفهمون المسار، يصبح كل شيء أسهل بكثير</h1>
+<p>نرافقكم خطوة بخطوة، بحساسية وضمن إطار القانون.</p>
+<a class="btn" href="home.html">ابدأوا من هنا</a>
+<a class="cg" href="home.html#caregivers" lang="en" dir="ltr">Caregivers · Tagapag-alaga · देखभालकर्ता · हेरचाहकर्ता · ผู้ดูแล · Îngrijitori · රැකබලාගන්නන් ›</a>
+</div>
+
+</div>
+
+<script>
+(function(){
+  var imgs=document.querySelectorAll('.slide'),dots=document.querySelectorAll('.dot'),cur=0,timer=null;
+  function show(n){
+    cur=n;
+    for(var i=0;i<imgs.length;i++){
+      imgs[i].classList.toggle('on',i===n);
+      dots[i].classList.toggle('on',i===n);
+    }
+  }
+  function start(){
+    if(timer) clearInterval(timer);
+    timer=setInterval(function(){show((cur+1)%imgs.length);},4000);
+  }
+  for(var i=0;i<dots.length;i++){
+    (function(k){dots[k].addEventListener('click',function(){show(k);start();});})(i);
+  }
+  show(0);
+  start();
+})();
+</script>
+</body>
+</html>
