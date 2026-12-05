@@ -8,7 +8,14 @@ MAP = [
   ("**/Step4c.html", [("248", "care_hour_value")]),
   ("caregivers/*.html", [("150%", "weekly_rest_pay_rate"), ("25%", "deduction_total_cap"), ("12.5%", "pension_replacement_total_rate"),
                          ("6.5%", "pension_employer_component_rate"), ("6%", "severance_employer_component"), ("1.5", "sick_accrual_monthly"),
-                         ("90", "sick_balance_cap"), ("16", "vacation_days_gross_years_1_5")]),
+                         ("90", "sick_balance_cap"), ("16", "vacation_days_gross_years_1_5"), ("25", "weekly_rest_hours")]),
+  ("**/Step5.html", [("60", "btl_appeal_days")]),
+  ("**/Step10a.html", [("60", "permit_renewal_days_before")]),
+  ("**/Step10b.html", [("30", "hospitalization_termination_days")]),
+  ("**/Step10c.html", [("90", "new_employer_search_days"), ("7", "post_employment_stay_days")]),
+  ("**/Step4c.html", [("17", "care_hours_level_3_cash"), ("14", "care_hours_level_3")]),
+  ("D2.html", [("60%", "special_services_min_disability_with_general"), ("75%", "special_services_min_disability"), ("112%", "special_services_committee_threshold"), ("100%", "child_allowance_min_rate_for_permit"), ("17", "idf_companion_hours_min")]),
+  ("D5.html", [("112%", "special_services_committee_threshold"), ("60", "permit_renewal_days_before")]),
   ("D4.html", [("1,943", "special_services_50"), ("4,501", "special_services_112"), ("7,181", "special_services_188"), ("9,126", "special_services_235")]),
 ]
 def mark_text(text, lit, key):
