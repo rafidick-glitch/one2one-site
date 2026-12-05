@@ -1,0 +1,34 @@
+"""Wrap known legal numbers in <span data-v="key"> and include /values.js.
+Usage: python3 tools/mark_values.py  (idempotent)"""
+import re, glob, os
+ROOT = os.path.join(os.path.dirname(__file__), "..", "public")
+# (file glob relative to public, [(literal number as written, key)])
+MAP = [
+  ("**/Step6c.html", [("710", "permit_fee_nursing+dependency_assessment_fee"), ("370", "permit_fee_nursing"), ("340", "dependency_assessment_fee")]),
+  ("**/Step4c.html", [("248", "care_hour_value")]),
+  ("D4.html", [("1,943", "special_services_50"), ("4,501", "special_services_112"), ("7,181", "special_services_188"), ("9,126", "special_services_235")]),
+]
+def mark_text(text, lit, key):
+    pat = re.compile(r"(?<![\d.,\w>])" + re.escape(lit) + r"(?![\d\w]|[.,]\d)")
+    return pat.sub(f'<span data-v="{key}">{lit}</span>', text)
+def process(path, pairs):
+    s = open(path, encoding="utf-8").read(); orig = s
+    head, body = s.split("<body", 1) if "<body" in s else ("", s)
+    parts = re.split(r"(<script[\s\S]*?</script>|<style[\s\S]*?</style>|<[^>]+>)", body)
+    n = 0
+    for i in range(0, len(parts), 2):
+        t = parts[i]
+        if i > 0 and parts[i - 1].startswith("<span data-v="):
+            continue
+        for lit, key in pairs:
+            new = mark_text(t, lit, key); n += new != t; t = new
+        parts[i] = t
+    body = "".join(parts)
+    s = (head + "<body" + body) if head else body
+    if 'src="/values.js"' not in s and "data-v=" in s:
+        s = s.replace("</body>", '<script src="/values.js" defer></script>\n</body>', 1)
+    if s != orig: open(path, "w", encoding="utf-8").write(s)
+    return s.count("data-v=")
+for g, pairs in MAP:
+    for f in sorted(glob.glob(os.path.join(ROOT, g), recursive=True)):
+        print(os.path.relpath(f, ROOT), process(f, pairs))
