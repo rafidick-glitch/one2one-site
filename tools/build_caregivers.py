@@ -5,6 +5,16 @@ import os, html
 OUT = "public/caregivers"
 LOGO = "../images/e8cc6ba02cc492b90515a26d2b77f12d.png"
 
+FLAGS = {"tl": ["ph"], "hi": ["in"], "ne": ["np"], "si": ["lk"], "th": ["th"], "ro": ["ro", "md"]}
+GLOBE = '<svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 3.2 3 16.8 0 20M12 2c-3 3.2-3 16.8 0 20"/></svg>'
+
+def flags(code):
+    if code == "en":
+        return '<span class="fl">' + GLOBE + '</span>'
+    if code not in FLAGS:
+        return ''
+    return '<span class="fl">' + ''.join(f'<img src="../images/flags/{c}.svg" alt="">' for c in FLAGS[code]) + '</span>'
+
 # code, greeting (big), native name, English name, dir, accent colour, soon-title, soon-text, back label
 LANGS = [
     ("en", "Hello", "English", "English", "ltr", "#00499A",
@@ -45,6 +55,8 @@ h1{{margin:0;text-align:center;font-size:40px;font-weight:800}}
 .grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}}
 a.lang{{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:#15294B;background:#fff;border:2px solid #E1E8F0;border-top:8px solid var(--c);border-radius:20px;padding:24px 22px;transition:transform .15s,box-shadow .15s}}
 a.lang:hover,a.lang:focus{{transform:translateY(-4px);box-shadow:0 12px 26px rgba(21,41,75,.14);border-color:var(--c)}}
+a.lang .fl{{display:flex;gap:8px;height:34px;margin-bottom:6px}}a.lang .fl img{{height:34px;width:auto;border-radius:5px;box-shadow:0 1px 4px rgba(0,0,0,.25)}}a.lang .fl .globe{{height:34px;width:34px;color:var(--c)}}
+.soon .fl{{display:flex;gap:10px;justify-content:center;height:56px;margin-bottom:8px}}.soon .fl img{{height:56px;width:auto;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.25)}}.soon .fl .globe{{height:56px;width:56px;color:var(--c)}}
 a.lang .g{{font-size:38px;font-weight:700;color:var(--c);line-height:1.25}}
 a.lang .n{{font-size:24px;font-weight:700}}
 a.lang .e{{font-size:16px;color:#6A7A8E}}
@@ -53,7 +65,9 @@ a.lang .e{{font-size:16px;color:#6A7A8E}}
 .soon h1{{font-size:38px;margin:12px 0}}
 .soon p{{font-size:22px;color:#4A5A6E;max-width:640px;margin:0 auto 32px}}
 .btn{{display:inline-block;background:var(--c);color:#fff;text-decoration:none;font-weight:700;font-size:20px;padding:14px 30px;border-radius:14px}}
-@media (max-width:760px){{header{{padding:12px 16px}}header a.logo{{font-size:20px}}header a.logo img{{height:42px}}h1{{font-size:30px}}.grid{{grid-template-columns:1fr 1fr;gap:12px}}a.lang{{padding:16px 14px}}a.lang .g{{font-size:28px}}a.lang .n{{font-size:19px}}}}
+@media (max-width:760px){{header{{padding:12px 16px}}header a.logo{{font-size:20px}}header a.logo img{{height:42px}}h1{{font-size:30px}}.grid{{grid-template-columns:1fr 1fr;gap:12px}}a.lang{{padding:16px 14px}}a.lang .fl{{display:flex;gap:8px;height:34px;margin-bottom:6px}}a.lang .fl img{{height:34px;width:auto;border-radius:5px;box-shadow:0 1px 4px rgba(0,0,0,.25)}}a.lang .fl .globe{{height:34px;width:34px;color:var(--c)}}
+.soon .fl{{display:flex;gap:10px;justify-content:center;height:56px;margin-bottom:8px}}.soon .fl img{{height:56px;width:auto;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.25)}}.soon .fl .globe{{height:56px;width:56px;color:var(--c)}}
+a.lang .g{{font-size:28px}}a.lang .n{{font-size:19px}}}}
 </style>
 </head>
 """
@@ -64,7 +78,7 @@ def header():
 os.makedirs(OUT, exist_ok=True)
 
 cards = "\n".join(
-    f'<a class="lang" href="{c}.html" lang="{c}" style="--c:{col}"><span class="g">{html.escape(g)}</span><span class="n">{html.escape(n)}</span><span class="e">{html.escape(e)}</span></a>'
+    f'<a class="lang" href="{c}.html" lang="{c}" style="--c:{col}">{flags(c)}<span class="g">{html.escape(g)}</span><span class="n">{html.escape(n)}</span><span class="e">{html.escape(e)}</span></a>'
     for c, g, n, e, d, col, *_ in LANGS)
 page = HEAD.format(lang="en", dir="ltr", title="ONE2ONE CARE – Caregivers: choose your language", logo=LOGO) + "<body>\n" + header() + \
     f'<main><h1>Choose your language</h1><p class="sub">Caregivers\' area · ONE2ONE CARE</p>\n<div class="grid">\n{cards}\n</div></main>\n</body>\n</html>\n'
@@ -72,6 +86,6 @@ open(f"{OUT}/index.html", "w", encoding="utf-8").write(page)
 
 for c, g, n, e, d, col, st, sx, back in LANGS:
     p = HEAD.format(lang=c, dir=d, title=f"ONE2ONE CARE – {n}", logo=LOGO) + "<body>\n" + header() + \
-        f'<main class="soon" style="--c:{col}"><div class="g">{html.escape(g)}</div><h1>{html.escape(st)}</h1><p>{html.escape(sx)}</p><a class="btn" href="index.html">{html.escape(back)}</a></main>\n</body>\n</html>\n'
+        f'<main class="soon" style="--c:{col}">{flags(c)}<div class="g">{html.escape(g)}</div><h1>{html.escape(st)}</h1><p>{html.escape(sx)}</p><a class="btn" href="index.html">{html.escape(back)}</a></main>\n</body>\n</html>\n'
     open(f"{OUT}/{c}.html", "w", encoding="utf-8").write(p)
 print("built", len(LANGS) + 1, "pages")
