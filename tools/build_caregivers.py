@@ -84,8 +84,30 @@ page = HEAD.format(lang="en", dir="ltr", title="ONE2ONE CARE – Caregivers: cho
     f'<main><h1>Choose your language</h1><p class="sub">Caregivers\' area · ONE2ONE CARE</p>\n<div class="grid">\n{cards}\n</div></main>\n</body>\n</html>\n'
 open(f"{OUT}/index.html", "w", encoding="utf-8").write(page)
 
+import json
+CSS2 = """<style>
+.cg{max-width:860px}.cg .top{text-align:center;margin-bottom:26px}.cg .top .fl{display:flex;gap:10px;justify-content:center;height:48px;margin-bottom:8px}.cg .top .fl img{height:48px;width:auto;border-radius:7px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.cg .top .g{font-size:44px;font-weight:700;color:var(--c);line-height:1.3}.cg .top h1{font-size:30px;margin:6px 0}.cg .top p{font-size:19px;color:#4A5A6E;margin:6px auto 0;max-width:680px}
+.cg details{background:#fff;border:2px solid #E1E8F0;border-inline-start:8px solid var(--c);border-radius:16px;margin:0 0 14px;overflow:hidden}
+.cg summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:14px;padding:18px 20px;font-size:23px;font-weight:700}
+.cg summary::-webkit-details-marker{display:none}.cg summary .ic{font-size:30px}.cg summary::after{content:"+";margin-inline-start:auto;font-size:30px;color:var(--c);font-weight:400}.cg details[open] summary::after{content:"−"}
+.cg ul{margin:0;padding:4px 24px 20px 48px;font-size:19px;line-height:1.65}.cg[dir=rtl] ul{padding:4px 48px 20px 24px}.cg li{margin:0 0 10px}
+.cg .note{font-size:15px;color:#6A7A8E;text-align:center;margin:24px auto 18px;max-width:680px}.cg .foot{text-align:center}
+@media (max-width:760px){.cg .top .g{font-size:34px}.cg summary{font-size:19px;padding:14px}.cg ul{font-size:17px;padding:2px 14px 14px 34px}}
+</style>"""
 for c, g, n, e, d, col, st, sx, back in LANGS:
-    p = HEAD.format(lang=c, dir=d, title=f"ONE2ONE CARE – {n}", logo=LOGO) + "<body>\n" + header() + \
-        f'<main class="soon" style="--c:{col}">{flags(c)}<div class="g">{html.escape(g)}</div><h1>{html.escape(st)}</h1><p>{html.escape(sx)}</p><a class="btn" href="index.html">{html.escape(back)}</a></main>\n</body>\n</html>\n'
+    src = f"tools/cg/{c}.json"
+    if not os.path.exists(src):
+        p = HEAD.format(lang=c, dir=d, title=f"ONE2ONE CARE – {n}", logo=LOGO) + "<body>\n" + header() + \
+            f'<main class="soon" style="--c:{col}">{flags(c)}<div class="g">{html.escape(g)}</div><h1>{html.escape(st)}</h1><p>{html.escape(sx)}</p><a class="btn" href="index.html">{html.escape(back)}</a></main>\n</body>\n</html>\n'
+        open(f"{OUT}/{c}.html", "w", encoding="utf-8").write(p); continue
+    T = json.load(open(src, encoding="utf-8"))
+    secs = "\n".join(
+        f'<details{" open" if i == 0 else ""}><summary><span class="ic">{ic}</span>{html.escape(title)}</summary><ul>' +
+        "".join(f"<li>{html.escape(x)}</li>" for x in items) + "</ul></details>"
+        for i, (ic, title, items) in enumerate(T["sections"]))
+    p = HEAD.format(lang=c, dir=d, title=f"ONE2ONE CARE – {n}", logo=LOGO).replace("</head>", CSS2 + "\n</head>") + "<body>\n" + header() + \
+        f'<main class="cg" dir="{d}" style="--c:{col}"><div class="top">{flags(c)}<div class="g">{html.escape(g)}</div><h1>{html.escape(T["hello"])}</h1><p>{html.escape(T["intro"])}</p></div>\n{secs}\n' + \
+        f'<p class="note">{html.escape(T["note"])}</p><div class="foot"><a class="btn" href="index.html">{html.escape(T["back"])}</a></div></main>\n</body>\n</html>\n'
     open(f"{OUT}/{c}.html", "w", encoding="utf-8").write(p)
 print("built", len(LANGS) + 1, "pages")
