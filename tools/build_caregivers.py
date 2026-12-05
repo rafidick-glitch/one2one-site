@@ -73,7 +73,7 @@ a.lang .g{{font-size:28px}}a.lang .n{{font-size:19px}}}}
 """
 
 def header():
-    return f'<header><a class="logo" href="../home.html"><img src="{LOGO}" alt="">ONE2ONE CARE</a><a class="home" href="../home.html">ONE2ONE CARE · Home</a></header>\n'
+    return f'<header><a class="logo" href="../index.html"><img src="{LOGO}" alt="">ONE2ONE CARE</a><a class="home" href="../index.html">ONE2ONE CARE · Home</a></header>\n'
 
 os.makedirs(OUT, exist_ok=True)
 
