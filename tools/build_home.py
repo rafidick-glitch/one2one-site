@@ -30,7 +30,7 @@ T = {
    dis="אדם עם מוגבלות", disP="הזכויות, הבדיקות והאישורים – לפי הגיל וסוג המוגבלות.",
    guide="המדריך – צעד אחר צעד", employ="📋 כבר מעסיקים מטפלת",
    match="\"שידוכים\"", matchP="אנחנו משדכים בין המטפלת לבין המטופל. ממלאים פעם אחת, מקבלים הצעות מתאימות, ומתקדמים רק כששני הצדדים אמרו 👍.",
-   find="🤝 מחפשים מטפלת", perm="מטפלת קבועה", repl="מחליפה לחופש", new="חדש", soon="בקרוב",
+   find="🤝 מחפשים מטפלת", enter="🤝 כניסה – מטפלת או מטופל", perm="מטפלת קבועה", repl="מחליפה לחופש", new="חדש", soon="בקרוב",
    law="\"שידוכים\": אנחנו מסייעים רק במציאת המטפלת. אחרי השידוך חובה להירשם בתאגיד פרטי מורשה."),
  "en": dict(dir="ltr", h1="When you understand the process, everything is much easier", sub="We guide you step by step, with sensitivity and within the law",
    who="Who are you?", mgmt="📋 Management system", langLabel="Language",
@@ -38,7 +38,7 @@ T = {
    dis="Person with a disability", disP="Rights, assessments and approvals – by age and type of disability.",
    guide="The guide – step by step", employ="📋 We already employ a caregiver",
    match="Caregiver matching", matchP="We match the caregiver with the person in care. Fill in once, get suitable suggestions, and move forward only when both sides say 👍.",
-   find="🤝 Looking for a caregiver", perm="Permanent caregiver", repl="Holiday replacement", new="New", soon="Coming soon",
+   find="🤝 Looking for a caregiver", enter="🤝 Enter – caregiver or family", perm="Permanent caregiver", repl="Holiday replacement", new="New", soon="Coming soon",
    law="Matching: we only help you find the caregiver. After the match, the law requires registration with a licensed private agency."),
  "ru": dict(dir="ltr", h1="Когда понимаешь процесс, всё становится намного проще", sub="Мы сопровождаем вас шаг за шагом, бережно и в рамках закона",
    who="Кто вы?", mgmt="📋 Система управления", langLabel="Язык",
@@ -46,7 +46,7 @@ T = {
    dis="Человек с ограниченными возможностями", disP="Права, проверки и разрешения – в зависимости от возраста и вида ограничений.",
    guide="Путеводитель – шаг за шагом", employ="📋 У нас уже есть сиделка",
    match="«Подбор сиделки»", matchP="Мы подбираем сиделку для подопечного. Заполните один раз, получайте подходящие предложения – и двигайтесь дальше, только когда обе стороны поставили 👍.",
-   find="🤝 Ищем сиделку", perm="Постоянная сиделка", repl="Замена на отпуск", new="Новое", soon="Скоро",
+   find="🤝 Ищем сиделку", enter="🤝 Войти – сиделка или семья", perm="Постоянная сиделка", repl="Замена на отпуск", new="Новое", soon="Скоро",
    law="«Подбор»: мы только помогаем найти сиделку. После подбора закон требует регистрации в лицензированном частном бюро."),
  "ar": dict(dir="rtl", h1="عندما تفهمون المسار، يصبح كل شيء أسهل بكثير", sub="نرافقكم خطوة بخطوة، بحساسية وضمن إطار القانون",
    who="من أنتم؟", mgmt="📋 نظام الإدارة", langLabel="اللغة",
@@ -54,7 +54,7 @@ T = {
    dis="شخص ذو إعاقة", disP="الحقوق والفحوصات والتصاريح، بحسب العمر ونوع الإعاقة.",
    guide="الدليل – خطوة بخطوة", employ="📋 نشغّل مقدّمة رعاية بالفعل",
    match="«مطابقة مقدّمة الرعاية»", matchP="نطابق بين مقدّمة الرعاية والشخص الذي يحتاج إلى الرعاية. تملؤون مرة واحدة، وتتلقون اقتراحات مناسبة، ولا نتقدم إلا عندما يقول الطرفان 👍.",
-   find="🤝 نبحث عن مقدّمة رعاية", perm="مقدّمة رعاية دائمة", repl="بديلة لفترة الإجازة", new="جديد", soon="قريبًا",
+   find="🤝 نبحث عن مقدّمة رعاية", enter="🤝 الدخول – مقدّمة رعاية أو عائلة", perm="مقدّمة رعاية دائمة", repl="بديلة لفترة الإجازة", new="جديد", soon="قريبًا",
    law="«المطابقة»: نساعد فقط في إيجاد مقدّمة الرعاية. بعد المطابقة يُلزم القانون بالتسجيل لدى مكتب خاص مرخّص."),
 }
 
@@ -157,9 +157,7 @@ def page(lang):
   <div class="card k4">
     <img src="{img('match')}" alt="">
     <div class="in"><h3>{e(t['match'])} <span class="tag" id="mtag">{e(t['soon'])}</span></h3><p>{e(t['matchP'])}</p>
-      <div class="go"><a class="b" href="{APP}/match/family/?lang={al}">{e(t['find'])}</a>
-        <div class="s"><a href="{APP}/match/family/?lang={al}&type=permanent">{e(t['perm'])}</a><a href="{APP}/match/family/?lang={al}&type=replacement">{e(t['repl'])}</a></div>
-        <div class="s"><a href="{APP}/match/caregiver/?lang=en" lang="en" dir="ltr">🔎 Caregiver looking for a job</a></div></div></div>
+      <div class="go"><a class="b" href="{APP}/match/?lang={al}">{e(t['enter'])}</a></div></div></div>
   </div>
 </div>
 <p class="law">{e(t['law'])}</p>
