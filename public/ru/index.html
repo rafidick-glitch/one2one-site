@@ -17,7 +17,7 @@ nav{display:flex;gap:6px;font-size:14px}
 nav a{padding:3px 12px;border-radius:999px;border:2px solid #D5DEE8;text-decoration:none}
 nav a.on{background:#15294B;color:#fff;border-color:#15294B}
 .login{white-space:nowrap;font-size:15px;font-weight:700;text-decoration:none;padding:4px 14px;border-radius:10px;border:2px solid #15294B}
-.top{position:relative;height:142px;overflow:hidden}
+.top{position:relative;height:110px;overflow:hidden}
 .top img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
 .top .sh{position:absolute;inset:0;background:rgba(21,41,75,.6)}
 .top .t{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:0 16px}
@@ -26,6 +26,7 @@ nav a.on{background:#15294B;color:#fff;border-color:#15294B}
 h2.who{margin:14px 0 12px;font-size:28px;font-weight:800;text-align:center}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1280px;margin:0 auto;padding:16px 32px 34px}
 .card{border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.ph{position:relative;height:215px;overflow:hidden;background:#eee}.ph::before{content:"";position:absolute;inset:-20px;background:var(--bg) center/cover;filter:blur(14px) brightness(.9)}.ph>img{position:relative;display:block;width:100%;height:100%;object-fit:contain}
 .card>img{width:100%;height:175px;object-fit:cover;object-position:center 30%}
 .card .in{padding:10px 18px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
 .card h3{margin:0;line-height:1.25;font-size:22px;font-weight:800}
@@ -67,19 +68,19 @@ h2.who{margin:14px 0 12px;font-size:28px;font-weight:800;text-align:center}
 
 <div class="cards">
   <div class="card k1">
-    <img src="../images/e88636c520b305c592bd91f9514a6016.jpg" alt="">
+    <div class="ph" style="--bg:url('../images/e88636c520b305c592bd91f9514a6016.jpg')"><img src="../images/e88636c520b305c592bd91f9514a6016.jpg" alt=""></div>
     <div class="in"><h3>Семья пожилого человека</h3><p>Вашему близкому трудно справляться самому? Как получить разрешение, найти сиделку и оформить её по закону.</p>
       <div class="go"><a class="b" href="Path.html">Путеводитель – шаг за шагом</a>
         <div class="s"><a href="https://app.one2onecaregiver.com/login?lang=ru">📋 У нас уже есть сиделка</a></div></div></div>
   </div>
   <div class="card k2">
-    <img src="../images/disability_wheelchair_v2.jpg" style="object-position:center top" alt="">
+    <div class="ph" style="--bg:url('../images/disability_wheelchair_v2.jpg')"><img src="../images/disability_wheelchair_v2.jpg" style="object-position:center top" alt=""></div>
     <div class="in"><h3>Человек с ограниченными возможностями</h3><p>Права, проверки и разрешения – в зависимости от возраста и вида ограничений.</p>
       <div class="go"><a class="b" href="DPath.html">Путеводитель – шаг за шагом</a>
         <div class="s"><a href="https://app.one2onecaregiver.com/login?lang=ru">📋 У нас уже есть сиделка</a></div></div></div>
   </div>
   <div class="card k4">
-    <img src="../images/match_handshake.jpg" alt="">
+    <div class="ph" style="--bg:url('../images/match_handshake.jpg')"><img src="../images/match_handshake.jpg" alt=""></div>
     <div class="in"><h3>«Подбор сиделки» <span class="tag" id="mtag">Скоро</span></h3><p>Мы подбираем сиделку для подопечного. Заполните один раз, получайте подходящие предложения – и двигайтесь дальше, только когда обе стороны поставили 👍.</p>
       <div class="go"><a class="b" href="https://app.one2onecaregiver.com/match/?lang=ru">🤝 Войти – сиделка или семья</a></div></div></div>
   </div>
