@@ -17,7 +17,7 @@ def btn(href, text, primary=True):
     st = "background:#058B11;color:#fff" if primary else "background:#fff;color:#058B11;border:3px solid #058B11"
     return f'<a class="btn" href="{href}" style="display:inline-block;{st};text-decoration:none;font-weight:800;font-size:26px;padding:16px 36px;border-radius:16px">{E(text)}</a>'
 
-PATH_SCRIPT = '<script>try{var p=location.pathname.split("/").pop();if(/^D\\d|^DPath/.test(p))sessionStorage.setItem("o2o_path","d");else if(/^Path|^Step[1-5]/.test(p))sessionStorage.removeItem("o2o_path");if(sessionStorage.getItem("o2o_path")==="d"){document.querySelectorAll(\'a[href="Path.html"]\').forEach(function(a){a.href="DPath.html"});document.querySelectorAll(\'a[href="Step8.html"]\').forEach(function(a){a.href="D7.html"});}}catch(e){}</script>'
+PATH_SCRIPT = '<script>try{var p=location.pathname.split("/").pop();if(/^D\\d|^DPath/.test(p))sessionStorage.setItem("o2o_path","d");else if(/^Path|^Step[1-5](?![0-9])/.test(p))sessionStorage.removeItem("o2o_path");if(sessionStorage.getItem("o2o_path")==="d"){document.querySelectorAll(\'a[href="Path.html"]\').forEach(function(a){a.href="DPath.html"});document.querySelectorAll(\'a[href="Step8.html"]\').forEach(function(a){a.href="D7.html"});}}catch(e){}</script>'
 
 def page(fname, title, label, h1, left, img, law, buttons):
     body = (f'<body>\n\n<div style="min-height:1090px;font-size:22px;line-height:1.6">\n'

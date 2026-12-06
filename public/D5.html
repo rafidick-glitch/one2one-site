@@ -47,7 +47,7 @@ body{overflow-x:hidden}
 </section>
 <div style="padding:0 64px 48px;display:flex;flex-wrap:wrap;gap:16px"><a class="btn" href="Step7.html" style="display:inline-block;background:#058B11;color:#fff;text-decoration:none;font-weight:800;font-size:26px;padding:16px 36px;border-radius:16px">הבא: חיפוש מטפלת (שלב 6)</a><a class="btn" href="D4.html" style="display:inline-block;background:#fff;color:#058B11;border:3px solid #058B11;text-decoration:none;font-weight:800;font-size:26px;padding:16px 36px;border-radius:16px">חזרה</a></div>
 </div>
-<script>try{var p=location.pathname.split("/").pop();if(/^D\d|^DPath/.test(p))sessionStorage.setItem("o2o_path","d");else if(/^Path|^Step[1-5]/.test(p))sessionStorage.removeItem("o2o_path");if(sessionStorage.getItem("o2o_path")==="d"){document.querySelectorAll('a[href="Path.html"]').forEach(function(a){a.href="DPath.html"});document.querySelectorAll('a[href="Step8.html"]').forEach(function(a){a.href="D7.html"});}}catch(e){}</script>
+<script>try{var p=location.pathname.split("/").pop();if(/^D\d|^DPath/.test(p))sessionStorage.setItem("o2o_path","d");else if(/^Path|^Step[1-5](?![0-9])/.test(p))sessionStorage.removeItem("o2o_path");if(sessionStorage.getItem("o2o_path")==="d"){document.querySelectorAll('a[href="Path.html"]').forEach(function(a){a.href="DPath.html"});document.querySelectorAll('a[href="Step8.html"]').forEach(function(a){a.href="D7.html"});}}catch(e){}</script>
 <script src="/values.js" defer></script>
 </body>
 </html>
