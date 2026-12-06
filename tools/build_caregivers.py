@@ -72,8 +72,10 @@ a.lang .g{{font-size:28px}}a.lang .n{{font-size:19px}}}}
 </head>
 """
 
-def header():
-    return f'<header><a class="logo" href="../index.html"><img src="{LOGO}" alt="">ONE2ONE CARE</a><a class="home" href="../index.html">ONE2ONE CARE · Home</a></header>\n'
+MATCH_LABELS={'en':'My matches','tl':'Mga match ko','hi':'मेरे मिलान','ne':'मेरा मिलानहरू','si':'මගේ ගැළපීම්','th':'การจับคู่ของฉัน','ro':'Potrivirile mele','ru':'Мои предложения'}
+def header(lang="en"):
+    MATCH_LANG=lang; MATCH_LABEL=MATCH_LABELS.get(lang,'My matches')
+    return f'<header><a class="logo" href="../index.html"><img src="{LOGO}" alt="">ONE2ONE CARE</a><span style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><a class="home" href="https://app.one2onecaregiver.com/match/suggestions/?lang={MATCH_LANG}" style="background:#C2540A;color:#fff;padding:6px 14px;border-radius:999px;text-decoration:none;font-weight:700">💞 {MATCH_LABEL}</a><a class="home" href="../index.html">ONE2ONE CARE · Home</a></span></header>\n'
 
 os.makedirs(OUT, exist_ok=True)
 
@@ -98,7 +100,7 @@ CSS2 = """<style>
 for c, g, n, e, d, col, st, sx, back in LANGS:
     src = f"tools/cg/{c}.json"
     if not os.path.exists(src):
-        p = HEAD.format(lang=c, dir=d, title=f"ONE2ONE CARE – {n}", logo=LOGO) + "<body>\n" + header() + \
+        p = HEAD.format(lang=c, dir=d, title=f"ONE2ONE CARE – {n}", logo=LOGO) + "<body>\n" + header(c) + \
             f'<main class="soon" style="--c:{col}">{flags(c)}<div class="g">{html.escape(g)}</div><h1>{html.escape(st)}</h1><p>{html.escape(sx)}</p><a class="btn" href="index.html">{html.escape(back)}</a></main>\n</body>\n</html>\n'
         open(f"{OUT}/{c}.html", "w", encoding="utf-8").write(p); continue
     T = json.load(open(src, encoding="utf-8"))
@@ -106,7 +108,7 @@ for c, g, n, e, d, col, st, sx, back in LANGS:
         f'<details{" open" if i == 0 else ""}><summary><span class="ic">{ic}</span>{html.escape(title)}</summary><ul>' +
         "".join(f"<li>{html.escape(x)}</li>" for x in items) + "</ul></details>"
         for i, (ic, title, items) in enumerate(T["sections"]))
-    p = HEAD.format(lang=c, dir=d, title=f"ONE2ONE CARE – {n}", logo=LOGO).replace("</head>", CSS2 + "\n</head>") + "<body>\n" + header() + \
+    p = HEAD.format(lang=c, dir=d, title=f"ONE2ONE CARE – {n}", logo=LOGO).replace("</head>", CSS2 + "\n</head>") + "<body>\n" + header(c) + \
         f'<main class="cg" dir="{d}" style="--c:{col}"><div class="top">{flags(c)}<div class="g">{html.escape(g)}</div><h1>{html.escape(T["hello"])}</h1><p>{html.escape(T["intro"])}</p></div>\n{secs}\n' + \
         f'<p class="note">{html.escape(T["note"])}</p><div class="foot"><a class="btn" href="index.html">{html.escape(T["back"])}</a></div></main>\n</body>\n</html>\n'
     open(f"{OUT}/{c}.html", "w", encoding="utf-8").write(p)
