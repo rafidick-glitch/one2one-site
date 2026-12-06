@@ -15,7 +15,7 @@ MAP = [
   ("**/Step10c.html", [("90", "new_employer_search_days"), ("7", "post_employment_stay_days")]),
   ("**/Step4c.html", [("17", "care_hours_level_3_cash"), ("14", "care_hours_level_3")]),
   ("D2.html", [("60%", "special_services_min_disability_with_general"), ("75%", "special_services_min_disability"), ("112%", "special_services_committee_threshold"), ("100%", "child_allowance_min_rate_for_permit"), ("17", "idf_companion_hours_min")]),
-  ("D5.html", [("112%", "special_services_committee_threshold"), ("60", "permit_renewal_days_before")]),
+  ("D5.html", [("112%", "special_services_committee_threshold"), ("60", "permit_renewal_days_before"), ("63", "worker_max_stay_months"), ("4", "permit_max_years")]),
   ("D4.html", [("1,943", "special_services_50"), ("4,501", "special_services_112"), ("7,181", "special_services_188"), ("9,126", "special_services_235")]),
 ]
 def mark_text(text, lit, key):
