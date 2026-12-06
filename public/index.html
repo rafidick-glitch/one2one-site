@@ -5,117 +5,102 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ONE2ONE CARE</title>
 <link rel="icon" href="images/e8cc6ba02cc492b90515a26d2b77f12d.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800&family=Noto+Sans+Devanagari:wght@600;700&family=Noto+Sans+Sinhala:wght@600;700&family=Noto+Sans+Thai:wght@600;700&display=swap">
 <style>
-html,body{margin:0;height:100%}
-body{font-family:'Heebo',system-ui,sans-serif;direction:rtl;background:#15294B;color:#FFFFFF}
-.page{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
-
-/* photo area: takes all the height left above the small blue band */
-.ph{position:relative;flex:1 1 auto;min-height:420px;overflow:hidden;background:#15294B}
-.slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;opacity:0;transition:opacity 1.2s ease}
-.slide.on{opacity:1}
-.slide.sq{overflow:hidden}
-.slide.sq img{position:absolute;inset:0;width:100%;height:100%}
-.slide.sq .bg{object-fit:cover;filter:blur(28px) brightness(.8);transform:scale(1.15)}
-.slide.sq .fg{object-fit:contain}
-.shade{position:absolute;top:0;left:0;right:0;height:90px;background:linear-gradient(180deg,rgba(21,41,75,.65),rgba(21,41,75,0))}
-
-header.hh{position:absolute;top:0;left:0;right:0;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px 32px}
-.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px;letter-spacing:.5px}
-.logo img{height:40px;width:auto;display:block}
-nav.lang{display:flex;flex-wrap:wrap;gap:6px;font-size:13px}
-nav.lang a{padding:3px 10px;border-radius:999px;border:1.5px solid rgba(255,255,255,.75);color:#FFFFFF;text-decoration:none;background:rgba(21,41,75,.25)}
-nav.lang a.cur{background:#FFFFFF;color:#15294B;font-weight:700;border-color:#FFFFFF}
-
-.dots{position:absolute;bottom:14px;left:0;right:0;display:flex;gap:12px;justify-content:center}
-.dot{width:13px;height:13px;border-radius:50%;border:2px solid #FFFFFF;padding:0;cursor:pointer;background:transparent;box-shadow:0 0 4px rgba(0,0,0,.4)}
-.dot.on{background:#FFFFFF}
-.dot:focus-visible{outline:3px solid #FFFFFF;outline-offset:3px}
-
-/* small blue band */
-.hb{flex:0 0 auto;align-content:center;padding:14px 32px 16px;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:center;text-align:center}
-.hb h1{margin:0;font-size:32px;line-height:1.2;font-weight:800;width:100%}
-.hb p{margin:0;font-size:19px;color:#E3F3FE}
-a.btn{display:inline-block;background:#058B11;color:#FFFFFF;text-decoration:none;font-weight:800;font-size:22px;padding:8px 34px;border-radius:12px}
-a.btn:hover{background:#046B0D}
-
-@media (prefers-reduced-motion: reduce){.slide{transition:none}}
-
-/* mobile: show the whole photo width so nobody on the sides is cut */
-@media (max-width:760px){
-.page{position:relative}
-.ph{flex:0 0 auto;min-height:0;aspect-ratio:4/3;margin-top:84px;overflow:visible}
-.slide{overflow:hidden}
-header.hh{position:absolute;top:-84px;height:84px;box-sizing:border-box;padding:8px 12px;justify-content:center;align-content:center;background:#15294B}
-.shade{display:none}
-.logo{font-size:17px}
-.logo img{height:30px}
-nav.lang{font-size:12px;gap:4px;justify-content:center}
-nav.lang a{padding:2px 8px}
-.hb{flex:1 1 auto;padding:20px 16px 24px;gap:14px}
-.hb h1{font-size:26px}
-.hb p{font-size:17px}
-a.btn{font-size:22px;padding:12px 36px}
-}
-.hb .cg{display:inline-block;margin:12px auto 0;font-size:15px;color:#fff;opacity:.92;text-decoration:none;border:1.5px solid rgba(255,255,255,.6);border-radius:999px;padding:7px 14px;line-height:1.5}
-.hb .cg:hover{opacity:1;background:rgba(255,255,255,.12)}
+body{margin:0;font-family:'Heebo','Noto Sans Arabic','Noto Sans Devanagari','Noto Sans Sinhala','Noto Sans Thai',system-ui,sans-serif;background:#F8FBFE;color:#15294B;font-size:20px;line-height:1.55}
+a{color:inherit}
+header{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding:14px 48px;background:#fff;border-bottom:2px solid #D5DEE8}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;font-size:26px}
+.logo img{height:52px}
+.hr{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+nav{display:flex;gap:6px;font-size:16px}
+nav a{padding:6px 14px;border-radius:999px;border:2px solid #D5DEE8;text-decoration:none}
+nav a.on{background:#15294B;color:#fff;border-color:#15294B}
+.login{white-space:nowrap;font-size:17px;font-weight:700;text-decoration:none;padding:8px 18px;border-radius:10px;border:2px solid #15294B}
+.top{position:relative;height:230px;overflow:hidden}
+.top img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.top .sh{position:absolute;inset:0;background:rgba(21,41,75,.6)}
+.top .t{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:0 16px}
+.top h1{margin:0;font-size:44px;font-weight:800;line-height:1.2}
+.top p{margin:8px 0 0;font-size:23px}
+h2.who{margin:34px 0 22px;font-size:36px;font-weight:800;text-align:center}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;max-width:1280px;margin:0 auto;padding:0 32px 44px}
+.card{border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.card>img{width:100%;height:170px;object-fit:cover;object-position:center 30%}
+.card .in{padding:20px 22px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card h3{margin:0;font-size:30px;font-weight:800}
+.card p{margin:0;font-size:19px;color:#3E4E63}
+.go{margin-top:auto;display:flex;flex-direction:column;gap:9px}
+.b{display:block;text-align:center;text-decoration:none;font-weight:700;font-size:19px;padding:12px 14px;border-radius:12px;color:#fff}
+.s{display:flex;gap:9px}
+.s a{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:16px;padding:9px 6px;border-radius:12px;background:#fff;border:2px solid}
+.k1{background:#E7F5E7;border:2px solid #B9DDB9}.k1 .b{background:#058B11}.k1 .s a{border-color:#B9DDB9;color:#046B0D}
+.k2{background:#F1EAFD;border:2px solid #D3C2F2}.k2 .b{background:#50009C}.k2 .s a{border-color:#D3C2F2;color:#50009C}
+.k4>img{object-position:center 40%}
+.k4{background:#FFF1E6;border:2px solid #F2B98A}.k4 .b{background:#C2540A}.k4 .s a{border-color:#F2B98A;color:#C2540A}
+.tag{display:inline-block;font-size:14px;font-weight:700;padding:1px 10px;border-radius:999px;vertical-align:middle;background:#8A94A3;color:#fff}
+.tag.new{background:#C2540A}
+.law{text-align:center;font-size:15px;color:#6A5A4A;margin:-26px 16px 30px}
+.cgband{background:#15294B;color:#fff;display:flex;flex-wrap:wrap;gap:26px;align-items:center;justify-content:center;padding:30px 24px}
+.cgband img{width:120px;height:120px;object-fit:cover;border-radius:50%;border:4px solid #fff}
+.cgband h2{margin:0 0 4px;font-size:28px;text-align:left}
+.cgband p{margin:0 0 12px;color:#C9D6E6}
+.langs2{display:flex;flex-wrap:wrap;gap:8px}
+.langs2 a{background:#fff;color:#15294B;text-decoration:none;font-weight:700;font-size:17px;padding:7px 15px;border-radius:999px}
+@media (max-width:980px){header{padding:10px 14px}.top{height:190px}.top h1{font-size:28px}.top p{font-size:18px}.cards{grid-template-columns:1fr;padding:0 12px 30px}h2.who{font-size:28px}.law{margin-top:-14px}}
 </style>
 </head>
 <body>
-<div class="page">
-
-<!-- photo area -->
-<div class="ph">
-<img class="slide on" src="images/6ebc94b773d6eabece32c2bf3fb2a613.jpg" alt="מטפלת מגישה תה לאישה מבוגרת בזמן שבת משפחה לצידן">
-<img class="slide" src="images/a10be95aff1f2a08d6187e5d19996ee5.jpg" alt="משפחה ומטפלת משוחחות ביחד סביב שולחן המטבח">
-<img class="slide" src="images/dd6d942dfa207f195a84ac5d9eea63fe.jpg" alt="מטפלת מגישה תה לאדם מבוגר בזמן שבת משפחה מסתכלת בטלפון">
-<div class="shade"></div>
-<header class="hh">
-<span class="logo"><img src="images/e8cc6ba02cc492b90515a26d2b77f12d.png" alt="">ONE2ONE CARE</span>
-<nav class="lang" aria-label="שפה">
-<a href="index.html" class="cur" lang="he">עברית</a><a href="en/index.html" lang="en">English</a><a href="ru/index.html" lang="ru">Русский</a><a href="ar/index.html" lang="ar">العربية</a>
-</nav>
+<header>
+  <a class="logo" href="index.html"><img src="images/e8cc6ba02cc492b90515a26d2b77f12d.png" alt="">ONE2ONE CARE</a>
+  <div class="hr">
+    <nav aria-label="שפה"><a href="index.html" lang="he" class="on">עברית</a><a href="en/index.html" lang="en">English</a><a href="ru/index.html" lang="ru">Русский</a><a href="ar/index.html" lang="ar">العربية</a></nav>
+    <a class="login" href="https://app.one2onecaregiver.com/login?lang=he">📋 מערכת ניהול</a>
+  </div>
 </header>
-<div class="dots">
-<button class="dot on" aria-label="תמונה 1"></button>
-<button class="dot" aria-label="תמונה 2"></button>
-<button class="dot" aria-label="תמונה 3"></button>
-</div>
+
+<div class="top">
+  <img src="images/6ebc94b773d6eabece32c2bf3fb2a613.jpg" alt="">
+  <div class="sh"></div>
+  <div class="t"><h1>כשמבינים את התהליך, הכול הרבה יותר קל</h1><p>מלווים אתכם צעד אחר צעד, ברגישות ובמסגרת החוק</p></div>
 </div>
 
-<!-- small headline band under the photo -->
-<div class="hb">
-<h1>כשמבינים את התהליך, הכול הרבה יותר קל</h1>
-<p>מלווים אתכם צעד אחר צעד, ברגישות ובמסגרת החוק.</p>
-<a class="btn" href="home.html">מתחילים כאן</a>
-<a class="cg" href="caregivers/" lang="en" dir="ltr">Caregivers' entrance ›</a>
+<h2 class="who">מי אתם?</h2>
+<div class="cards">
+  <div class="card k1">
+    <img src="images/e88636c520b305c592bd91f9514a6016.jpg" alt="">
+    <div class="in"><h3>משפחה של מבוגר</h3><p>יקירכם מתקשה לתפקד לבד? כך מקבלים היתר, מוצאים מטפלת ומעסיקים כחוק.</p>
+      <div class="go"><a class="b" href="Path.html">המדריך – צעד אחר צעד</a>
+        <div class="s"><a href="https://app.one2onecaregiver.com/login?lang=he">📋 כבר מעסיקים מטפלת</a></div></div></div>
+  </div>
+  <div class="card k2">
+    <img src="images/disability_wheelchair_v2.jpg" alt="">
+    <div class="in"><h3>אדם עם מוגבלות</h3><p>הזכויות, הבדיקות והאישורים – לפי הגיל וסוג המוגבלות.</p>
+      <div class="go"><a class="b" href="DPath.html">המדריך – צעד אחר צעד</a>
+        <div class="s"><a href="https://app.one2onecaregiver.com/login?lang=he">📋 כבר מעסיקים מטפלת</a></div></div></div>
+  </div>
+  <div class="card k4">
+    <img src="images/match_handshake.jpg" alt="">
+    <div class="in"><h3>"שידוכים" <span class="tag" id="mtag">בקרוב</span></h3><p>אנחנו משדכים בין המטפלת לבין המטופל. ממלאים פעם אחת, מקבלים הצעות מתאימות, ומתקדמים רק כששני הצדדים אמרו 👍.</p>
+      <div class="go"><a class="b" href="https://app.one2onecaregiver.com/match/family/?lang=he">🤝 מחפשים מטפלת</a>
+        <div class="s"><a href="https://app.one2onecaregiver.com/match/family/?lang=he&type=permanent">מטפלת קבועה</a><a href="https://app.one2onecaregiver.com/match/family/?lang=he&type=replacement">מחליפה לחופש</a></div>
+        <div class="s"><a href="https://app.one2onecaregiver.com/match/caregiver/?lang=en" lang="en" dir="ltr">🔎 Caregiver looking for a job</a></div></div></div>
+  </div>
 </div>
+<p class="law">"שידוכים": אנחנו מסייעים רק במציאת המטפלת. אחרי השידוך חובה להירשם בתאגיד פרטי מורשה.</p>
 
-</div>
+<section class="cgband" dir="ltr" lang="en">
+  <img src="images/e7fd9cc3e536e16b7035c050d195b02f.png" alt="">
+  <div>
+    <h2>Caregivers – your rights, in your language</h2>
+    <p>Choose your language:</p>
+    <div class="langs2"><a href="caregivers/en.html" lang="en">English</a><a href="caregivers/tl.html" lang="tl">Filipino</a><a href="caregivers/hi.html" lang="hi">हिन्दी</a><a href="caregivers/ne.html" lang="ne">नेपाली</a><a href="caregivers/si.html" lang="si">සිංහල</a><a href="caregivers/th.html" lang="th">ไทย</a><a href="caregivers/ro.html" lang="ro">Română</a><a href="caregivers/ru.html" lang="ru">Русский</a></div>
+  </div>
+</section>
 
 <script>
-(function(){
-  var imgs=document.querySelectorAll('.slide'),dots=document.querySelectorAll('.dot'),cur=0,timer=null;
-  function show(n){
-    cur=n;
-    for(var i=0;i<imgs.length;i++){
-      imgs[i].classList.toggle('on',i===n);
-      dots[i].classList.toggle('on',i===n);
-    }
-  }
-  function start(){
-    if(timer) clearInterval(timer);
-    timer=setInterval(function(){show((cur+1)%imgs.length);},4000);
-  }
-  for(var i=0;i<dots.length;i++){
-    (function(k){dots[k].addEventListener('click',function(){show(k);start();});})(i);
-  }
-  show(0);
-  start();
-})();
+fetch("https://app.one2onecaregiver.com/_api/match-open").then(function(r){return r.json()}).then(function(j){if(j&&j.open){var m=document.getElementById("mtag");m.textContent='חדש';m.className="tag new";}}).catch(function(){});
 </script>
-<div style="text-align:center;font-size:15px;padding:16px;color:#4A5A6E"><a href="terms.html">תנאי שימוש</a> · <a href="privacy.html">מדיניות פרטיות</a></div>
 <!--o2o-foot--><div class="o2o-foot" dir="rtl" style="margin:40px 0 0;padding:22px 24px;border-top:2px solid #D5DEE8;text-align:center;font-size:20px;line-height:1.8;font-family:inherit"><a href="https://app.one2onecaregiver.com/help/?lang=he" style="font-weight:700">עזרה / צור קשר</a> · <a href="/terms.html">תנאי שימוש</a> · <a href="/privacy.html">מדיניות פרטיות</a></div><!--/o2o-foot-->
 </body>
 </html>
