@@ -1,3 +1,6 @@
+# WARNING (2026-12-06): public/index.html and en|ru|ar/index.html were hand-tuned after this script ran
+# (no "מי אתם?" heading, compact band, .ph blurred-photo frames, mobile CSS, slim header).
+# Do NOT regenerate the home pages with this script without porting those changes first.
 #!/usr/bin/env python3
 """Builds the site's first page (index.html) in he / en / ru / ar.
 
