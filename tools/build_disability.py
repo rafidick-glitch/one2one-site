@@ -79,7 +79,7 @@ def li(n, href, title, sub=""):
     x = re.sub(r'href="Step4.html"', f'href="{href}"', x)
     subhtml = f'<span style="display:block;font-size:20px;font-weight:400;color:#4A5A6E">{E(sub)}</span>' if sub else ""
     return re.sub(r'(<a href="[^"]*"[^>]*>).*?(</a>)', lambda m: m.group(1) + E(title) + subhtml + m.group(2), x, count=1, flags=re.S)
-items = [li(1,"D1.html","מבינים שצריך עזרה צמודה","לי, או לילד/ה שלי"), li(2,"D2.html","איזה מסלול מתאים לי","שר\"מ, ילד נכה, צה\"ל, נכה עבודה"),
+items = [li(1,"D1.html","מבינים שצריך עזרה צמודה","לי, לילד/ה שלי או למישהו ממשפחתי"), li(2,"D2.html","איזה מסלול מתאים לי","שר\"מ, ילד נכה, צה\"ל, נכה עבודה"),
  li(3,"D3.html","מסמכים רפואיים והרופא המטפל"), li(4,"D4.html","ביטוח לאומי: תביעה, ועדה והחלטה"), li(5,"D5.html","היתר מרשות האוכלוסין"),
  li(6,"Step7.html","חיפוש מטפל/ת"), li(7,"Step8.html","ראיונות ותיאום ציפיות"), li(8,"Step9.html","בחירה ורישום בתאגיד"),
  li(9,"Step10.html","ניהול ההעסקה ב-ONE2ONE"), li(10,"Step10b.html","סיום ההעסקה ופרידה מהעובדת")]
