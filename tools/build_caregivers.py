@@ -107,7 +107,7 @@ for c, g, n, e, d, col, st, sx, back in LANGS:
     T = json.load(open(src, encoding="utf-8"))
     secs = "\n".join(
         f'<details{" open" if i == 0 else ""}><summary><span class="ic">{ic}</span>{html.escape(title)}</summary><ul>' +
-        "".join(f"<li>{html.escape(x)}</li>" for x in items) + "</ul></details>"
+        "".join((lambda u,l: f'<li><a href="{u}" style="font-weight:700;color:var(--c)">{html.escape(l)}</a></li>')(*x.split("|",2)[1:]) if x.startswith("LINK|") else f"<li>{html.escape(x)}</li>" for x in items) + "</ul></details>"
         for i, (ic, title, items) in enumerate(T["sections"]))
     p = HEAD.format(lang=c, dir=d, title=f"ONE2ONE CARE – {n}", logo=LOGO).replace("</head>", CSS2 + "\n</head>") + "<body>\n" + header(c) + \
         f'<main class="cg" dir="{d}" style="--c:{col}"><div class="top">{flags(c)}<div class="g">{html.escape(g)}</div><h1>{html.escape(T["hello"])}</h1><p>{html.escape(T["intro"])}</p></div>\n{secs}\n' + \

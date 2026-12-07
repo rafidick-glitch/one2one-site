@@ -1,87 +1,95 @@
 {
-"hello": "Drepturile tale în Israel, în limba ta",
-"intro": "Aici găsești principalele drepturi ale unei îngrijitoare care locuiește la domiciliul persoanei îngrijite în Israel. Apasă pe un subiect pentru a citi mai mult.",
-"sections": [
-[
-"💰",
-"Salariul tău",
-[
-"Salariul nu poate fi niciodată mai mic decât salariul minim din Israel (actualizat periodic).",
-"Salariul se plătește până pe 9 ale lunii următoare, într-un cont bancar numai pe numele tău.",
-"În fiecare lună primești un fluturaș de salariu care arată ce s-a plătit și ce s-a reținut.",
-"Munca în ziua de odihnă săptămânală sau de sărbătoare se plătește în plus: 150% din plata pe o zi."
-]
-],
-[
-"🧾",
-"Rețineri permise",
-[
-"Din salariu se pot reține doar: impozitul legal, avansurile primite, locuința, jumătate din costul asigurării medicale și o datorie acceptată de tine în scris.",
-"Toate reținerile împreună nu pot depăși 25% din salariu într-o lună (cu excepția ultimei luni de muncă).",
-"Pașaportul îți aparține. Angajatorul nu îl poate păstra împotriva voinței tale."
-]
-],
-[
-"🌴",
-"Odihnă, sărbători și concediu",
-[
-"Odihnă săptămânală de 25 de ore consecutive, într-o zi convenită.",
-"9 zile de sărbătoare plătite pe an – sărbătorile tale sau cele israeliene.",
-"Concediu anual plătit: 16 zile pe an (14 zile fără zilele de odihnă). Datele se stabilesc cu angajatorul cu 14 zile înainte.",
-"Pauze rezonabile în timpul zilei și cel puțin 8 ore de odihnă la fiecare 24 de ore.",
-"Dacă persoana îngrijită este internată în spital: programul tău de lucru este de 8 ore ziua sau 7 ore noaptea."
-]
-],
-[
-"🏥",
-"Boală și asigurare medicală",
-[
-"Angajatorul trebuie să îți asigure asigurare medicală privată pe toată perioada muncii. Primești o copie a poliței de la compania de asigurări.",
-"Concediu medical: prima zi neplătită, zilele 2–3 plătite 50%, de la ziua 4 – 100%. Este nevoie de certificat medical.",
-"Acumulezi 1,5 zile de boală pentru fiecare lună de muncă, până la 90 de zile."
-]
-],
-[
-"🏦",
-"Pensie, indemnizație de concediere și recreere",
-[
-"După 6 luni de muncă angajatorul pune deoparte 12,5% din salariu: 6,5% pentru pensie și 6% pentru indemnizația de concediere.",
-"Banii pot fi păstrați într-un depozit al Autorității pentru Populație și Imigrație (PIBA). Îi primești când pleci definitiv din Israel.",
-"Atenție: dacă rămâi în Israel fără viză valabilă, pierzi lunar o parte din depozit – iar după 6 luni îl pierzi pe tot.",
-"Indemnizația de recreere (dmei havra'a): după un an întreg de muncă – 5 zile pe an, și mai multe zile cu vechimea."
-]
-],
-[
-"✍️",
-"Contractul tău",
-[
-"Semnezi două exemplare ale contractului: unul în ebraică sau engleză și unul în limba ta – ca să înțelegi mereu exact ce ai semnat.",
-"Primești o copie a contractului în limba ta.",
-"Dacă există diferențe între limbi, prevalează versiunea în engleză.",
-"Contractul poate înceta numai cu preaviz scris."
-]
-],
-[
-"🏠",
-"Locuință și muncă",
-[
-"Locuiești în casa persoanei îngrijite, într-o cameră potrivită – și poți rămâne până la 7 zile după încheierea muncii.",
-"Munca ta este îngrijirea acelei persoane. Treburile casnice pentru alți membri ai familiei, îngrijirea animalelor și condusul mașinii nu sunt incluse, decât dacă sunt scrise în Anexa A a contractului.",
-"Poți avea și folosi un telefon."
-]
-],
-[
-"📞",
-"Ajutor și numere de telefon",
-[
-"Centrul de apel PIBA pentru lucrători străini: 1-700-707-889",
-"Comisarul pentru drepturile lucrătorilor străini, Ministerul Muncii: 074-7696161 · ForeignR@labor.gov.il",
-"Ambasada țării tale în Israel",
-"Urgență: Poliția 100 · Ambulanța (MDA) 101"
-]
-]
-],
-"note": "Aceasta este informație generală, nu consultanță juridică. Sursa: Contractul Standard de Muncă al Autorității pentru Populație și Imigrație (PIBA).",
-"back": "Alte limbi",
-"home": "Acasă"
+ "hello": "Drepturile tale în Israel, în limba ta",
+ "intro": "Aici găsești principalele drepturi ale unei îngrijitoare care locuiește la domiciliul persoanei îngrijite în Israel. Apasă pe un subiect pentru a citi mai mult.",
+ "sections": [
+  [
+   "🔍",
+   "Cum găsesc o familie potrivită pentru mine?",
+   [
+    "ONE2ONE CARE are un sistem de căutare care pune în legătură îngrijitoarele cu familiile care caută o îngrijitoare.",
+    "LINK|https://app.one2onecaregiver.com/match/caregiver/?lang=ro|👉 Începe căutarea unei familii"
+   ]
+  ],
+  [
+   "💰",
+   "Salariul tău",
+   [
+    "Salariul nu poate fi niciodată mai mic decât salariul minim din Israel (actualizat periodic).",
+    "Salariul se plătește până pe 9 ale lunii următoare, într-un cont bancar numai pe numele tău.",
+    "În fiecare lună primești un fluturaș de salariu care arată ce s-a plătit și ce s-a reținut.",
+    "Munca în ziua de odihnă săptămânală sau de sărbătoare se plătește în plus: 150% din plata pe o zi."
+   ]
+  ],
+  [
+   "🧾",
+   "Rețineri permise",
+   [
+    "Din salariu se pot reține doar: impozitul legal, avansurile primite, locuința, jumătate din costul asigurării medicale și o datorie acceptată de tine în scris.",
+    "Toate reținerile împreună nu pot depăși 25% din salariu într-o lună (cu excepția ultimei luni de muncă).",
+    "Pașaportul îți aparține. Angajatorul nu îl poate păstra împotriva voinței tale."
+   ]
+  ],
+  [
+   "🌴",
+   "Odihnă, sărbători și concediu",
+   [
+    "Odihnă săptămânală de 25 de ore consecutive, într-o zi convenită.",
+    "9 zile de sărbătoare plătite pe an – sărbătorile tale sau cele israeliene.",
+    "Concediu anual plătit: 16 zile pe an (14 zile fără zilele de odihnă). Datele se stabilesc cu angajatorul cu 14 zile înainte.",
+    "Pauze rezonabile în timpul zilei și cel puțin 8 ore de odihnă la fiecare 24 de ore.",
+    "Dacă persoana îngrijită este internată în spital: programul tău de lucru este de 8 ore ziua sau 7 ore noaptea."
+   ]
+  ],
+  [
+   "🏥",
+   "Boală și asigurare medicală",
+   [
+    "Angajatorul trebuie să îți asigure asigurare medicală privată pe toată perioada muncii. Primești o copie a poliței de la compania de asigurări.",
+    "Concediu medical: prima zi neplătită, zilele 2–3 plătite 50%, de la ziua 4 – 100%. Este nevoie de certificat medical.",
+    "Acumulezi 1,5 zile de boală pentru fiecare lună de muncă, până la 90 de zile."
+   ]
+  ],
+  [
+   "🏦",
+   "Pensie, indemnizație de concediere și recreere",
+   [
+    "După 6 luni de muncă angajatorul pune deoparte 12,5% din salariu: 6,5% pentru pensie și 6% pentru indemnizația de concediere.",
+    "Banii pot fi păstrați într-un depozit al Autorității pentru Populație și Imigrație (PIBA). Îi primești când pleci definitiv din Israel.",
+    "Atenție: dacă rămâi în Israel fără viză valabilă, pierzi lunar o parte din depozit – iar după 6 luni îl pierzi pe tot.",
+    "Indemnizația de recreere (dmei havra'a): după un an întreg de muncă – 5 zile pe an, și mai multe zile cu vechimea."
+   ]
+  ],
+  [
+   "✍️",
+   "Contractul tău",
+   [
+    "Semnezi două exemplare ale contractului: unul în ebraică sau engleză și unul în limba ta – ca să înțelegi mereu exact ce ai semnat.",
+    "Primești o copie a contractului în limba ta.",
+    "Dacă există diferențe între limbi, prevalează versiunea în engleză.",
+    "Contractul poate înceta numai cu preaviz scris."
+   ]
+  ],
+  [
+   "🏠",
+   "Locuință și muncă",
+   [
+    "Locuiești în casa persoanei îngrijite, într-o cameră potrivită – și poți rămâne până la 7 zile după încheierea muncii.",
+    "Munca ta este îngrijirea acelei persoane. Treburile casnice pentru alți membri ai familiei, îngrijirea animalelor și condusul mașinii nu sunt incluse, decât dacă sunt scrise în Anexa A a contractului.",
+    "Poți avea și folosi un telefon."
+   ]
+  ],
+  [
+   "📞",
+   "Ajutor și numere de telefon",
+   [
+    "Centrul de apel PIBA pentru lucrători străini: 1-700-707-889",
+    "Comisarul pentru drepturile lucrătorilor străini, Ministerul Muncii: 074-7696161 · ForeignR@labor.gov.il",
+    "Ambasada țării tale în Israel",
+    "Urgență: Poliția 100 · Ambulanța (MDA) 101"
+   ]
+  ]
+ ],
+ "note": "Aceasta este informație generală, nu consultanță juridică. Sursa: Contractul Standard de Muncă al Autorității pentru Populație și Imigrație (PIBA).",
+ "back": "Alte limbi",
+ "home": "Acasă"
 }
