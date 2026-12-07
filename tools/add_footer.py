@@ -15,6 +15,8 @@ L = {
  "ar": ("مساعدة / اتصلوا بنا", "شروط الاستخدام (بالعبرية)", "سياسة الخصوصية (بالعبرية)", "rtl"),
 }
 # "Save ONE2ONE on your phone" (owner 2026-12-06): link in the footer + manifest/icons in <head> + the install helper script.
+QA = {"he": "שאלות ותשובות", "en": "Questions &amp; answers", "ru": "Вопросы и ответы", "ar": "أسئلة وأجوبة"}
+QA_URL = "https://app.one2onecaregiver.com/qa/?lang={}"
 PHONE = {"he": "📱 שמרו את ONE2ONE בטלפון", "en": "📱 Save ONE2ONE on your phone", "ru": "📱 Сохраните ONE2ONE в телефоне", "ar": "📱 احفظوا ONE2ONE في الهاتف"}
 HSTART, HEND = "<!--o2o-pwa-->", "<!--/o2o-pwa-->"
 HEAD = (HSTART + '<link rel="manifest" href="/pwa/manifest.webmanifest"><link rel="apple-touch-icon" href="/pwa/apple-touch-icon.png">'
@@ -42,17 +44,19 @@ for p in sorted(ROOT.rglob("*.html")):
     s = re.sub(re.escape(HSTART) + r".*?" + re.escape(HEND) + r"\n?", "", s, flags=re.S)
     if "</head>" in s: s = s.replace("</head>", HEAD + "</head>", 1)
     phone_a = f'<a href="#" onclick="window.O2O_INSTALL&&O2O_INSTALL.open();return false">{PHONE[lg]}</a>'
-    help_a = help_a + " · " + phone_a
+    qa_a = f'<a href="{QA_URL.format(lg)}">❓ {QA[lg]}</a>'
+    help_a = help_a + " · " + qa_a + " · " + phone_a
     if "<footer>" in s and 'terms.html">' in s:
         # big footer: put the help link first on the terms/privacy line (once)
         s = re.sub(r'<a href="[^"]*app\.one2onecaregiver\.com/help/[^"]*">[^<]*</a> · ', "", s)
         s = re.sub(r'<a href="#" onclick="window\.O2O_INSTALL[^"]*">[^<]*</a> · ', "", s)
+        s = re.sub(r'<a href="https://app\.one2onecaregiver\.com/qa/[^"]*">[^<]*</a> · ', "", s)
         s = re.sub(r'(<span>)(<a href="(?:\.\./)?terms\.html">)', r"\1" + help_a.replace("\\", r"\\") + r" · \2", s, count=1)
     else:
         bar = (f'{START}<div class="o2o-foot" dir="{d}" style="margin:40px 0 0;padding:22px 24px;border-top:2px solid #D5DEE8;'
                f'text-align:center;font-size:20px;line-height:1.8;font-family:inherit">'
                f'<a href="{HELP.format(lg)}" style="font-weight:700">{help_t}</a> · '
-               f'{phone_a} · '
+               f'{qa_a} · {phone_a} · '
                f'<a href="/terms.html">{terms_t}</a> · <a href="/privacy.html">{priv_t}</a></div>{END}\n')
         if p.name in ("terms.html", "privacy.html"):
             bar = bar.replace(f' · <a href="/terms.html">{terms_t}</a>' if p.name == "terms.html" else f' · <a href="/privacy.html">{priv_t}</a>', "")
