@@ -80,3 +80,18 @@
   window.O2O_INSTALL = { open: open, isMobile: isMobile, standalone: standalone };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { setTimeout(band, 1500); }); else setTimeout(band, 1500);
 })();
+
+/* Page visits for the owner's usage report (7.12.2026): one anonymous count per page view – no cookies, no IP, no personal data.
+   "First visit today" is a date kept in this browser only, so the report can show how many different visitors came each day. */
+(function () {
+  try {
+    if (window.__o2oHit) return; window.__o2oHit = 1;
+    if (/bot|crawl|spider|preview/i.test(navigator.userAgent || "")) return;
+    var day = new Date().toISOString().slice(0, 10), first = 0;
+    try { if (localStorage.getItem("o2o_seen_day") !== day) { localStorage.setItem("o2o_seen_day", day); first = 1; } } catch (e) {}
+    var body = JSON.stringify({ p: location.pathname.slice(0, 120), v: first });
+    var url = "https://app.one2onecaregiver.com/_api/hit";
+    if (navigator.sendBeacon) navigator.sendBeacon(url, new Blob([body], { type: "text/plain" }));
+    else fetch(url, { method: "POST", body: body, mode: "no-cors", keepalive: true });
+  } catch (e) {}
+})();
