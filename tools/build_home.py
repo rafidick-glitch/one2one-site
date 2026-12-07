@@ -1,4 +1,5 @@
 # WARNING (2026-12-06): public/index.html and en|ru|ar/index.html were hand-tuned after this script ran
+# NOTE (2026-12-07): en/ru/ar home + match pages are now copied from the Hebrew pages by tools/build_home_i18n.py.
 # (no "מי אתם?" heading, compact band, .ph blurred-photo frames, mobile CSS, slim header).
 # Do NOT regenerate the home pages with this script without porting those changes first.
 #!/usr/bin/env python3
