@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /soon
+
+Sitemap: https://one2onecaregiver.com/sitemap.xml
