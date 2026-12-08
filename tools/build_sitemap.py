@@ -64,6 +64,17 @@ for code in CAREGIVER_LANGS:
     if os.path.exists(os.path.join(ROOT, rel)):
         entries.append((rel, cg_alts_with_default, "0.8", CAREGIVER_LANGS[code]))
 
+# Q&A pages (built by tools/build_qa_pages.py): /qa/<lang>/ and /qa/<lang>/<id>
+QA_LANGS = ["he", "en", "ru", "ar"]
+qa_root = os.path.join(ROOT, "qa")
+if os.path.isdir(qa_root):
+    qa_files = sorted({f for l in QA_LANGS if os.path.isdir(os.path.join(qa_root, l)) for f in os.listdir(os.path.join(qa_root, l)) if f.endswith(".html")},
+                      key=lambda f: (f != "index.html", int(f[:-5]) if f[:-5].isdigit() else 0))
+    for f in qa_files:
+        alts = {l: url_of(f"qa/{l}/{f}") for l in QA_LANGS if os.path.exists(os.path.join(qa_root, l, f))}
+        for l in alts:
+            entries.append((f"qa/{l}/{f}", alts, "0.8" if f == "index.html" else "0.6", l))
+
 lines = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
 for rel, alts, prio, _ in entries:
