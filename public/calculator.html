@@ -48,7 +48,7 @@
 <div class="row"><label for="month">באיזה חודש העסקה אתם?<span class="hint">הפרשה לפנסיה מתחילה מהחודש השביעי</span></label><select id="month"><option value="1">חודשים 1–6</option><option value="7" selected>מהחודש השביעי</option></select></div>
 <div class="row"><label for="level">רמת גמלת הסיעוד מביטוח לאומי<span class="hint">בהעסקה ישירה, הגמלה ניתנת בכסף</span></label><select id="level"><option value="0">אין גמלה / לא ידוע</option><option value="1">רמה 1</option><option value="2">רמה 2</option><option value="3">רמה 3</option><option value="4">רמה 4</option><option value="5">רמה 5</option><option value="6">רמה 6</option></select></div>
 <div class="row"><label for="housing">ניכוי מגורים (לא חובה)<span class="hint">מותר לנכות עד התקרה לפי האזור</span></label><select id="housing"><option value="">בלי ניכוי</option><option value="housing_cap_tel_aviv">תל אביב</option><option value="housing_cap_jerusalem">ירושלים</option><option value="housing_cap_center">מרכז</option><option value="housing_cap_north_south">חיפה, צפון ודרום</option></select></div>
-<div class="row"><label for="med">ניכוי השתתפות בביטוח רפואי (לא חובה)<span class="hint">עד <b id="medcap">168.80</b> ₪ בחודש</span></label><input id="med" type="checkbox"></div>
+<div class="row"><label for="med">ניכוי השתתפות בביטוח רפואי (לא חובה)<span class="hint">עד מחצית מעלות הפוליסה, ולא יותר מ-<b id="medcap">168.80</b> ₪ בחודש</span></label><input id="med" type="checkbox"></div>
 <div class="row"><label for="ins">כמה עולה לכם פוליסת הביטוח הרפואי בחודש?<span class="hint">אם לא ידוע, השאירו 0. חובה לבטח אותה</span></label><input id="ins" type="number" inputmode="decimal" min="0" step="1" value="0"></div>
 <div class="warn" id="w-min">השכר שהזנתם נמוך משכר המינימום. אסור לשלם פחות משכר המינימום, והחישוב נעשה לפי שכר המינימום.</div>
 <div class="warn" id="w-25">הניכויים יחד מוגבלים ל-25% מהשכר, ולכן החישוב מנכה רק עד התקרה.</div>
@@ -96,9 +96,10 @@ function calc(){
   var b=parseFloat(base.value)||0; $("w-min").style.display=b<minw?"block":"none"; if(b<minw) b=minw;
   var rest=+$("rest").value, restPay=up((b/V.daily_wage_divisor+b/V.hourly_wage_divisor)*V.weekly_rest_pay_rate/100*rest); /* day wage + one hour, ×150% – same formula as the management system */
   var gross=up(b)+restPay;
-  var h=$("housing").value?V[$("housing").value]:0, m=$("med").checked?V.medical_insurance_deduction_cap:0, ded=h+m, cap=gross*0.25;
+  var ins=Math.max(0,parseFloat($("ins").value)||0), mcap=V.medical_insurance_deduction_cap;
+  var h=$("housing").value?V[$("housing").value]:0, m=$("med").checked?(ins>0?Math.min(mcap,ins/2):mcap):0, ded=h+m, cap=gross*0.25;
   $("w-25").style.display=ded>cap?"block":"none"; if(ded>cap) ded=cap; ded=Math.floor(ded);
-  var ni=gross*V.national_insurance_employer_rate/100, ins=Math.max(0,parseFloat($("ins").value)||0);
+  var ni=gross*V.national_insurance_employer_rate/100;
   var sev=b*V.severance_reserve_rate_conservative/100, pen=+$("month").value>=7?b*V.pension_employer_component_rate/100:0, conv=5*V.convalescence_day_rate_2026/12;
   var total=gross-ded+ni+ins+sev+pen+conv, lv=+$("level").value, ben=lv?V["care_cash_level_"+lv]:0;
   $("r-base").textContent=fmt(up(b)); $("r-rest").textContent=fmt(restPay); $("r-ded").textContent=(ded?"−":"")+fmt(ded);
