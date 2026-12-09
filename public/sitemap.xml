@@ -2081,8 +2081,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://one2onecaregiver.com/Step9c"/>
   </url>
   <url>
+    <loc>https://one2onecaregiver.com/calculator</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://one2onecaregiver.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/en/"/>
@@ -2092,7 +2097,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/en/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/en/"/>
@@ -2102,7 +2107,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/ru/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/en/"/>
@@ -2112,7 +2117,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/ar/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/en/"/>
@@ -2132,7 +2137,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/caregivers/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/caregivers/en"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://one2onecaregiver.com/caregivers/hi"/>
@@ -2146,7 +2151,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/caregivers/en</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/caregivers/en"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://one2onecaregiver.com/caregivers/hi"/>
@@ -2160,7 +2165,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/caregivers/hi</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/caregivers/en"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://one2onecaregiver.com/caregivers/hi"/>
@@ -2174,7 +2179,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/caregivers/ne</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/caregivers/en"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://one2onecaregiver.com/caregivers/hi"/>
@@ -2188,7 +2193,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/caregivers/ro</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/caregivers/en"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://one2onecaregiver.com/caregivers/hi"/>
@@ -2202,7 +2207,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/caregivers/ru</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/caregivers/en"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://one2onecaregiver.com/caregivers/hi"/>
@@ -2216,7 +2221,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/caregivers/si</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/caregivers/en"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://one2onecaregiver.com/caregivers/hi"/>
@@ -2230,7 +2235,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/caregivers/th</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/caregivers/en"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://one2onecaregiver.com/caregivers/hi"/>
@@ -2244,7 +2249,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/caregivers/tl</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/caregivers/en"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://one2onecaregiver.com/caregivers/hi"/>
@@ -2258,7 +2263,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/"/>
@@ -2268,7 +2273,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/"/>
@@ -2278,7 +2283,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ru/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/"/>
@@ -2288,7 +2293,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/"/>
@@ -2298,7 +2303,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/1</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/1"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/1"/>
@@ -2308,7 +2313,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/1</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/1"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/1"/>
@@ -2318,7 +2323,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ru/1</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/1"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/1"/>
@@ -2328,7 +2333,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/1</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/1"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/1"/>
@@ -2338,7 +2343,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/2</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/2"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/2"/>
@@ -2348,7 +2353,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/2</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/2"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/2"/>
@@ -2358,7 +2363,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ru/2</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/2"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/2"/>
@@ -2368,7 +2373,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/2</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/2"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/2"/>
@@ -2378,7 +2383,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/3</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/3"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/3"/>
@@ -2388,7 +2393,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/3</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/3"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/3"/>
@@ -2398,7 +2403,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ru/3</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/3"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/3"/>
@@ -2408,7 +2413,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/3</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/3"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/3"/>
@@ -2418,7 +2423,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/4</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/4"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/4"/>
@@ -2428,7 +2433,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/4</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/4"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/4"/>
@@ -2438,7 +2443,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ru/4</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/4"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/4"/>
@@ -2448,7 +2453,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/4</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/4"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/4"/>
@@ -2458,7 +2463,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/5</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/5"/>
@@ -2468,7 +2473,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/5</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/5"/>
@@ -2478,7 +2483,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ru/5</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/5"/>
@@ -2488,7 +2493,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/5</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/5"/>
@@ -2498,7 +2503,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/6</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/6"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/6"/>
@@ -2508,7 +2513,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/6</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/6"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/6"/>
@@ -2518,7 +2523,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ru/6</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/6"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/6"/>
@@ -2528,7 +2533,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/6</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/6"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/6"/>
@@ -2538,7 +2543,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/7</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/7"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/7"/>
@@ -2548,7 +2553,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/7</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/7"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/7"/>
@@ -2558,7 +2563,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ru/7</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/7"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/7"/>
@@ -2568,7 +2573,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/7</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/7"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/7"/>
@@ -2578,7 +2583,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/8</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/8"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/8"/>
@@ -2588,7 +2593,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/8</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/8"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/8"/>
@@ -2598,7 +2603,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ru/8</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/8"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/8"/>
@@ -2608,7 +2613,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/8</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/8"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/8"/>
@@ -2618,7 +2623,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/9</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/9"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/9"/>
@@ -2628,7 +2633,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/9</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/9"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/9"/>
@@ -2638,7 +2643,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ru/9</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/9"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/9"/>
@@ -2648,7 +2653,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/9</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/9"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/9"/>
@@ -2658,7 +2663,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/10</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/10"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/10"/>
@@ -2668,7 +2673,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/10</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/10"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/10"/>
@@ -2678,7 +2683,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ru/10</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/10"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/10"/>
@@ -2688,7 +2693,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/10</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/10"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/10"/>
@@ -2698,7 +2703,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/11</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/11"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/11"/>
@@ -2708,7 +2713,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/11</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/11"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/11"/>
@@ -2718,7 +2723,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ru/11</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/11"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/11"/>
@@ -2728,7 +2733,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/11</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/11"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/11"/>
@@ -2738,7 +2743,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/12</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/12"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/12"/>
@@ -2748,7 +2753,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/12</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/12"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/12"/>
@@ -2758,7 +2763,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ru/12</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/12"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/12"/>
@@ -2768,7 +2773,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/12</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/12"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/12"/>
@@ -2778,7 +2783,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/13</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/13"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/13"/>
@@ -2788,7 +2793,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/13</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/13"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/13"/>
@@ -2798,7 +2803,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ru/13</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/13"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/13"/>
@@ -2808,7 +2813,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/13</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/13"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/13"/>
@@ -2818,7 +2823,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/14</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/14"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/14"/>
@@ -2828,7 +2833,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/14</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/14"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/14"/>
@@ -2838,7 +2843,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ru/14</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/14"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/14"/>
@@ -2848,7 +2853,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/14</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/14"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/14"/>
@@ -2988,7 +2993,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/18</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/18"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/18"/>
@@ -3738,7 +3743,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/37</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/37"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/37"/>
@@ -3908,7 +3913,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/41</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/41"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/41"/>
@@ -4148,7 +4153,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/47</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/47"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/47"/>
@@ -5618,7 +5623,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/84</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/84"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/84"/>
@@ -5668,7 +5673,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/85</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/85"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/85"/>
@@ -7298,7 +7303,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/126</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/126"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/126"/>
@@ -7308,7 +7313,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/126</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/126"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/126"/>
@@ -7328,7 +7333,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/126</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/126"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/126"/>
@@ -7908,7 +7913,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/206</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/206"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/206"/>
@@ -7938,7 +7943,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/207</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/207"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/207"/>
@@ -7978,7 +7983,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/208</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/208"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/208"/>
@@ -8268,7 +8273,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/215</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/215"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/215"/>
@@ -8298,7 +8303,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/216</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/216"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/216"/>
@@ -8938,7 +8943,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/232</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/232"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/232"/>
@@ -8988,7 +8993,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/233</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/233"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/233"/>
@@ -9058,7 +9063,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/235</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/235"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/235"/>
@@ -9068,7 +9073,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/235</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/235"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/235"/>
@@ -9088,7 +9093,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/235</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/235"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/235"/>
@@ -9098,7 +9103,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/236</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/236"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/236"/>
@@ -9108,7 +9113,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/236</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/236"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/236"/>
@@ -9118,7 +9123,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ru/236</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/236"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/236"/>
@@ -9128,7 +9133,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/236</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/236"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/236"/>
