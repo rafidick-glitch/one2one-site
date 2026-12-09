@@ -44,7 +44,7 @@
 <section class="calc" aria-labelledby="h-in">
 <h2 id="h-in">1. הפרטים שלכם</h2>
 <div class="row"><label for="base">שכר בסיס חודשי (ברוטו)<span class="hint">לא פחות משכר המינימום: <b id="minw">6,443.85</b> ₪</span></label><input id="base" type="number" inputmode="decimal" min="0" step="1"></div>
-<div class="row"><label for="rest">כמה ימי מנוחה (שבתות) בחודש היא עובדת?<span class="hint">על כל יום מנוחה שהיא עובדת משלמים 150% משכר יום</span></label><select id="rest"><option value="0">0 – יוצאת לכל המנוחות</option><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+<div class="row"><label for="rest">כמה ימי מנוחה (שבתות) בחודש היא עובדת?<span class="hint">על כל יום מנוחה שהיא עובדת משלמים 150% משכר יום ועוד שעה</span></label><select id="rest"><option value="0">0 – יוצאת לכל המנוחות</option><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
 <div class="row"><label for="month">באיזה חודש העסקה אתם?<span class="hint">הפרשה לפנסיה מתחילה מהחודש השביעי</span></label><select id="month"><option value="1">חודשים 1–6</option><option value="7" selected>מהחודש השביעי</option></select></div>
 <div class="row"><label for="level">רמת גמלת הסיעוד מביטוח לאומי<span class="hint">בהעסקה ישירה, הגמלה ניתנת בכסף</span></label><select id="level"><option value="0">אין גמלה / לא ידוע</option><option value="1">רמה 1</option><option value="2">רמה 2</option><option value="3">רמה 3</option><option value="4">רמה 4</option><option value="5">רמה 5</option><option value="6">רמה 6</option></select></div>
 <div class="row"><label for="housing">ניכוי מגורים (לא חובה)<span class="hint">מותר לנכות עד התקרה לפי האזור</span></label><select id="housing"><option value="">בלי ניכוי</option><option value="housing_cap_tel_aviv">תל אביב</option><option value="housing_cap_jerusalem">ירושלים</option><option value="housing_cap_center">מרכז</option><option value="housing_cap_north_south">חיפה, צפון ודרום</option></select></div>
@@ -83,7 +83,7 @@
 <script>
 (function(){
 /* Defaults = the values table at build time; replaced by the live admin values (app /_api/public-values). */
-var V={minimum_wage_monthly:6443.85,national_insurance_employer_rate:3.6,pension_employer_component_rate:6.5,severance_reserve_rate_conservative:8.33,convalescence_day_rate_2026:451.5,medical_insurance_deduction_cap:168.8,weekly_rest_pay_rate:150,daily_wage_divisor:25,housing_cap_tel_aviv:1257,housing_cap_jerusalem:1095,housing_cap_center:1030,housing_cap_north_south:999,care_cash_level_1:1708,care_cash_level_2:2484,care_cash_level_3:3478,care_cash_level_4:4471,care_cash_level_5:5465,care_cash_level_6:6458};
+var V={minimum_wage_monthly:6443.85,national_insurance_employer_rate:3.6,pension_employer_component_rate:6.5,severance_reserve_rate_conservative:8.33,convalescence_day_rate_2026:451.5,medical_insurance_deduction_cap:168.8,weekly_rest_pay_rate:150,daily_wage_divisor:25,hourly_wage_divisor:182,housing_cap_tel_aviv:1257,housing_cap_jerusalem:1095,housing_cap_center:1030,housing_cap_north_south:999,care_cash_level_1:1708,care_cash_level_2:2484,care_cash_level_3:3478,care_cash_level_4:4471,care_cash_level_5:5465,care_cash_level_6:6458};
 var $=function(i){return document.getElementById(i)};
 var fmt=function(x){return Math.round(x).toLocaleString("he-IL")+" ₪"};
 var up=function(x){return Math.ceil(x-1e-9)+0};
@@ -94,7 +94,7 @@ function calc(){
   $("nir").textContent=V.national_insurance_employer_rate; $("sevr").textContent=V.severance_reserve_rate_conservative; $("penr").textContent=V.pension_employer_component_rate;
   if(!touched&&!base.value) base.value=minw;
   var b=parseFloat(base.value)||0; $("w-min").style.display=b<minw?"block":"none"; if(b<minw) b=minw;
-  var rest=+$("rest").value, restPay=up(b/V.daily_wage_divisor*V.weekly_rest_pay_rate/100*rest);
+  var rest=+$("rest").value, restPay=up((b/V.daily_wage_divisor+b/V.hourly_wage_divisor)*V.weekly_rest_pay_rate/100*rest); /* day wage + one hour, ×150% – same formula as the management system */
   var gross=up(b)+restPay;
   var h=$("housing").value?V[$("housing").value]:0, m=$("med").checked?V.medical_insurance_deduction_cap:0, ded=h+m, cap=gross*0.25;
   $("w-25").style.display=ded>cap?"block":"none"; if(ded>cap) ded=cap; ded=Math.floor(ded);
