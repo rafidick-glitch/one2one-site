@@ -2,6 +2,8 @@
    Phone: a small one-time band "📱 Want ONE2ONE on your home screen? Add" (Android: real install prompt; iPhone: short how-to).
    Computer: window.O2O_INSTALL.open() shows a QR code to scan and a WhatsApp "send to my phone" link.
    Include with <script src="/pwa/install.js" data-banner="1" defer></script> (data-banner="0": no band, button only). */
+/* Microsoft Clarity on the public website (owner 8.12.2026) */
+(function(){try{var s=document.createElement("script");s.src="/pwa/clarity.js";s.async=true;(document.head||document.documentElement).appendChild(s);}catch(e){}})();
 (function () {
   if (window.O2O_INSTALL) return;
   var me = document.currentScript, BANNER = !me || me.getAttribute("data-banner") !== "0";

@@ -93,7 +93,7 @@ def page(lang, d, title, desc, canonical, alternates, body, jsonld=None):
 {g}
 </main>
 <footer class="wrap">© ONE2ONE CARE · <a href="mailto:support@one2onecaregiver.com">support@one2onecaregiver.com</a></footer>
-<script src="/values.js" defer></script>
+<script src="/values.js" defer></script><script src="/pwa/clarity.js" defer></script>
 </body>
 </html>
 """
