@@ -33,6 +33,8 @@ def extract_from_app(path):
     s = open(path, encoding="utf-8").read()
     data = json.loads(re.search(r"const DATA = (\{.*?\});\n", s).group(1))
     vdef = json.loads(re.search(r"const VDEF = (\{.*?\});", s).group(1))
+    for lang in data:  # hidden questions (duplicates, owner 9.12.2026) get no page
+        data[lang]["items"] = [i for i in data[lang]["items"] if not i.get("hidden")]
     os.makedirs(os.path.dirname(DATA_FILE), exist_ok=True)
     json.dump({"data": data, "vdef": vdef}, open(DATA_FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 

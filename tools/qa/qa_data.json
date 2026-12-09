@@ -628,7 +628,7 @@
      "id": 60,
      "s": 4,
      "q": "מה מותר לנכות מהשכר, ועד כמה?",
-     "a": "מגורים – עד תקרה לפי אזור. מ-1.9.2026: תל אביב {{housing_cap_tel_aviv}} ₪, ירושלים {{housing_cap_jerusalem}} ₪, מרכז {{housing_cap_center}} ₪, חיפה, צפון ודרום {{housing_cap_north_south}} ₪. התקרה כוללת ריהוט, מים וארנונה. מגורים וביטוח רפואי יחד לא יעלו על 25% מהשכר. הניכוי מותר רק אם סוכם בחוזה.",
+     "a": "מותר לנכות רק מה שסוכם בחוזה, ורק עד התקרות שבחוק:\n• מגורים – עד תקרה לפי אזור. מ-1.9.2026: תל אביב {{housing_cap_tel_aviv}} ₪, ירושלים {{housing_cap_jerusalem}} ₪, מרכז {{housing_cap_center}} ₪, חיפה, צפון ודרום {{housing_cap_north_south}} ₪. התקרה כוללת ריהוט, מכשירי חשמל, מים וארנונה.\n• ביטוח רפואי – עד מחצית ממה שהמעסיק שילם על הפוליסה, ולא יותר מ-{{medical_insurance_deduction_cap}} ₪ לחודש.\n• מגורים וביטוח רפואי יחד – לא יותר מ-25% מהשכר.\nאסור לנכות את דמי הביטוח הלאומי של המעסיק, ואסור לנכות את התשלומים במקום פנסיה.",
      "src": {
       "name": "רשות האוכלוסין – חוזר אגרות וניכויים 2026",
       "url": "https://www.gov.il/BlobFolder/policy/circular2026/he/circular2026.pdf"
@@ -972,16 +972,6 @@
      "src": {
       "name": "כל זכות – מדריך להעסקה",
       "url": "https://www.kolzchut.org.il/he/מדריך_להעסקת_עובד_זר_בסיעוד"
-     }
-    },
-    {
-     "id": 95,
-     "s": 6,
-     "q": "מותר לגבות ממנה חלק מעלות המגורים?",
-     "a": "כן, בניכוי מהשכר, רק אם סוכם בחוזה, ועד תקרה לפי אזור. מ-1.9.2026: תל אביב {{housing_cap_tel_aviv}} ₪, ירושלים {{housing_cap_jerusalem}} ₪, מרכז {{housing_cap_center}} ₪, חיפה, צפון ודרום {{housing_cap_north_south}} ₪. התקרה כוללת ריהוט, מים וארנונה, ומגורים וביטוח רפואי יחד לא יעלו על 25% מהשכר.",
-     "src": {
-      "name": "רשות האוכלוסין – חוזר 2026",
-      "url": "https://www.gov.il/BlobFolder/policy/circular2026/he/circular2026.pdf"
      }
     },
     {
@@ -2413,7 +2403,7 @@
      "id": 60,
      "s": 4,
      "q": "What may be deducted from the salary, and how much?",
-     "a": "Housing – up to a cap by area. From 1.9.2026: Tel Aviv ₪{{housing_cap_tel_aviv}}, Jerusalem ₪{{housing_cap_jerusalem}}, Center ₪{{housing_cap_center}}, Haifa, North and South ₪{{housing_cap_north_south}}. The cap includes furniture, water and municipal tax. Housing and medical insurance together may not exceed 25% of the salary. The deduction is allowed only if agreed in the contract.",
+     "a": "Only what was agreed in the contract may be deducted, and only up to the legal caps:\n• Housing – up to a cap by area. From 1.9.2026: Tel Aviv {{housing_cap_tel_aviv}} ₪, Jerusalem {{housing_cap_jerusalem}} ₪, Center {{housing_cap_center}} ₪, Haifa, North and South {{housing_cap_north_south}} ₪. The cap includes furniture, appliances, water and municipal tax (arnona).\n• Medical insurance – up to half of what the employer paid for the policy, and no more than {{medical_insurance_deduction_cap}} ₪ a month.\n• Housing and medical insurance together – no more than 25% of the pay.\nThe employer's National Insurance contributions and the payments instead of a pension may not be deducted.",
      "src": {
       "name": "רשות האוכלוסין – חוזר אגרות וניכויים 2026",
       "url": "https://www.gov.il/BlobFolder/policy/circular2026/he/circular2026.pdf"
@@ -2757,16 +2747,6 @@
      "src": {
       "name": "כל זכות – מדריך להעסקה",
       "url": "https://www.kolzchut.org.il/he/מדריך_להעסקת_עובד_זר_בסיעוד"
-     }
-    },
-    {
-     "id": 95,
-     "s": 6,
-     "q": "May she be charged part of the housing cost?",
-     "a": "Yes, as a deduction from the salary, only if agreed in the contract, and up to a cap by area. From 1.9.2026: Tel Aviv ₪{{housing_cap_tel_aviv}}, Jerusalem ₪{{housing_cap_jerusalem}}, Center ₪{{housing_cap_center}}, Haifa, North and South ₪{{housing_cap_north_south}}. The cap includes furniture, water and municipal tax, and housing and medical insurance together may not exceed 25% of the salary.",
-     "src": {
-      "name": "רשות האוכלוסין – חוזר 2026",
-      "url": "https://www.gov.il/BlobFolder/policy/circular2026/he/circular2026.pdf"
      }
     },
     {
@@ -4198,7 +4178,7 @@
      "id": 60,
      "s": 4,
      "q": "Что можно удерживать из зарплаты и сколько?",
-     "a": "Жильё – до предела по району. С 1.9.2026: Тель-Авив {{housing_cap_tel_aviv}} ₪, Иерусалим {{housing_cap_jerusalem}} ₪, Центр {{housing_cap_center}} ₪, Хайфа, Север и Юг {{housing_cap_north_south}} ₪. Предел включает мебель, воду и арнону. Жильё и медицинская страховка вместе не могут превышать 25% зарплаты. Удержание разрешено, только если оно согласовано в договоре.",
+     "a": "Удерживать можно только то, что согласовано в договоре, и только в пределах установленных законом потолков:\n• Жильё – до потолка по району. С 1.9.2026: Тель-Авив {{housing_cap_tel_aviv}} ₪, Иерусалим {{housing_cap_jerusalem}} ₪, Центр {{housing_cap_center}} ₪, Хайфа, Север и Юг {{housing_cap_north_south}} ₪. Потолок включает мебель, электроприборы, воду и арнону.\n• Медицинская страховка – не более половины того, что работодатель заплатил за полис, и не более {{medical_insurance_deduction_cap}} ₪ в месяц.\n• Жильё и медицинская страховка вместе – не более 25% зарплаты.\nНельзя удерживать взносы работодателя в Битуах Леуми и выплаты вместо пенсии.",
      "src": {
       "name": "רשות האוכלוסין – חוזר אגרות וניכויים 2026",
       "url": "https://www.gov.il/BlobFolder/policy/circular2026/he/circular2026.pdf"
@@ -4542,16 +4522,6 @@
      "src": {
       "name": "כל זכות – מדריך להעסקה",
       "url": "https://www.kolzchut.org.il/he/מדריך_להעסקת_עובד_זר_בסיעוד"
-     }
-    },
-    {
-     "id": 95,
-     "s": 6,
-     "q": "Можно ли брать с неё часть стоимости жилья?",
-     "a": "Да, удержанием из зарплаты, только если это согласовано в договоре, и до предела по району. С 1.9.2026: Тель-Авив {{housing_cap_tel_aviv}} ₪, Иерусалим {{housing_cap_jerusalem}} ₪, Центр {{housing_cap_center}} ₪, Хайфа, Север и Юг {{housing_cap_north_south}} ₪. Предел включает мебель, воду и арнону, а жильё и медицинская страховка вместе не могут превышать 25% зарплаты.",
-     "src": {
-      "name": "רשות האוכלוסין – חוזר 2026",
-      "url": "https://www.gov.il/BlobFolder/policy/circular2026/he/circular2026.pdf"
      }
     },
     {
@@ -5983,7 +5953,7 @@
      "id": 60,
      "s": 4,
      "q": "ما المسموح خصمه من الأجر، وكم؟",
-     "a": "السكن – حتى سقف حسب المنطقة. منذ 1.9.2026: تل أبيب {{housing_cap_tel_aviv}} ₪، القدس {{housing_cap_jerusalem}} ₪، المركز {{housing_cap_center}} ₪، حيفا والشمال والجنوب {{housing_cap_north_south}} ₪. يشمل السقف الأثاث والماء والأرنونا. السكن والتأمين الصحي معاً لا يتجاوزان 25% من الأجر. الخصم مسموح فقط إذا اتُّفق عليه في العقد.",
+     "a": "يجوز الخصم فقط لما اتُّفق عليه في العقد، وحتى السقوف التي يحددها القانون فقط:\n• السكن – حتى سقف حسب المنطقة. من 1.9.2026: تل أبيب {{housing_cap_tel_aviv}} ₪، القدس {{housing_cap_jerusalem}} ₪، المركز {{housing_cap_center}} ₪، حيفا والشمال والجنوب {{housing_cap_north_south}} ₪. يشمل السقف الأثاث والأجهزة الكهربائية والمياه والأرنونا.\n• التأمين الطبي – حتى نصف ما دفعه المشغّل على البوليصة، وليس أكثر من {{medical_insurance_deduction_cap}} ₪ شهريًا.\n• السكن والتأمين الطبي معًا – ليس أكثر من 25% من الأجر.\nلا يجوز خصم اشتراكات المشغّل في التأمين الوطني ولا الدفعات بدل التقاعد.",
      "src": {
       "name": "רשות האוכלוסין – חוזר אגרות וניכויים 2026",
       "url": "https://www.gov.il/BlobFolder/policy/circular2026/he/circular2026.pdf"
@@ -6327,16 +6297,6 @@
      "src": {
       "name": "כל זכות – מדריך להעסקה",
       "url": "https://www.kolzchut.org.il/he/מדריך_להעסקת_עובד_זר_בסיעוד"
-     }
-    },
-    {
-     "id": 95,
-     "s": 6,
-     "q": "هل يجوز تحصيل جزء من تكلفة السكن منها؟",
-     "a": "نعم، بخصم من الأجر، فقط إذا اتُّفق عليه في العقد، وحتى سقف حسب المنطقة. منذ 1.9.2026: تل أبيب {{housing_cap_tel_aviv}} ₪، القدس {{housing_cap_jerusalem}} ₪، المركز {{housing_cap_center}} ₪، حيفا والشمال والجنوب {{housing_cap_north_south}} ₪. يشمل السقف الأثاث والماء والأرنونا، والسكن والتأمين الصحي معاً لا يتجاوزان 25% من الأجر.",
-     "src": {
-      "name": "רשות האוכלוסין – חוזר 2026",
-      "url": "https://www.gov.il/BlobFolder/policy/circular2026/he/circular2026.pdf"
      }
     },
     {
