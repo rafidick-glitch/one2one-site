@@ -111,6 +111,15 @@ def org_ld():
     }, ensure_ascii=False)
 
 
+# Owner 9.12.2026: descriptions written by hand for the most important pages (shown under the title in Google).
+DESC_OVERRIDE = {
+    "index.html": "יקירכם מתקשה לתפקד לבד? ONE2ONE מלווה אתכם צעד אחר צעד, ברגישות ובמסגרת החוק: איך מקבלים היתר, מוצאים מטפלת ומעסיקים אותה כחוק.",
+    "en/index.html": "Is your loved one struggling to cope alone? ONE2ONE guides you step by step, with sensitivity and within the law: how to get a permit, find a caregiver and employ her legally.",
+    "ru/index.html": "Вашему близкому трудно справляться одному? ONE2ONE сопровождает вас шаг за шагом, бережно и в рамках закона: как получить разрешение, найти сиделку и оформить её по закону.",
+    "ar/index.html": "هل يجد عزيزكم صعوبة في تدبّر أموره وحده؟ يرافقكم ONE2ONE خطوة بخطوة، بحساسية وضمن إطار القانون: كيف تحصلون على تصريح، وتجدون مقدّمة رعاية وتشغّلونها وفق القانون.",
+    "caregivers/index.html": "Salary, allowed deductions, rest days, holidays, vacation, sick pay, pension and your contract – explained in your language, with official sources. Free.",
+}
+
 def process(rel):
     path = os.path.join(ROOT, rel)
     src = open(path, encoding="utf-8").read()
@@ -140,7 +149,7 @@ def process(rel):
         desc = html.unescape(dm.group(1)) if dm else None
     add = []
     if not has_desc:
-        desc = describe(body, h1)
+        desc = DESC_OVERRIDE.get(rel) or describe(body, h1)
         add.append(f'<meta name="description" content="{html.escape(desc)}">')
     canon = url_of(rel)
     if not re.search(r'rel=["\']canonical["\']', head, re.I):

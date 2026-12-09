@@ -83,7 +83,7 @@ os.makedirs(OUT, exist_ok=True)
 cards = "\n".join(
     f'<a class="lang" href="{c}.html" lang="{c}" style="--c:{col}">{flags(c)}<span class="g">{html.escape(g)}</span><span class="n">{html.escape(n)}</span><span class="e">{html.escape(e)}</span></a>'
     for c, g, n, e, d, col, *_ in LANGS)
-page = HEAD.format(lang="en", dir="ltr", title="ONE2ONE CARE – Caregivers: choose your language", logo=LOGO) + "<body>\n" + header() + \
+page = HEAD.format(lang="en", dir="ltr", title="ONE2ONE CARE – Your rights as a caregiver in Israel – in your language", logo=LOGO) + "<body>\n" + header() + \
     f'<main><h1>Choose your language</h1><p class="sub">Caregivers\' area · ONE2ONE CARE</p>\n<div class="grid">\n{cards}\n</div></main>\n</body>\n</html>\n'
 open(f"{OUT}/index.html", "w", encoding="utf-8").write(page)
 
@@ -109,7 +109,7 @@ for c, g, n, e, d, col, st, sx, back in LANGS:
         f'<details{" open" if i == 0 else ""}><summary><span class="ic">{ic}</span>{html.escape(title)}</summary><ul>' +
         "".join((lambda u,l: f'<li><a href="{u}" style="font-weight:700;color:var(--c)">{html.escape(l)}</a></li>')(*x.split("|",2)[1:]) if x.startswith("LINK|") else f"<li>{html.escape(x)}</li>" for x in items) + "</ul></details>"
         for i, (ic, title, items) in enumerate(T["sections"]))
-    p = HEAD.format(lang=c, dir=d, title=f"ONE2ONE CARE – {n}", logo=LOGO).replace("</head>", CSS2 + '<style>.cg .ffm{display:none}@media (max-width:760px){.ffh{display:none !important}.cg .top{position:relative}.cg .ffm{display:inline-block;position:absolute;left:0;top:0;background:#1E7BE0;color:#fff;padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap}.cg .top .fl{justify-content:flex-end}}</style>' + "\n</head>") + "<body>\n" + header(c) + \
+    p = HEAD.format(lang=c, dir=d, title=f"ONE2ONE CARE – {T['hello']}", logo=LOGO).replace("</head>", CSS2 + '<style>.cg .ffm{display:none}@media (max-width:760px){.ffh{display:none !important}.cg .top{position:relative}.cg .ffm{display:inline-block;position:absolute;left:0;top:0;background:#1E7BE0;color:#fff;padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap}.cg .top .fl{justify-content:flex-end}}</style>' + "\n</head>") + "<body>\n" + header(c) + \
         f'<main class="cg" dir="{d}" style="--c:{col}"><div class="top">'+(f'<a class="ffm" href="https://one2onematch.com/match/caregiver/?lang={c}">🔍 {html.escape(FIND_LABELS.get(c,FIND_LABELS["en"]))}</a>')+f'{flags(c)}<div class="g">{html.escape(g)}</div><h1>{html.escape(T["hello"])}</h1><p>{html.escape(T["intro"])}</p></div>\n{secs}\n' + \
         f'<p class="note">{html.escape(T["note"])}</p><div class="foot"><a class="btn" href="index.html">{html.escape(T["back"])}</a></div></main>\n</body>\n</html>\n'
     open(f"{OUT}/{c}.html", "w", encoding="utf-8").write(p)
