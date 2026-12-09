@@ -56,8 +56,8 @@ L = {
 }
 CARD = 'background:#FFFFFF;border:2px solid #D5DEE8;border-radius:20px;padding:22px 28px'
 H = 'font-size:24px;font-weight:700;color:#15294B'
-BTN = 'display:inline-block;background:#058B11;color:#fff;text-decoration:none;font-weight:800;font-size:26px;padding:16px 36px;border-radius:16px'
-BTN2 = 'display:inline-block;background:#fff;color:#058B11;border:3px solid #058B11;text-decoration:none;font-weight:800;font-size:26px;padding:16px 36px;border-radius:16px'
+BTN = 'display:inline-block;background:#047A0F;color:#fff;text-decoration:none;font-weight:800;font-size:26px;padding:16px 36px;border-radius:16px'
+BTN2 = 'display:inline-block;background:#fff;color:#047A0F;border:3px solid #047A0F;text-decoration:none;font-weight:800;font-size:26px;padding:16px 36px;border-radius:16px'
 
 def table(t):
     th = "".join(f'<th style="border:1px solid #D5DEE8;padding:6px 6px;background:#F2F6FA">{c}</th>' for c in t["cols"])
@@ -81,7 +81,7 @@ for lang, t in L.items():
     hdr = rest[:rest.index("</header>") + len("</header>")]
     img = re.search(r'<img src="[^"]*images/d36d0c2e[^"]*"[^>]*>', rest).group()
     tail = rest[rest.index("<script>try{"):]
-    body = (f'{hdr}\n<div style="padding:28px 64px 0;font-size:20px;font-weight:700;color:#058B11">{t["step"]}</div>\n'
+    body = (f'{hdr}\n<div style="padding:28px 64px 0;font-size:20px;font-weight:700;color:#047A0F">{t["step"]}</div>\n'
             f'<section style="display:flex;flex-wrap:wrap;gap:40px;padding:12px 64px 32px;align-items:flex-start">\n<div style="flex:1 1 560px;display:flex;flex-direction:column;gap:16px">\n'
             f'<h1 style="margin:0 0 6px;font-size:54px;line-height:1.2;font-weight:800">{t["title"]}</h1>\n'
             f'<div style="background:#E7F5E7;border-radius:20px;padding:22px 28px"><p style="margin:0;font-size:30px">{t["feel"]}</p></div>\n'

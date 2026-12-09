@@ -5,7 +5,7 @@ E = html.escape
 OUT = os.path.join(os.path.dirname(__file__), "..", "public")
 base = open(os.path.join(OUT, "Step10c.html"), encoding="utf-8").read()
 HEAD = base[:base.index("<body>")]
-G, B, P = ("#E7F5E7", "#058B11"), ("#E3F3FE", "#00499A"), ("#F1EAFD", "#50009C")
+G, B, P = ("#E7F5E7", "#047A0F"), ("#E3F3FE", "#00499A"), ("#F1EAFD", "#50009C")
 
 def ul(items, size=30, gap=6):
     li = "".join(f"<li>{x}</li>" for x in items)
@@ -14,7 +14,7 @@ def box(c, t, items, size=30, gap=6):
     return f'<div style="background:{c[0]};border-radius:20px;padding:22px 28px"><div style="font-size:24px;font-weight:700;color:{c[1]}">{E(t)}</div>{ul(items, size, gap)}</div>'
 def link(url, text): return f'<a href="{E(url)}" style="color:#50009C">{E(text)}</a>'
 def btn(href, text, primary=True):
-    st = "background:#058B11;color:#fff" if primary else "background:#fff;color:#058B11;border:3px solid #058B11"
+    st = "background:#047A0F;color:#fff" if primary else "background:#fff;color:#047A0F;border:3px solid #047A0F"
     return f'<a class="btn" href="{href}" style="display:inline-block;{st};text-decoration:none;font-weight:800;font-size:26px;padding:16px 36px;border-radius:16px">{E(text)}</a>'
 
 PATH_SCRIPT = '<script>try{var p=location.pathname.split("/").pop();if(/^D\\d|^DPath/.test(p))sessionStorage.setItem("o2o_path","d");else if(/^Path|^Step[1-5](?![0-9])/.test(p))sessionStorage.removeItem("o2o_path");if(sessionStorage.getItem("o2o_path")==="d"){document.querySelectorAll(\'a[href="Path.html"]\').forEach(function(a){a.href="DPath.html"});document.querySelectorAll(\'a[href="Step8.html"]\').forEach(function(a){a.href="D7.html"});}}catch(e){}</script>'
