@@ -42,7 +42,7 @@ HEAD = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <link rel="icon" href="{logo}">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800&amp;family=Noto+Sans+Devanagari:wght@600;700&amp;family=Noto+Sans+Sinhala:wght@600;700&amp;family=Noto+Sans+Thai:wght@600;700&amp;display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800&amp;family=Noto+Sans+Devanagari:wght@600;700&amp;family=Noto+Sans+Sinhala:wght@600;700&amp;family=Noto+Sans+Thai:wght@600;700&amp;display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800&amp;family=Noto+Sans+Devanagari:wght@600;700&amp;family=Noto+Sans+Sinhala:wght@600;700&amp;family=Noto+Sans+Thai:wght@600;700&amp;display=swap"></noscript>
 <style>
 body{{margin:0;font-family:'Heebo','Noto Sans Devanagari','Noto Sans Sinhala','Noto Sans Thai',system-ui,sans-serif;background:#F8FBFE;color:#15294B;line-height:1.5}}
 header{{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 48px;background:#15294B}}

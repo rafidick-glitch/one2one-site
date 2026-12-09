@@ -126,7 +126,7 @@ def page(lang):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ONE2ONE CARE</title>
 <link rel="icon" href="{img('logo')}">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800{fam_font}&family=Noto+Sans+Devanagari:wght@600;700&family=Noto+Sans+Sinhala:wght@600;700&family=Noto+Sans+Thai:wght@600;700&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800{fam_font}&family=Noto+Sans+Devanagari:wght@600;700&family=Noto+Sans+Sinhala:wght@600;700&family=Noto+Sans+Thai:wght@600;700&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800{fam_font}&family=Noto+Sans+Devanagari:wght@600;700&family=Noto+Sans+Sinhala:wght@600;700&family=Noto+Sans+Thai:wght@600;700&display=swap"></noscript>
 <style>{CSS}</style>
 </head>
 <body>

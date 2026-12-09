@@ -11,7 +11,7 @@ for name, title in (("terms", "תנאי שימוש"), ("privacy", "מדיניו�
     html = f"""<!doctype html>
 <html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ONE2ONE CARE – {title}</title><link rel="icon" href="{LOGO}">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800&amp;display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800&amp;display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800&amp;display=swap"></noscript>
 <style>body{{margin:0;font-family:'Heebo',system-ui,sans-serif;background:#F8FBFE;color:#15294B;direction:rtl;font-size:18px;line-height:1.7}}
 header{{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:16px 32px;border-bottom:2px solid #D5DEE8}}
 header a{{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;font-weight:800;font-size:22px}}header img{{height:48px}}
