@@ -15,6 +15,12 @@
    ],
    "items": [
     {
+     "id": 237,
+     "s": 0,
+     "q": "למה ONE2ONE?",
+     "a": "כי כשמבינים את התהליך, הכול הרבה יותר קל. ONE2ONE מלווה אתכם בכל הדרך: מהרגע שיקירכם מתקשה לתפקד לבד, דרך ההיתר ומציאת המטפלת, ועד ניהול השכר והזכויות לפי החוק. הכול במקום אחד, ובכל שלב יש קישור למקור הרשמי. גם המטפלת מקבלת את הזכויות שלה ואת התלוש בשפה שלה."
+    },
+    {
      "id": 1,
      "s": 0,
      "q": "יקירכם כבר מתקשה לתפקד לבד. מאיפה מתחילים?",
@@ -342,6 +348,16 @@
      "src": {
       "name": "רשות האוכלוסין – זכותון לעובדים זרים 2026",
       "url": "https://www.gov.il/BlobFolder/policy/bileteral-forms-foreign-workers/he/foreign_workers_rights_booklets_he2026.pdf"
+     }
+    },
+    {
+     "id": 238,
+     "s": 2,
+     "q": "מה ההבדל בין הלשכות (התאגידים)?",
+     "a": "לפי החוק, אין הבדל. כל הלשכות המורשות כפופות לאותם כללים ולאותה תקרת תשלום: עד {{bureau_monthly_fee_max}} ₪ לחודש. ההבדל הוא רק בשירות: כמה הן זמינות, כמה מהר הן עונות ואיך הן מתייחסות אליכם. כדאי לשאול משפחות אחרות על הניסיון שלהן. ואם הלשכה לא מתאימה לכם, מותר לעבור ללשכה אחרת בכל עת.",
+     "src": {
+      "name": "רשות האוכלוסין – תשלומי מטופל ללשכה",
+      "url": "https://www.gov.il/BlobFolder/policy/alon_siud_payment/he/payment_siud.pdf"
      }
     },
     {
@@ -1761,6 +1777,12 @@
    ],
    "items": [
     {
+     "id": 237,
+     "s": 0,
+     "q": "Why ONE2ONE?",
+     "a": "Because once you understand the process, everything is much easier. ONE2ONE guides you all the way: from the moment your loved one is already struggling to function alone, through the permit and finding a caregiver, to managing pay and rights according to the law. Everything in one place, with a link to the official source at every step. The caregiver also gets her rights and her payslip in her own language."
+    },
+    {
      "id": 1,
      "s": 0,
      "q": "Your loved one is already struggling to manage alone. Where do you start?",
@@ -2088,6 +2110,16 @@
      "src": {
       "name": "רשות האוכלוסין – זכותון לעובדים זרים 2026",
       "url": "https://www.gov.il/BlobFolder/policy/bileteral-forms-foreign-workers/he/foreign_workers_rights_booklets_he2026.pdf"
+     }
+    },
+    {
+     "id": 238,
+     "s": 2,
+     "q": "What is the difference between the private agencies (licensed bureaus)?",
+     "a": "By law, there is none. All licensed bureaus are subject to the same rules and the same payment cap: up to {{bureau_monthly_fee_max}} ₪ a month. The difference is only in the service: how available they are, how quickly they respond and how they treat you. It is worth asking other families about their experience. And if the bureau does not suit you, you may move to another bureau at any time.",
+     "src": {
+      "name": "רשות האוכלוסין – תשלומי מטופל ללשכה",
+      "url": "https://www.gov.il/BlobFolder/policy/alon_siud_payment/he/payment_siud.pdf"
      }
     },
     {
@@ -3507,6 +3539,12 @@
    ],
    "items": [
     {
+     "id": 237,
+     "s": 0,
+     "q": "Почему ONE2ONE?",
+     "a": "Потому что, когда понимаешь процесс, всё становится намного проще. ONE2ONE сопровождает вас на всём пути: с момента, когда вашему близкому уже трудно справляться одному, через разрешение и поиск сиделки — до расчёта зарплаты и прав по закону. Всё в одном месте, и на каждом шаге есть ссылка на официальный источник. Сиделка тоже получает свои права и расчётный лист на своём языке."
+    },
+    {
      "id": 1,
      "s": 0,
      "q": "Вашему близкому уже трудно справляться самому. С чего начать?",
@@ -3834,6 +3872,16 @@
      "src": {
       "name": "רשות האוכלוסין – זכותון לעובדים זרים 2026",
       "url": "https://www.gov.il/BlobFolder/policy/bileteral-forms-foreign-workers/he/foreign_workers_rights_booklets_he2026.pdf"
+     }
+    },
+    {
+     "id": 238,
+     "s": 2,
+     "q": "Чем отличаются частные бюро (лицензированные агентства)?",
+     "a": "По закону — ничем. Все лицензированные бюро подчиняются одним и тем же правилам и одному потолку оплаты: до {{bureau_monthly_fee_max}} ₪ в месяц. Разница только в обслуживании: насколько они доступны, как быстро отвечают и как к вам относятся. Стоит спросить другие семьи об их опыте. А если бюро вам не подходит, можно в любое время перейти в другое бюро.",
+     "src": {
+      "name": "רשות האוכלוסין – תשלומי מטופל ללשכה",
+      "url": "https://www.gov.il/BlobFolder/policy/alon_siud_payment/he/payment_siud.pdf"
      }
     },
     {
@@ -5253,6 +5301,12 @@
    ],
    "items": [
     {
+     "id": 237,
+     "s": 0,
+     "q": "لماذا ONE2ONE؟",
+     "a": "لأنه عندما تفهمون العملية، يصبح كل شيء أسهل بكثير. يرافقكم ONE2ONE طوال الطريق: من اللحظة التي يجد فيها عزيزكم صعوبة في تدبّر أموره وحده، مرورًا بالتصريح وإيجاد المعالِجة، وحتى إدارة الأجر والحقوق وفق القانون. كل شيء في مكان واحد، وفي كل خطوة رابط إلى المصدر الرسمي. وتحصل المعالِجة أيضًا على حقوقها وقسيمة راتبها بلغتها."
+    },
+    {
      "id": 1,
      "s": 0,
      "q": "قريبكم يجد صعوبة في تدبير أموره وحده. من أين نبدأ؟",
@@ -5580,6 +5634,16 @@
      "src": {
       "name": "רשות האוכלוסין – זכותון לעובדים זרים 2026",
       "url": "https://www.gov.il/BlobFolder/policy/bileteral-forms-foreign-workers/he/foreign_workers_rights_booklets_he2026.pdf"
+     }
+    },
+    {
+     "id": 238,
+     "s": 2,
+     "q": "ما الفرق بين المكاتب الخاصة (المكاتب المرخّصة)؟",
+     "a": "حسب القانون، لا فرق. تخضع كل المكاتب المرخّصة للقواعد نفسها ولسقف الدفع نفسه: حتى {{bureau_monthly_fee_max}} ₪ شهريًا. الفرق هو في الخدمة فقط: مدى توفّرها، وسرعة ردّها، وطريقة تعاملها معكم. من المفيد سؤال عائلات أخرى عن تجربتها. وإذا لم يناسبكم المكتب، يحق لكم الانتقال إلى مكتب آخر في أي وقت.",
+     "src": {
+      "name": "רשות האוכלוסין – תשלומי מטופל ללשכה",
+      "url": "https://www.gov.il/BlobFolder/policy/alon_siud_payment/he/payment_siud.pdf"
      }
     },
     {
