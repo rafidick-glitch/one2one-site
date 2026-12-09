@@ -11,7 +11,7 @@ from xml.sax.saxutils import escape
 
 SITE = "https://one2onecaregiver.com"
 ROOT = os.path.join(os.path.dirname(__file__), "..", "public")
-SKIP = {"home.html", "soon.html"}
+SKIP = {"home.html", "soon.html", "match.html"}  # match.html forwards to one2onematch.com (owner 8.12.2026)
 LANGS = {"": "he", "en": "en", "ru": "ru", "ar": "ar"}
 CAREGIVER_LANGS = {"en": "en", "hi": "hi", "ne": "ne", "ro": "ro", "ru": "ru", "si": "si", "th": "th", "tl": "tl"}
 

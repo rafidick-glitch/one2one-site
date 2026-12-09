@@ -204,7 +204,7 @@ def build(name, lang):
 
 if __name__ == "__main__":
     for lang in T:
-        for name in ("index.html", "match.html"):
+        for name in ("index.html",):  # match.html now only forwards to one2onematch.com (owner 8.12.2026)
             out = build(name, lang)
             open(os.path.join(ROOT, lang, name), "w", encoding="utf-8").write(out)
             print("wrote", lang + "/" + name)
