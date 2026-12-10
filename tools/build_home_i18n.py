@@ -174,6 +174,8 @@ HEB = re.compile(r"[֐-׿]")
 def paths(s, lang):
     s = re.sub(r'(src|href)="(images|caregivers)/', r'\1="../\2/', s)
     s = s.replace("url('images/", "url('../images/")
+    # srcset lists several files: prefix each one (2026-12-09 WebP images)
+    s = re.sub(r'srcset="([^"]*)"', lambda m: 'srcset="' + re.sub(r'(^|, )images/', r'\1../images/', m.group(1)) + '"', s)
     # language bar: every language lives in its own folder, Hebrew at the root
     s = s.replace('<a href="index.html" lang="he" class="on">', '<a href="../index.html" lang="he">')
     for l in ("en", "ru", "ar"):
