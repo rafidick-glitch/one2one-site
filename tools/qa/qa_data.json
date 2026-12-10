@@ -298,9 +298,9 @@
      "id": 28,
      "s": 2,
      "q": "איך מגישים בקשה להיתר?",
-     "a": "מגישים בשירות המקוון של רשות האוכלוסין ומשלמים אגרה של {{permit_fee_nursing}} ₪. באותו שירות אפשר לבדוק את מצב הבקשה, ואם אושרה, להפיק עותק דיגיטלי של ההיתר.",
+     "a": "מגישים בטופס המקוון של רשות האוכלוסין, או דרך אחת הלשכות הפרטיות המורשות, שמעבירה את הבקשה לאגף ההיתרים – ענף סיעוד. מצרפים את המסמכים הרפואיים, ושני טפסים חתומים:\n• טופס ב' – התחייבות מעסיק, חתום על ידי מי שמוגדר כמעסיק.\n• טופס ג' – הצהרה וויתור על סודיות, חתום על ידי המטופל או האפוטרופוס החוקי (בצירוף צו האפוטרופסות).\nהאגרה {{permit_fee_nursing}} ₪, משלמים אותה בהגשה המקוונת. היא לא מוחזרת גם אם הבקשה נדחית, ואין ממנה הנחות או פטור. התשובה נשלחת לדוא\"ל של המטופל או המעסיק, כפי שנמסר בבקשה. אפשר לעקוב אחר הטיפול בבקשה באופן מקוון, ואם אושרה, להפיק עותק דיגיטלי של ההיתר.\nהטפסים להורדה (בקישור למטה): ב' – התחייבות מעסיק; ג' – ויתור סודיות; ד' – הצהרה עבור מטופל קטין; ה' – הצהרה למטופל שמשתחרר מבית החולים; ו' – הארכת היתר העסקה.",
      "src": {
-      "name": "רשות האוכלוסין",
+      "name": "רשות האוכלוסין – בקשת היתרים להעסקת עובדים זרים בענף הסיעוד",
       "url": "https://www.gov.il/he/service/nursing_foreign_worker"
      }
     },
@@ -311,6 +311,26 @@
      "a": "לפי רשות האוכלוסין, הטיפול בבקשה לוקח כ-14 ימי עבודה. לזה מצטרף הזמן של התביעה בביטוח לאומי ושל מציאת עובדת.",
      "src": {
       "name": "רשות האוכלוסין",
+      "url": "https://www.gov.il/he/service/nursing_foreign_worker"
+     }
+    },
+    {
+     "id": 240,
+     "s": 2,
+     "q": "חולה במחלה אונקולוגית – אפשר לקבל היתר לעובדת זרה?",
+     "a": "כן. אפשר לבקש היתר לחולה במחלה אונקולוגית ממארת, שזקוק לטיפול וסיוע במשך רוב שעות היממה בפעולות היום-יומיות. מצרפים לבקשה:\n• מסמכים רפואיים מפורטים ועדכניים מרופא אונקולוג, שמעידים שהוא זקוק לעזרה סיעודית במשך רוב שעות היממה.\n• טופס ב' – התחייבות מעסיק, חתום על ידי מי שמוגדר כמעסיק.\n• טופס ג' – הצהרה וויתור על סודיות, חתום על ידי המטופל או האפוטרופוס החוקי (בצירוף צו האפוטרופסות).\nהאגרה {{permit_fee_nursing}} ₪, משלמים אותה בהגשה המקוונת. היא לא מוחזרת גם אם הבקשה נדחית, ואין ממנה הנחות או פטור.",
+     "src": {
+      "name": "רשות האוכלוסין – בקשת היתרים להעסקת עובדים זרים בענף הסיעוד",
+      "url": "https://www.gov.il/he/service/nursing_foreign_worker"
+     }
+    },
+    {
+     "id": 241,
+     "s": 2,
+     "q": "המטופל בן 85 ומעלה. אפשר לקבל היתר?",
+     "a": "כן, אם הוא זקוק לטיפול וסיוע במשך רוב שעות היממה ברוב הפעולות היום-יומיות, ואינו זכאי לפי מסלול אחר. מצרפים לבקשה:\n• מסמכים רפואיים עדכניים שמעידים שהוא זקוק לעזרה סיעודית במשך רוב שעות היממה.\n• דו\"ח רפואי-תפקודי (כולל התייחסות לפעולות ה-ADL) שמבוסס על בדיקה פיזית, מפורט, עדכני וחתום על ידי אחות או אח.\n• טופס ב' – התחייבות מעסיק, חתום על ידי מי שמוגדר כמעסיק.\n• טופס ג' – הצהרה וויתור על סודיות, חתום על ידי המטופל או האפוטרופוס החוקי (בצירוף צו האפוטרופסות).\nהאגרה {{permit_fee_nursing}} ₪, משלמים אותה בהגשה המקוונת. היא לא מוחזרת גם אם הבקשה נדחית, ואין ממנה הנחות או פטור. מי שקיבל היתר לתקופה המרבית (4 שנים) מקבל הארכה בלי דיון נוסף, כל עוד הנסיבות לא השתנו.",
+     "src": {
+      "name": "רשות האוכלוסין – בקשת היתרים להעסקת עובדים זרים בענף הסיעוד",
       "url": "https://www.gov.il/he/service/nursing_foreign_worker"
      }
     },
@@ -462,6 +482,16 @@
      "src": {
       "name": "ONE2ONE – ראיון והיכרות",
       "url": "https://one2onecaregiver.com/Step8.html"
+     }
+    },
+    {
+     "id": 242,
+     "s": 2,
+     "q": "מצאנו מטפלת. מה קורה עד שהיא מתחילה לעבוד?",
+     "a": "1. נרשמים בלשכה פרטית מורשית (תאגיד). בלי רישום כזה אסור להעסיק עובדת זרה.\n2. הלשכה ממלאת ומגישה לרשות האוכלוסין את הניירת להעסקתה אצלכם, ומטפלת באשרת העבודה שלה. היא אחראית לקבל את האישור.\n3. המעסיק רושם אותה על שמו ברשות האוכלוסין ומשלם אגרה, ומחכים לאישור. מטפל לאישה או מטפלת לגבר מאושרים רק במקרים חריגים.\n4. חותמים על חוזה העבודה, ומסדירים ביטוח רפואי וביטוח לאומי.\n5. רק אז היא מתחילה לעבוד.",
+     "src": {
+      "name": "משרד העבודה – איגרת למעסיק",
+      "url": "https://www.gov.il/BlobFolder/generalpage/hiring-foreign-workers/he/workers-rights_forgein-workers_letter-employers.pdf"
      }
     },
     {
@@ -2073,9 +2103,9 @@
      "id": 28,
      "s": 2,
      "q": "How do you apply for a permit?",
-     "a": "Apply through PIBA's online service and pay a ₪{{permit_fee_nursing}} fee. In the same service you can check the status of the application and, if approved, download a digital copy of the permit.",
+     "a": "Apply with PIBA's online form, or through one of the licensed private bureaus, which forwards the application to the Permits Department – Nursing Branch. Attach the medical documents and two signed forms:\n• Form B – employer's undertaking, signed by whoever is defined as the employer.\n• Form C – declaration and confidentiality waiver, signed by the patient or the legal guardian (with the guardianship order).\nThe fee is ₪{{permit_fee_nursing}}, paid when applying online. It is not refunded even if the application is rejected, and there are no discounts or exemptions. The answer is sent to the patient's or employer's email given in the application. You can follow the handling of the application online and, if approved, download a digital copy of the permit.\nForms to download (link below): B – employer's undertaking; C – confidentiality waiver; D – declaration for a minor patient; E – declaration for a patient being discharged from hospital; F – extension of the employment permit.",
      "src": {
-      "name": "רשות האוכלוסין",
+      "name": "רשות האוכלוסין – בקשת היתרים להעסקת עובדים זרים בענף הסיעוד",
       "url": "https://www.gov.il/he/service/nursing_foreign_worker"
      }
     },
@@ -2086,6 +2116,26 @@
      "a": "According to PIBA, handling the application takes about 14 working days. Add to that the time of the National Insurance claim and of finding a caregiver.",
      "src": {
       "name": "רשות האוכלוסין",
+      "url": "https://www.gov.il/he/service/nursing_foreign_worker"
+     }
+    },
+    {
+     "id": 240,
+     "s": 2,
+     "q": "A patient with cancer – can we get a permit for a foreign caregiver?",
+     "a": "Yes. A permit can be requested for a patient with a malignant oncological disease who needs care and help for most hours of the day in daily activities. Attach:\n• Detailed, up-to-date medical documents from an oncologist showing the need for nursing help for most hours of the day.\n• Form B – employer's undertaking, signed by whoever is defined as the employer.\n• Form C – declaration and confidentiality waiver, signed by the patient or the legal guardian (with the guardianship order).\nThe fee is ₪{{permit_fee_nursing}}, paid when applying online. It is not refunded even if the application is rejected, and there are no discounts or exemptions.",
+     "src": {
+      "name": "רשות האוכלוסין – בקשת היתרים להעסקת עובדים זרים בענף הסיעוד",
+      "url": "https://www.gov.il/he/service/nursing_foreign_worker"
+     }
+    },
+    {
+     "id": 241,
+     "s": 2,
+     "q": "The patient is 85 or older. Can we get a permit?",
+     "a": "Yes, if he needs care and help for most hours of the day in most daily activities and is not eligible under another track. Attach:\n• Up-to-date medical documents showing the need for nursing help for most hours of the day.\n• A medical-functional report (including the ADL activities), based on a physical examination, detailed, up to date and signed by a nurse.\n• Form B – employer's undertaking, signed by whoever is defined as the employer.\n• Form C – declaration and confidentiality waiver, signed by the patient or the legal guardian (with the guardianship order).\nThe fee is ₪{{permit_fee_nursing}}, paid when applying online. It is not refunded even if the application is rejected, and there are no discounts or exemptions. Whoever received a permit for the maximum period (4 years) gets an extension without a further hearing, as long as circumstances have not changed.",
+     "src": {
+      "name": "רשות האוכלוסין – בקשת היתרים להעסקת עובדים זרים בענף הסיעוד",
       "url": "https://www.gov.il/he/service/nursing_foreign_worker"
      }
     },
@@ -2237,6 +2287,16 @@
      "src": {
       "name": "ONE2ONE – ראיון והיכרות",
       "url": "https://one2onecaregiver.com/Step8.html"
+     }
+    },
+    {
+     "id": 242,
+     "s": 2,
+     "q": "We found a caregiver. What happens before she starts work?",
+     "a": "1. Register with a licensed private bureau. Without such registration you may not employ a foreign caregiver.\n2. The bureau fills in and submits to PIBA the paperwork for employing her with you, and handles her work visa. It is responsible for getting the approval.\n3. The employer registers her in his name at PIBA and pays a fee, and you wait for approval. A male caregiver for a woman or a female caregiver for a man is approved only in exceptional cases.\n4. Sign the employment contract and arrange medical insurance and National Insurance.\n5. Only then does she start work.",
+     "src": {
+      "name": "משרד העבודה – איגרת למעסיק",
+      "url": "https://www.gov.il/BlobFolder/generalpage/hiring-foreign-workers/he/workers-rights_forgein-workers_letter-employers.pdf"
      }
     },
     {
@@ -3848,9 +3908,9 @@
      "id": 28,
      "s": 2,
      "q": "Как подать заявление на разрешение?",
-     "a": "Подают через онлайн-сервис PIBA и платят сбор {{permit_fee_nursing}} ₪. В том же сервисе можно проверить статус заявления, а если оно одобрено – скачать цифровую копию разрешения.",
+     "a": "Подают через онлайн-форму PIBA или через одно из лицензированных частных бюро, которое передаёт заявление в отдел разрешений – отделение ухода. Прилагают медицинские документы и две подписанные формы:\n• Форма Б – обязательство работодателя, подписанное тем, кто определён как работодатель.\n• Форма В – декларация и отказ от врачебной тайны, подписанные пациентом или законным опекуном (с приложением решения об опеке).\nСбор – {{permit_fee_nursing}} ₪, оплачивается при онлайн-подаче. Он не возвращается, даже если заявление отклонено, скидок и освобождений нет. Ответ приходит на электронную почту пациента или работодателя, указанную в заявлении. За рассмотрением можно следить онлайн, а если заявление одобрено – скачать цифровую копию разрешения.\nФормы для скачивания (ссылка ниже): Б – обязательство работодателя; В – отказ от врачебной тайны; Г – декларация для несовершеннолетнего пациента; Д – декларация для пациента, выписывающегося из больницы; Е – продление разрешения на трудоустройство.",
      "src": {
-      "name": "רשות האוכלוסין",
+      "name": "רשות האוכלוסין – בקשת היתרים להעסקת עובדים זרים בענף הסיעוד",
       "url": "https://www.gov.il/he/service/nursing_foreign_worker"
      }
     },
@@ -3861,6 +3921,26 @@
      "a": "По данным PIBA, рассмотрение заявления занимает около 14 рабочих дней. К этому добавляется время иска в Битуах Леуми и поиска работницы.",
      "src": {
       "name": "רשות האוכלוסין",
+      "url": "https://www.gov.il/he/service/nursing_foreign_worker"
+     }
+    },
+    {
+     "id": 240,
+     "s": 2,
+     "q": "Пациент с онкологическим заболеванием – можно получить разрешение на сиделку?",
+     "a": "Да. Разрешение можно запросить для пациента со злокачественным онкологическим заболеванием, которому нужны уход и помощь большую часть суток в повседневных действиях. Прилагают:\n• Подробные и актуальные медицинские документы от онколога, подтверждающие потребность в уходе большую часть суток.\n• Форма Б – обязательство работодателя, подписанное тем, кто определён как работодатель.\n• Форма В – декларация и отказ от врачебной тайны, подписанные пациентом или законным опекуном (с приложением решения об опеке).\nСбор – {{permit_fee_nursing}} ₪, оплачивается при онлайн-подаче. Он не возвращается, даже если заявление отклонено, скидок и освобождений нет.",
+     "src": {
+      "name": "רשות האוכלוסין – בקשת היתרים להעסקת עובדים זרים בענף הסיעוד",
+      "url": "https://www.gov.il/he/service/nursing_foreign_worker"
+     }
+    },
+    {
+     "id": 241,
+     "s": 2,
+     "q": "Пациенту 85 лет или больше. Можно получить разрешение?",
+     "a": "Да, если ему нужны уход и помощь большую часть суток в большинстве повседневных действий и он не имеет права по другому пути. Прилагают:\n• Актуальные медицинские документы, подтверждающие потребность в уходе большую часть суток.\n• Медико-функциональный отчёт (включая действия ADL), основанный на физическом осмотре, подробный, актуальный и подписанный медсестрой или медбратом.\n• Форма Б – обязательство работодателя, подписанное тем, кто определён как работодатель.\n• Форма В – декларация и отказ от врачебной тайны, подписанные пациентом или законным опекуном (с приложением решения об опеке).\nСбор – {{permit_fee_nursing}} ₪, оплачивается при онлайн-подаче. Он не возвращается, даже если заявление отклонено, скидок и освобождений нет. Тот, кто получил разрешение на максимальный срок (4 года), получает продление без дополнительного рассмотрения, пока обстоятельства не изменились.",
+     "src": {
+      "name": "רשות האוכלוסין – בקשת היתרים להעסקת עובדים זרים בענף הסיעוד",
       "url": "https://www.gov.il/he/service/nursing_foreign_worker"
      }
     },
@@ -4012,6 +4092,16 @@
      "src": {
       "name": "ONE2ONE – ראיון והיכרות",
       "url": "https://one2onecaregiver.com/Step8.html"
+     }
+    },
+    {
+     "id": 242,
+     "s": 2,
+     "q": "Мы нашли сиделку. Что происходит до начала работы?",
+     "a": "1. Регистрируются в лицензированном частном бюро. Без такой регистрации нанимать иностранную сиделку запрещено.\n2. Бюро заполняет и подаёт в PIBA документы о её работе у вас и занимается её рабочей визой. Оно отвечает за получение одобрения.\n3. Работодатель регистрирует её на своё имя в PIBA и платит сбор, и ждут одобрения. Сиделку-мужчину для женщины или сиделку-женщину для мужчины одобряют только в исключительных случаях.\n4. Подписывают трудовой договор, оформляют медицинскую страховку и Битуах Леуми.\n5. Только после этого она начинает работать.",
+     "src": {
+      "name": "משרד העבודה – איגרת למעסיק",
+      "url": "https://www.gov.il/BlobFolder/generalpage/hiring-foreign-workers/he/workers-rights_forgein-workers_letter-employers.pdf"
      }
     },
     {
@@ -5623,9 +5713,9 @@
      "id": 28,
      "s": 2,
      "q": "كيف يُقدَّم طلب التصريح؟",
-     "a": "يُقدَّم عبر الخدمة الإلكترونية لسلطة السكان مع دفع رسوم {{permit_fee_nursing}} ₪. في الخدمة نفسها يمكن فحص حالة الطلب، وإذا وُوفق عليه، استخراج نسخة رقمية من التصريح.",
+     "a": "يُقدَّم عبر النموذج الإلكتروني لسلطة السكان، أو عن طريق أحد المكاتب الخاصة المرخّصة الذي يحوّل الطلب إلى قسم التصاريح – فرع التمريض. تُرفق المستندات الطبية ونموذجان موقّعان:\n• النموذج ب – تعهّد المشغّل، موقّع من الشخص المعرَّف كمشغّل.\n• النموذج ج – تصريح وتنازل عن السرية، موقّع من المريض أو الوصي القانوني (مع أمر الوصاية).\nالرسوم {{permit_fee_nursing}} ₪، تُدفع عند التقديم الإلكتروني. لا تُعاد حتى إذا رُفض الطلب، ولا توجد تخفيضات أو إعفاءات. يُرسل الرد إلى البريد الإلكتروني للمريض أو المشغّل كما ورد في الطلب. يمكن متابعة معالجة الطلب إلكترونيًا، وإذا وُوفق عليه، استخراج نسخة رقمية من التصريح.\nالنماذج للتنزيل (في الرابط أدناه): ب – تعهّد المشغّل؛ ج – التنازل عن السرية؛ د – تصريح لمريض قاصر؛ هـ – تصريح لمريض يخرج من المستشفى؛ و – تمديد تصريح التشغيل.",
      "src": {
-      "name": "רשות האוכלוסין",
+      "name": "רשות האוכלוסין – בקשת היתרים להעסקת עובדים זרים בענף הסיעוד",
       "url": "https://www.gov.il/he/service/nursing_foreign_worker"
      }
     },
@@ -5636,6 +5726,26 @@
      "a": "وفق سلطة السكان، معالجة الطلب تستغرق نحو 14 يوم عمل. يُضاف إلى ذلك وقت دعوى التأمين الوطني ووقت إيجاد عاملة.",
      "src": {
       "name": "רשות האוכלוסין",
+      "url": "https://www.gov.il/he/service/nursing_foreign_worker"
+     }
+    },
+    {
+     "id": 240,
+     "s": 2,
+     "q": "مريض بمرض أورام – هل يمكن الحصول على تصريح لمقدّمة رعاية أجنبية؟",
+     "a": "نعم. يمكن طلب تصريح لمريض بمرض أورام خبيث يحتاج إلى رعاية ومساعدة معظم ساعات اليوم في الأنشطة اليومية. يُرفق بالطلب:\n• مستندات طبية مفصّلة وحديثة من طبيب أورام تُثبت الحاجة إلى مساعدة تمريضية معظم ساعات اليوم.\n• النموذج ب – تعهّد المشغّل، موقّع من الشخص المعرَّف كمشغّل.\n• النموذج ج – تصريح وتنازل عن السرية، موقّع من المريض أو الوصي القانوني (مع أمر الوصاية).\nالرسوم {{permit_fee_nursing}} ₪، تُدفع عند التقديم الإلكتروني. لا تُعاد حتى إذا رُفض الطلب، ولا توجد تخفيضات أو إعفاءات.",
+     "src": {
+      "name": "רשות האוכלוסין – בקשת היתרים להעסקת עובדים זרים בענף הסיעוד",
+      "url": "https://www.gov.il/he/service/nursing_foreign_worker"
+     }
+    },
+    {
+     "id": 241,
+     "s": 2,
+     "q": "المريض في الـ85 أو أكثر. هل يمكن الحصول على تصريح؟",
+     "a": "نعم، إذا كان يحتاج إلى رعاية ومساعدة معظم ساعات اليوم في معظم الأنشطة اليومية ولا يستحق وفق مسار آخر. يُرفق بالطلب:\n• مستندات طبية حديثة تُثبت الحاجة إلى مساعدة تمريضية معظم ساعات اليوم.\n• تقرير طبي-وظيفي (يشمل أنشطة ADL) مبني على فحص جسدي، مفصّل وحديث وموقّع من ممرضة أو ممرض.\n• النموذج ب – تعهّد المشغّل، موقّع من الشخص المعرَّف كمشغّل.\n• النموذج ج – تصريح وتنازل عن السرية، موقّع من المريض أو الوصي القانوني (مع أمر الوصاية).\nالرسوم {{permit_fee_nursing}} ₪، تُدفع عند التقديم الإلكتروني. لا تُعاد حتى إذا رُفض الطلب، ولا توجد تخفيضات أو إعفاءات. من حصل على تصريح للمدة القصوى (4 سنوات) يحصل على تمديد دون نقاش إضافي، طالما لم تتغير الظروف.",
+     "src": {
+      "name": "רשות האוכלוסין – בקשת היתרים להעסקת עובדים זרים בענף הסיעוד",
       "url": "https://www.gov.il/he/service/nursing_foreign_worker"
      }
     },
@@ -5787,6 +5897,16 @@
      "src": {
       "name": "ONE2ONE – ראיון והיכרות",
       "url": "https://one2onecaregiver.com/Step8.html"
+     }
+    },
+    {
+     "id": 242,
+     "s": 2,
+     "q": "وجدنا مقدّمة رعاية. ماذا يحدث قبل أن تبدأ العمل؟",
+     "a": "1. التسجيل لدى مكتب خاص مرخّص. بدون هذا التسجيل يُمنع تشغيل عاملة أجنبية.\n2. يملأ المكتب ويقدّم لسلطة السكان أوراق تشغيلها لديكم، ويتولى تأشيرة العمل الخاصة بها. وهو مسؤول عن الحصول على الموافقة.\n3. يسجّلها المشغّل باسمه لدى سلطة السكان ويدفع رسومًا، وتنتظرون الموافقة. لا تتم الموافقة على مقدّم رعاية رجل لامرأة أو مقدّمة رعاية امرأة لرجل إلا في حالات استثنائية.\n4. توقيع عقد العمل وترتيب التأمين الطبي والتأمين الوطني.\n5. فقط بعد ذلك تبدأ العمل.",
+     "src": {
+      "name": "משרד העבודה – איגרת למעסיק",
+      "url": "https://www.gov.il/BlobFolder/generalpage/hiring-foreign-workers/he/workers-rights_forgein-workers_letter-employers.pdf"
      }
     },
     {
