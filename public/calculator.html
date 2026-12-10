@@ -50,7 +50,8 @@
 <div class="row"><label for="level">רמת גמלת הסיעוד מביטוח לאומי<span class="hint">בהעסקה ישירה, הגמלה ניתנת בכסף</span></label><select id="level"><option value="0">אין גמלה / לא ידוע</option><option value="1">רמה 1</option><option value="2">רמה 2</option><option value="3">רמה 3</option><option value="4">רמה 4</option><option value="5">רמה 5</option><option value="6">רמה 6</option></select></div>
 <div class="row"><label for="city">עיר המטופל<span class="hint">לפי העיר נקבעת התקרה להשתתפות העובדת במגורים</span></label><select id="city"><option value="">לא נבחרה / בלי השתתפות</option><option value="housing_cap_tel_aviv">תל אביב</option><option value="housing_cap_jerusalem">ירושלים</option><option value="housing_cap_north_south">חיפה</option><option value="housing_cap_center">מרכז</option><option value="housing_cap_north_south">צפון</option><option value="housing_cap_north_south">דרום</option></select></div>
 <div class="row" id="hrow" style="display:none"><label for="hamt">השתתפות העובדת במגורים (₪ לחודש)<span class="hint">מוצגת התקרה לפי העיר: <b id="hcap"></b> ₪. אפשר רק להפחית, עד 0</span></label><input id="hamt" type="number" inputmode="decimal" min="0" step="1"></div>
-<div class="row"><label for="pocket">דמי כיס ששולמו לה במהלך החודש (₪)<span class="hint">מקוזזים מהסכום שמעבירים לה בסוף החודש. אפשר לתקן עד 0</span></label><input id="pocket" type="number" inputmode="decimal" min="0" step="1" value="0"></div>
+<div class="row"><label for="pocket">דמי כיס שבועיים (₪ לשבוע)<span class="hint">מה שהיא מקבלת במזומן כל שבוע</span></label><input id="pocket" type="number" inputmode="decimal" min="0" step="1" value="0"></div>
+<div class="row"><label for="poff">מזה מקוזז מהשכר (₪ לשבוע)<span class="hint">מלא כברירת מחדל. אפשר לקזז רק חלק, עד 0</span></label><input id="poff" type="number" inputmode="decimal" min="0" step="1" value="0"></div>
 <div class="row"><label for="med">ניכוי השתתפות בביטוח רפואי (לא חובה)<span class="hint">עד מחצית מעלות הפוליסה, ולא יותר מ-<b id="medcap">168.80</b> ₪ בחודש</span></label><span style="display:inline-flex;align-items:center;gap:8px"><span id="medok" style="display:none;color:#0a7d3c;font-weight:600;white-space:nowrap">✓ בחרתם לנכות</span><input id="med" type="checkbox"></span></div>
 <div class="row"><label for="ins">כמה עולה לכם פוליסת הביטוח הרפואי בחודש?<span class="hint">אם לא ידוע, השאירו 0. חובה לבטח אותה</span></label><input id="ins" type="number" inputmode="decimal" min="0" step="1" value="0"></div>
 <div class="row"><label for="bmon">דמי טיפול חודשיים ללשכה הפרטית (תאגיד)<span class="hint">ההרשמה בלשכה פרטית מורשית היא חובה. מותר לגבות עד <b id="bmax">70</b> ₪ לחודש, כולל מע״מ</span></label><input id="bmon" type="number" inputmode="decimal" min="0" step="1"></div>
@@ -66,7 +67,7 @@
 <div class="row"><span>שכר בסיס</span><span class="v" id="r-base"></span></div>
 <div class="row"><span>תוספת עבודה בימי מנוחה</span><span class="v" id="r-rest"></span></div>
 <div class="row"><span>פחות ניכויים מותרים (השתתפות במגורים, ביטוח רפואי)</span><span class="v" id="r-ded"></span></div>
-<div class="row"><span>פחות דמי כיס ששולמו במהלך החודש</span><span class="v" id="r-pocket"></span></div>
+<div class="row"><span>פחות דמי כיס שכבר קיבלה (קיזוז שבועי × 4.33 שבועות בממוצע)</span><span class="v" id="r-pocket"></span></div>
 <div class="row"><b>להעברה לעובדת בסוף החודש</b><span class="v" id="r-net"></span></div>
 <div class="row"><span>ביטוח לאומי מעסיק (<span id="nir">3.6</span>%)</span><span class="v" id="r-ni"></span></div>
 <div class="row"><span>פוליסת ביטוח רפואי</span><span class="v" id="r-ins"></span></div>
@@ -97,7 +98,7 @@ var V={minimum_wage_monthly:6443.85,national_insurance_employer_rate:3.6,pension
 var $=function(i){return document.getElementById(i)};
 var fmt=function(x){return Math.round(x).toLocaleString("he-IL")+" ₪"};
 var up=function(x){return Math.ceil(x-1e-9)+0};
-var base=$("base"),touched=false,btouched=false,cityKey="";
+var base=$("base"),touched=false,btouched=false,cityKey="",pocketKey=0;
 function calc(){
   var minw=V.minimum_wage_monthly; $("minw").textContent=minw.toLocaleString("he-IL",{minimumFractionDigits:2});
   $("medcap").textContent=V.medical_insurance_deduction_cap.toLocaleString("he-IL",{minimumFractionDigits:2});
@@ -120,11 +121,11 @@ function calc(){
   var bmon=Math.max(0,parseFloat($("bmon").value)||0), bplace=Math.max(0,parseFloat($("bplace").value)||0); $("w-bureau").style.display=(bmon>bmax||bplace>pmax)?"block":"none";
   var total=gross-ded+ni+ins+bmon+sev+pen+conv, lv=+$("level").value, ben=lv?V["care_cash_level_"+lv]:0;
   $("r-base").textContent=fmt(up(b)); $("r-rest").textContent=fmt(restPay); $("r-ded").textContent=(ded?"−":"")+fmt(ded);
-  var pk=Math.max(0,parseFloat($("pocket").value)||0); $("r-pocket").textContent=(pk?"−":"")+fmt(pk); $("r-net").textContent=fmt(Math.max(0,gross-ded-pk)); $("r-ni").textContent=fmt(ni); $("r-ins").textContent=fmt(ins); $("r-bmon").textContent=fmt(bmon); $("r-bplace").textContent=fmt(bplace);
+  var pw=Math.max(0,parseFloat($("pocket").value)||0); if(pocketKey!==pw){$("poff").value=pw;pocketKey=pw;} var po=Math.min(pw,Math.max(0,parseFloat($("poff").value)||0)); if(+$("poff").value>pw)$("poff").value=pw; var pk=Math.round(po*52/12); $("r-pocket").textContent=(pk?"−":"")+fmt(pk); $("r-net").textContent=fmt(Math.max(0,gross-ded-pk)); $("r-ni").textContent=fmt(ni); $("r-ins").textContent=fmt(ins); $("r-bmon").textContent=fmt(bmon); $("r-bplace").textContent=fmt(bplace);
   $("r-sev").textContent=fmt(sev); $("r-pen").textContent=pen?fmt(pen):"–"; $("r-conv").textContent=fmt(conv);
   $("r-total").textContent=fmt(total); $("t-out").style.display=lv?"flex":"none"; $("r-ben").textContent=lv?fmt(ben):""; $("r-out").textContent=fmt(Math.max(0,total-ben));
 }
-["base","rest","month","level","city","hamt","pocket","med","ins","bmon","bplace"].forEach(function(i){var e=$(i);e.addEventListener("input",function(){if(i==="base")touched=true;if(i==="bmon"||i==="bplace")btouched=true;calc()});e.addEventListener("change",calc)});
+["base","rest","month","level","city","hamt","pocket","poff","med","ins","bmon","bplace"].forEach(function(i){var e=$(i);e.addEventListener("input",function(){if(i==="base")touched=true;if(i==="bmon"||i==="bplace")btouched=true;calc()});e.addEventListener("change",calc)});
 calc();
 fetch("https://app.one2onecaregiver.com/_api/public-values").then(function(r){return r.json()}).then(function(j){var x=(j&&j.values)||{};Object.keys(V).forEach(function(k){if(x[k]&&isFinite(+x[k].v)&&+x[k].v>0)V[k]=+x[k].v});if(!touched)base.value="";if(!btouched){$("bmon").value="";$("bplace").value="";}calc()}).catch(function(){});
 })();
