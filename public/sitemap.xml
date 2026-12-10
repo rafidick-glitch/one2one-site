@@ -2258,7 +2258,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/he/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/"/>
@@ -2268,7 +2268,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/en/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/"/>
@@ -2278,7 +2278,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ru/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/"/>
@@ -2288,7 +2288,7 @@
   </url>
   <url>
     <loc>https://one2onecaregiver.com/qa/ar/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/"/>
@@ -9415,5 +9415,45 @@
     <xhtml:link rel="alternate" hreflang="he" href="https://one2onecaregiver.com/qa/he/244"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://one2onecaregiver.com/qa/ru/244"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://one2onecaregiver.com/qa/he/244"/>
+  </url>
+  <url>
+    <loc>https://one2onecaregiver.com/qa/he/245</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/245"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/245"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://one2onecaregiver.com/qa/he/245"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://one2onecaregiver.com/qa/ru/245"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://one2onecaregiver.com/qa/he/245"/>
+  </url>
+  <url>
+    <loc>https://one2onecaregiver.com/qa/en/245</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/245"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/245"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://one2onecaregiver.com/qa/he/245"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://one2onecaregiver.com/qa/ru/245"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://one2onecaregiver.com/qa/he/245"/>
+  </url>
+  <url>
+    <loc>https://one2onecaregiver.com/qa/ru/245</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/245"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/245"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://one2onecaregiver.com/qa/he/245"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://one2onecaregiver.com/qa/ru/245"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://one2onecaregiver.com/qa/he/245"/>
+  </url>
+  <url>
+    <loc>https://one2onecaregiver.com/qa/ar/245</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://one2onecaregiver.com/qa/ar/245"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://one2onecaregiver.com/qa/en/245"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://one2onecaregiver.com/qa/he/245"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://one2onecaregiver.com/qa/ru/245"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://one2onecaregiver.com/qa/he/245"/>
   </url>
 </urlset>

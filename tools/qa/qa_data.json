@@ -1807,6 +1807,16 @@
       "name": "רשות האוכלוסין – זיהוי התעללות בזקנים והזנחתם",
       "url": "https://www.gov.il/he/pages/identification_fee_violence_against_elderly"
      }
+    },
+    {
+     "id": 245,
+     "s": 3,
+     "q": "טעיתי בשכר או בפרט אחר כשפתחתי את תיק העובדת. איך מתקנים?",
+     "a": "במערכת הניהול של ONE2ONE נכנסים ל\"פרטי העובדת\" ולוחצים על \"עריכת פרטים ובחירת חגים\". בטופס שנפתח מתקנים את השכר או כל פרט אחר ולוחצים \"שמירה\". החישובים מכאן והלאה יתבססו על הנתונים המתוקנים. תלוש שעדיין לא נשלח אפשר למחוק וליצור מחדש. תלוש שהעובדת כבר חתמה עליו אי אפשר לשנות, כדי לשמור על זכויותיה, ואת ההפרש מתקנים בתלוש של החודש הבא.",
+     "src": {
+      "name": "ONE2ONE",
+      "url": "https://one2onecaregiver.com/"
+     }
     }
    ],
    "ui": {
@@ -3631,6 +3641,16 @@
      "src": {
       "name": "Population Authority – Identifying abuse and neglect of older people (Hebrew)",
       "url": "https://www.gov.il/he/pages/identification_fee_violence_against_elderly"
+     }
+    },
+    {
+     "id": 245,
+     "s": 3,
+     "q": "I made a mistake in the salary or another detail when I opened the worker file. How do I fix it?",
+     "a": "In the ONE2ONE management system go to \"Worker details\" and click \"Edit details and choose holidays\". Correct the salary or any other detail in the form and click \"Save\". From then on the calculations use the corrected data. A payslip not sent yet can be deleted and created again. A payslip the worker already signed cannot be changed, to protect her rights; the difference is corrected in the next month's payslip.",
+     "src": {
+      "name": "ONE2ONE",
+      "url": "https://one2onecaregiver.com/"
      }
     }
    ],
@@ -5457,6 +5477,16 @@
       "name": "Управление по делам населения – распознавание насилия над пожилыми (на иврите)",
       "url": "https://www.gov.il/he/pages/identification_fee_violence_against_elderly"
      }
+    },
+    {
+     "id": 245,
+     "s": 3,
+     "q": "Я ошибся в зарплате или другой детали при открытии дела работницы. Как исправить?",
+     "a": "В системе управления ONE2ONE откройте «Данные работницы» и нажмите «Редактировать данные и выбрать праздники». Исправьте зарплату или любую другую деталь и нажмите «Сохранить». Дальнейшие расчёты будут основаны на исправленных данных. Ещё не отправленный расчётный лист можно удалить и создать заново. Расчётный лист, который работница уже подписала, изменить нельзя – это защищает её права; разницу исправляют в листе следующего месяца.",
+     "src": {
+      "name": "ONE2ONE",
+      "url": "https://one2onecaregiver.com/"
+     }
     }
    ],
    "ui": {
@@ -7281,6 +7311,16 @@
      "src": {
       "name": "سلطة السكان – التعرّف على الإساءة لكبار السن (بالعبرية)",
       "url": "https://www.gov.il/he/pages/identification_fee_violence_against_elderly"
+     }
+    },
+    {
+     "id": 245,
+     "s": 3,
+     "q": "أخطأت في الراتب أو في تفصيل آخر عند فتح ملف العاملة. كيف أصحّح ذلك؟",
+     "a": "في نظام الإدارة ONE2ONE ادخلوا إلى «تفاصيل العاملة» واضغطوا «تعديل التفاصيل واختيار الأعياد». صحّحوا الراتب أو أي تفصيل آخر واضغطوا «حفظ». من الآن فصاعدًا تعتمد الحسابات على المعطيات المصحّحة. قسيمة الراتب التي لم تُرسل بعد يمكن حذفها وإنشاؤها من جديد. أما القسيمة التي وقّعت عليها العاملة فلا يمكن تغييرها حفاظًا على حقوقها، ويُصحَّح الفرق في قسيمة الشهر التالي.",
+     "src": {
+      "name": "ONE2ONE",
+      "url": "https://one2onecaregiver.com/"
      }
     }
    ],
