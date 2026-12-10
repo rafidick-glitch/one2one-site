@@ -1787,6 +1787,26 @@
       "name": "ONE2ONE",
       "url": "https://one2onecaregiver.com/"
      }
+    },
+    {
+     "id": 243,
+     "s": 2,
+     "q": "למי פונים בשאלות על בקשת היתר הסיעוד?",
+     "a": "לרשות האוכלוסין, מינהל עובדים זרים, בטופס המקוון \"פניות בנושא סיעוד\". בשלב הראשון ממלאים מספר זהות, שם, טלפון נייד, דוא\"ל וקרבה למטופל, ובשלב השני את פרטי הפנייה.",
+     "src": {
+      "name": "רשות האוכלוסין – פניות בנושא סיעוד",
+      "url": "https://govforms.gov.il/mw/forms/contactsiud@piba.gov.il"
+     }
+    },
+    {
+     "id": 244,
+     "s": 6,
+     "q": "מה עושים אם חוששים שיקירנו סובל מהזנחה או מפגיעה?",
+     "a": "במקרה חירום מתקשרים מיד למשטרה (100) או למגן דוד אדום (101). רשות האוכלוסין פרסמה למעסיקים ולבני משפחה מדריך לזיהוי סימני התעללות בזקנים והזנחתם ולדרכי ההתערבות, ואפשר לפנות אליה גם בטופס \"פניות בנושא סיעוד\". חשוב לזכור: פגיעה יכולה לבוא מכל אדם בסביבה, ורוב המטפלות מטפלות במסירות.",
+     "src": {
+      "name": "רשות האוכלוסין – זיהוי התעללות בזקנים והזנחתם",
+      "url": "https://www.gov.il/he/pages/identification_fee_violence_against_elderly"
+     }
     }
    ],
    "ui": {
@@ -3591,6 +3611,26 @@
      "src": {
       "name": "ONE2ONE",
       "url": "https://one2onecaregiver.com/"
+     }
+    },
+    {
+     "id": 243,
+     "s": 2,
+     "q": "Who do we contact with questions about the nursing permit application?",
+     "a": "The Population Authority, Foreign Workers Administration, through the online \"Nursing inquiries\" form. In the first step you fill in ID number, name, mobile phone, email and relation to the patient; in the second, the details of your request.",
+     "src": {
+      "name": "Population Authority – Nursing inquiries (Hebrew)",
+      "url": "https://govforms.gov.il/mw/forms/contactsiud@piba.gov.il"
+     }
+    },
+    {
+     "id": 244,
+     "s": 6,
+     "q": "What do we do if we fear our loved one is being neglected or harmed?",
+     "a": "In an emergency call the Police (100) or Magen David Adom (101) right away. The Population Authority published a guide for employers and families on recognising signs of abuse and neglect of older people and on how to intervene, and you can also contact it through the \"Nursing inquiries\" form. Remember: harm can come from anyone around, and most caregivers care with devotion.",
+     "src": {
+      "name": "Population Authority – Identifying abuse and neglect of older people (Hebrew)",
+      "url": "https://www.gov.il/he/pages/identification_fee_violence_against_elderly"
      }
     }
    ],
@@ -5397,6 +5437,26 @@
       "name": "ONE2ONE",
       "url": "https://one2onecaregiver.com/"
      }
+    },
+    {
+     "id": 243,
+     "s": 2,
+     "q": "Куда обращаться с вопросами о заявлении на разрешение по уходу?",
+     "a": "В Управление по делам населения, отдел иностранных работников, через онлайн-форму «Обращения по вопросам ухода». На первом шаге указывают номер удостоверения личности, имя, мобильный телефон, e-mail и степень родства с подопечным, на втором – суть обращения.",
+     "src": {
+      "name": "Управление по делам населения – обращения по вопросам ухода (на иврите)",
+      "url": "https://govforms.gov.il/mw/forms/contactsiud@piba.gov.il"
+     }
+    },
+    {
+     "id": 244,
+     "s": 6,
+     "q": "Что делать, если мы опасаемся, что нашим близким пренебрегают или причиняют вред?",
+     "a": "В экстренном случае сразу звоните в полицию (100) или в Маген Давид Адом (101). Управление по делам населения выпустило для работодателей и семей руководство по распознаванию признаков насилия над пожилыми людьми и пренебрежения ими и по способам вмешательства; обратиться в Управление можно и через форму «Обращения по вопросам ухода». Помните: вред может исходить от любого человека рядом, а большинство сиделок ухаживают с преданностью.",
+     "src": {
+      "name": "Управление по делам населения – распознавание насилия над пожилыми (на иврите)",
+      "url": "https://www.gov.il/he/pages/identification_fee_violence_against_elderly"
+     }
     }
    ],
    "ui": {
@@ -7201,6 +7261,26 @@
      "src": {
       "name": "ONE2ONE",
       "url": "https://one2onecaregiver.com/"
+     }
+    },
+    {
+     "id": 243,
+     "s": 2,
+     "q": "إلى من نتوجّه بأسئلة حول طلب تصريح التمريض؟",
+     "a": "إلى سلطة السكان، إدارة العمال الأجانب، عبر النموذج الإلكتروني «توجّهات بشأن التمريض». في المرحلة الأولى تُعبّأ رقم الهوية والاسم والهاتف المحمول والبريد الإلكتروني وصلة القرابة بالمريض، وفي الثانية تفاصيل التوجّه.",
+     "src": {
+      "name": "سلطة السكان – توجّهات بشأن التمريض (بالعبرية)",
+      "url": "https://govforms.gov.il/mw/forms/contactsiud@piba.gov.il"
+     }
+    },
+    {
+     "id": 244,
+     "s": 6,
+     "q": "ماذا نفعل إذا خشينا أن عزيزنا يتعرّض للإهمال أو للأذى؟",
+     "a": "في حالة الطوارئ اتصلوا فورًا بالشرطة (100) أو بنجمة داود الحمراء (101). نشرت سلطة السكان لأصحاب العمل والعائلات دليلاً للتعرّف على علامات الإساءة لكبار السن وإهمالهم وعلى طرق التدخل، ويمكن التوجّه إليها أيضًا عبر نموذج «توجّهات بشأن التمريض». تذكّروا: الأذى قد يأتي من أي شخص في المحيط، ومعظم مقدّمات الرعاية يعتنين بإخلاص.",
+     "src": {
+      "name": "سلطة السكان – التعرّف على الإساءة لكبار السن (بالعبرية)",
+      "url": "https://www.gov.il/he/pages/identification_fee_violence_against_elderly"
      }
     }
    ],
