@@ -32,6 +32,18 @@ def lang_of(p: pathlib.Path) -> str:
         return "ru" if stem == "ru" else "en"   # help form exists in he/en/ru/ar only
     return "he"
 
+
+# Small "❓ Q&A" button at the top of every step page of the ten-step guide (owner 10.12.2026).
+TSTART, TEND = "<!--o2o-qa-top-->", "<!--/o2o-qa-top-->"
+def is_step_page(p):
+    return re.match(r"^(Step\w+|D\d\w*|Path|DPath)\.html$", p.name) is not None
+def qa_top(lg):
+    return (TSTART + f'<a href="{QA_URL.format(lg)}" class="o2o-qa-top" style="margin-inline-start:auto;margin-inline-end:18px;'
+            'font-size:15px;font-weight:700;text-decoration:none;color:#1F5F8B;border:1.5px solid #9CC3E0;background:#F3F8FC;'
+            f'border-radius:999px;padding:5px 14px;white-space:nowrap">❓ {QA[lg]}</a>'
+            '<style>@media(max-width:700px){header:has(.o2o-qa-top){flex-wrap:wrap;row-gap:10px}'
+            '.o2o-qa-top{order:3;margin:0 auto!important}}</style>' + TEND)
+
 START, END = "<!--o2o-foot-->", "<!--/o2o-foot-->"
 changed = 0
 for p in sorted(ROOT.rglob("*.html")):
@@ -42,6 +54,10 @@ for p in sorted(ROOT.rglob("*.html")):
     help_a = f'<a href="{HELP.format(lg)}">{help_t}</a>'
     s = re.sub(re.escape(START) + r".*?" + re.escape(END) + r"\n?", "", s, flags=re.S)
     s = re.sub(re.escape(HSTART) + r".*?" + re.escape(HEND) + r"\n?", "", s, flags=re.S)
+    s = re.sub(re.escape(TSTART) + r".*?" + re.escape(TEND), "", s, flags=re.S)
+    if is_step_page(p) and "</header>" in s:
+        m = re.search(r"(<a [^>]*>[^<]*</a>)(\s*</header>)", s)
+        if m: s = s[:m.start()] + qa_top(lg) + s[m.start():]
     if "</head>" in s: s = s.replace("</head>", HEAD + "</head>", 1)
     phone_a = f'<a href="#" onclick="window.O2O_INSTALL&&O2O_INSTALL.open();return false">{PHONE[lg]}</a>'
     qa_a = f'<a href="{QA_URL.format(lg)}">❓ {QA[lg]}</a>'
