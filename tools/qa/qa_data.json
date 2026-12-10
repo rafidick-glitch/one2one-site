@@ -358,7 +358,7 @@
      "id": 32,
      "s": 2,
      "q": "כמה גובות הלשכות מהמשפחה?",
-     "a": "עד {{bureau_monthly_fee_max}} ₪ לחודש (כולל מע\"מ), ועוד עד {{bureau_placement_fee_max}} ₪ פעם אחת על השמת עובדת. בשנה שאחרי ההשמה אסור לגבות תשלום נוסף מעבר לחודשי, גם אם הושמה עובדת נוספת.",
+     "a": "עד {{bureau_monthly_fee_max}} ₪ לחודש (כולל מע\"מ), ועוד עד {{bureau_placement_fee_max}} ₪ פעם אחת על השמת עובדת. בשנה שאחרי ההשמה אסור לגבות תשלום נוסף מעבר לחודשי, גם אם הושמה עובדת נוספת. בפועל, אחרי הרישום בלשכה יש 7 ימי ניסיון עם העובדת, ורק אחריהם משלמים את דמי ההשמה ואת דמי הטיפול ({{bureau_monthly_fee_max}} ₪ לחודש, כלומר עד 840 ₪ לשנה). תשלום שנתי מראש רק בהסכמתכם בכתב. בודקים שזה כתוב בהסכם עם הלשכה.",
      "src": {
       "name": "רשות האוכלוסין – תשלומי מטופל ללשכה",
       "url": "https://www.gov.il/BlobFolder/policy/alon_siud_payment/he/payment_siud.pdf"
@@ -1827,16 +1827,6 @@
       "name": "רשות האוכלוסין – ריענון בעניין גביית דמי השמה וטיפול",
       "url": "https://www.gov.il/he/pages/employment_fees_for_employers_in_caregiving_201020"
      }
-    },
-    {
-     "id": 247,
-     "s": 3,
-     "q": "איפה רואים את תוקף הוויזה (אשרת עבודה ב/1) של העובדת?",
-     "a": "בדרכון של העובדת, על מדבקת הוויזה שהדביקה רשות האוכלוסין וההגירה באחד מדפי הדרכון הפנימיים. מחפשים מדבקה מלבנית צבעונית (בדרך כלל בגווני כחול, סגול או ירוק) עם סמל מדינת ישראל והכותרת \"אשרה ורישיון ישיבה\" (Visa / Permit of Stay) מסוג ב/1 (B/1). על המדבקה מופיעים שני תאריכים: \"מיום\" (From) – תאריך ההנפקה, ו\"עד יום\" (Until) – זה תוקף הוויזה הנוכחי. את התאריך שליד \"עד יום\" רושמים בתיק העובדת בשדה \"תוקף אשרת עבודה (B1)\", והמערכת תזכיר לכם לפני שהוא פג.",
-     "src": {
-      "name": "רשות האוכלוסין וההגירה – מידע על עובדים זרים",
-      "url": "https://www.gov.il/he/service/foreign_workers_data_files"
-     }
     }
    ],
    "ui": {
@@ -2213,7 +2203,7 @@
      "id": 32,
      "s": 2,
      "q": "How much do the bureaus charge the family?",
-     "a": "Up to ₪{{bureau_monthly_fee_max}} a month (including VAT), plus up to ₪{{bureau_placement_fee_max}} once for placing a caregiver. In the year after the placement no additional payment beyond the monthly fee may be charged, even if another caregiver was placed.",
+     "a": "Up to ₪{{bureau_monthly_fee_max}} a month (including VAT), plus up to ₪{{bureau_placement_fee_max}} once for placing a caregiver. In the year after the placement no additional payment beyond the monthly fee may be charged, even if another caregiver was placed. In practice, after registering with the bureau there are 7 trial days with the caregiver, and only after them do you pay the placement fee and the handling fee (₪{{bureau_monthly_fee_max}} a month, i.e. up to ₪840 a year). Paying a year in advance only with your written consent. Check that this is written in your agreement with the bureau.",
      "src": {
       "name": "רשות האוכלוסין – תשלומי מטופל ללשכה",
       "url": "https://www.gov.il/BlobFolder/policy/alon_siud_payment/he/payment_siud.pdf"
@@ -3682,16 +3672,6 @@
       "name": "Population Authority – placement and service fees (Hebrew)",
       "url": "https://www.gov.il/he/pages/employment_fees_for_employers_in_caregiving_201020"
      }
-    },
-    {
-     "id": 247,
-     "s": 3,
-     "q": "Where do I see the caregiver's visa (B/1 work visa) expiry date?",
-     "a": "In the caregiver's passport, on the visa sticker that the Population and Immigration Authority placed on one of the inside pages. Look for a rectangular colored sticker (usually blue, purple or green) with the State of Israel emblem and the heading \"Visa / Permit of Stay\" (in Hebrew: אשרה ורישיון ישיבה), type B/1. The sticker shows two dates: \"From\" – the issue date, and \"Until\" – this is the current visa expiry date. Enter the \"Until\" date in the worker file in the \"Work visa (B1) expiry\" field, and the system will remind you before it expires.",
-     "src": {
-      "name": "Population and Immigration Authority – foreign workers information",
-      "url": "https://www.gov.il/he/service/foreign_workers_data_files"
-     }
     }
    ],
    "ui": {
@@ -4068,7 +4048,7 @@
      "id": 32,
      "s": 2,
      "q": "Сколько бюро берут с семьи?",
-     "a": "До {{bureau_monthly_fee_max}} ₪ в месяц (включая НДС) и до {{bureau_placement_fee_max}} ₪ единовременно за трудоустройство работницы. В течение года после трудоустройства нельзя брать дополнительную плату сверх ежемесячной, даже если была трудоустроена ещё одна работница.",
+     "a": "До {{bureau_monthly_fee_max}} ₪ в месяц (включая НДС) и до {{bureau_placement_fee_max}} ₪ единовременно за трудоустройство работницы. В течение года после трудоустройства нельзя брать дополнительную плату сверх ежемесячной, даже если была трудоустроена ещё одна работница. На практике после регистрации в бюро есть 7 пробных дней с сиделкой, и только после них платят за трудоустройство и за обслуживание ({{bureau_monthly_fee_max}} ₪ в месяц, то есть до 840 ₪ в год). Оплата за год вперёд – только с вашего письменного согласия. Проверьте, что это записано в договоре с бюро.",
      "src": {
       "name": "רשות האוכלוסין – תשלומי מטופל ללשכה",
       "url": "https://www.gov.il/BlobFolder/policy/alon_siud_payment/he/payment_siud.pdf"
@@ -5537,16 +5517,6 @@
       "name": "Управление по делам населения – плата частным бюро (на иврите)",
       "url": "https://www.gov.il/he/pages/employment_fees_for_employers_in_caregiving_201020"
      }
-    },
-    {
-     "id": 247,
-     "s": 3,
-     "q": "Где посмотреть срок действия визы (рабочей визы B/1) работницы?",
-     "a": "В паспорте работницы, на визовой наклейке, которую Управление по делам населения и иммиграции наклеило на одну из внутренних страниц паспорта. Ищите прямоугольную цветную наклейку (обычно синих, фиолетовых или зелёных оттенков) с гербом Государства Израиль и заголовком «Visa / Permit of Stay» (на иврите: אשרה ורישיון ישיבה), тип B/1. На наклейке две даты: «From» – дата выдачи, и «Until» – это текущий срок действия визы. Дату рядом с «Until» внесите в карточку работницы в поле «Срок рабочей визы (B1)», и система напомнит вам до окончания срока.",
-     "src": {
-      "name": "Управление по делам населения и иммиграции – информация об иностранных работниках",
-      "url": "https://www.gov.il/he/service/foreign_workers_data_files"
-     }
     }
    ],
    "ui": {
@@ -5923,7 +5893,7 @@
      "id": 32,
      "s": 2,
      "q": "كم تتقاضى المكاتب من العائلة؟",
-     "a": "حتى {{bureau_monthly_fee_max}} ₪ شهرياً (شامل ضريبة القيمة المضافة)، وحتى {{bureau_placement_fee_max}} ₪ مرة واحدة لتنسيب عاملة. في السنة التي تلي التنسيب يُمنع تقاضي أي دفعة إضافية فوق الشهرية، حتى لو نُسّبت عاملة أخرى.",
+     "a": "حتى {{bureau_monthly_fee_max}} ₪ شهرياً (شامل ضريبة القيمة المضافة)، وحتى {{bureau_placement_fee_max}} ₪ مرة واحدة لتنسيب عاملة. في السنة التي تلي التنسيب يُمنع تقاضي أي دفعة إضافية فوق الشهرية، حتى لو نُسّبت عاملة أخرى. عمليًا، بعد التسجيل لدى المكتب هناك 7 أيام تجربة مع العاملة، وفقط بعدها تُدفع رسوم التنسيب ورسوم الخدمة ({{bureau_monthly_fee_max}} ₪ شهريًا، أي حتى 840 ₪ سنويًا). الدفع لسنة مقدّمًا فقط بموافقتكم الخطية. تأكّدوا أن ذلك مكتوب في الاتفاق مع المكتب.",
      "src": {
       "name": "רשות האוכלוסין – תשלומי מטופל ללשכה",
       "url": "https://www.gov.il/BlobFolder/policy/alon_siud_payment/he/payment_siud.pdf"
@@ -7391,16 +7361,6 @@
      "src": {
       "name": "سلطة السكان – رسوم التوظيف والمعالجة (بالعبرية)",
       "url": "https://www.gov.il/he/pages/employment_fees_for_employers_in_caregiving_201020"
-     }
-    },
-    {
-     "id": 247,
-     "s": 3,
-     "q": "أين أجد تاريخ انتهاء تأشيرة العاملة (تأشيرة العمل ب/1)؟",
-     "a": "في جواز سفر العاملة، على ملصق التأشيرة الذي ألصقته سلطة السكان والهجرة على إحدى الصفحات الداخلية للجواز. ابحثوا عن ملصق ملوّن مستطيل (عادةً بدرجات الأزرق أو البنفسجي أو الأخضر) يحمل شعار دولة إسرائيل والعنوان \"Visa / Permit of Stay\" (بالعبرية: אשרה ורישיון ישיבה) من نوع B/1. يظهر على الملصق تاريخان: \"From\" – تاريخ الإصدار، و\"Until\" – وهذا هو تاريخ انتهاء التأشيرة الحالي. سجّلوا التاريخ بجانب \"Until\" في ملف العاملة في حقل \"انتهاء تأشيرة العمل (B1)\"، وسيذكّركم النظام قبل انتهائها.",
-     "src": {
-      "name": "سلطة السكان والهجرة – معلومات عن العمال الأجانب",
-      "url": "https://www.gov.il/he/service/foreign_workers_data_files"
      }
     }
    ],
