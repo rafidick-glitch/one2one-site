@@ -45,12 +45,15 @@
 <section class="calc" aria-labelledby="h-in">
 <h2 id="h-in">1. הפרטים שלכם</h2>
 <div class="row"><label for="base">שכר בסיס חודשי (ברוטו)<span class="hint">לא פחות משכר המינימום: <b id="minw">6,443.85</b> ₪</span></label><input id="base" type="number" inputmode="decimal" min="0" step="1"></div>
-<div class="row"><label for="rest">כמה ימי מנוחה (שבתות) בחודש היא עובדת?<span class="hint">על כל יום מנוחה שהיא עובדת משלמים 150% משכר יום ועוד שעה</span></label><select id="rest"><option value="0">0 – לא עובדת שבתות</option><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+<div class="row"><label for="rest">כמה ימי מנוחה (שבתות) בחודש היא עובדת?<span class="hint">על כל יום מנוחה שהיא עובדת משלמים 150% משכר יום ועוד שעה</span></label><select id="rest"><option value="0">0 – לא עובדת שבתות</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div>
 <div class="row"><label for="month">באיזה חודש העסקה אתם?<span class="hint">הפרשה לפנסיה מתחילה מהחודש השביעי</span></label><select id="month"><option value="1">חודשים 1–6</option><option value="7" selected>מהחודש השביעי</option></select></div>
 <div class="row"><label for="level">רמת גמלת הסיעוד מביטוח לאומי<span class="hint">בהעסקה ישירה, הגמלה ניתנת בכסף</span></label><select id="level"><option value="0">אין גמלה / לא ידוע</option><option value="1">רמה 1</option><option value="2">רמה 2</option><option value="3">רמה 3</option><option value="4">רמה 4</option><option value="5">רמה 5</option><option value="6">רמה 6</option></select></div>
 <div class="row"><label for="housing">ניכוי מגורים (לא חובה)<span class="hint">מותר לנכות עד התקרה לפי האזור</span></label><select id="housing"><option value="">בלי ניכוי</option><option value="housing_cap_tel_aviv">תל אביב</option><option value="housing_cap_jerusalem">ירושלים</option><option value="housing_cap_center">מרכז</option><option value="housing_cap_north_south">חיפה, צפון ודרום</option></select></div>
 <div class="row"><label for="med">ניכוי השתתפות בביטוח רפואי (לא חובה)<span class="hint">עד מחצית מעלות הפוליסה, ולא יותר מ-<b id="medcap">168.80</b> ₪ בחודש</span></label><span style="display:inline-flex;align-items:center;gap:8px"><span id="medok" style="display:none;color:#0a7d3c;font-weight:600;white-space:nowrap">✓ בחרתם לנכות</span><input id="med" type="checkbox"></span></div>
 <div class="row"><label for="ins">כמה עולה לכם פוליסת הביטוח הרפואי בחודש?<span class="hint">אם לא ידוע, השאירו 0. חובה לבטח אותה</span></label><input id="ins" type="number" inputmode="decimal" min="0" step="1" value="0"></div>
+<div class="row"><label for="bmon">דמי טיפול חודשיים ללשכה הפרטית (תאגיד)<span class="hint">ההרשמה בלשכה פרטית מורשית היא חובה. מותר לגבות עד <b id="bmax">70</b> ₪ לחודש, כולל מע״מ</span></label><input id="bmon" type="number" inputmode="decimal" min="0" step="1"></div>
+<div class="row"><label for="bplace">דמי השמה חד־פעמיים ללשכה הפרטית<span class="hint">עד <b id="pmax">2,000</b> ₪ כולל מע״מ, פעם אחת – גם אם מצאתם את המטפלת בעצמכם</span></label><input id="bplace" type="number" inputmode="decimal" min="0" step="1"></div>
+<div class="warn" id="w-bureau">הסכום גבוה מהתקרה שרשות האוכלוסין מתירה ללשכה לגבות.</div>
 <div class="warn" id="w-min">השכר שהזנתם נמוך משכר המינימום. אסור לשלם פחות משכר המינימום, והחישוב נעשה לפי שכר המינימום.</div>
 <div class="warn" id="w-25">הניכויים יחד מוגבלים ל-25% מהשכר, ולכן החישוב מנכה רק עד התקרה.</div>
 </section>
@@ -63,6 +66,7 @@
 <div class="row"><b>לתשלום לעובדת</b><span class="v" id="r-net"></span></div>
 <div class="row"><span>ביטוח לאומי מעסיק (<span id="nir">3.6</span>%)</span><span class="v" id="r-ni"></span></div>
 <div class="row"><span>פוליסת ביטוח רפואי</span><span class="v" id="r-ins"></span></div>
+<div class="row"><span>דמי טיפול ללשכה הפרטית</span><span class="v" id="r-bmon"></span></div>
 </section>
 
 <section class="calc res" aria-labelledby="h-save">
@@ -72,10 +76,11 @@
 <div class="row"><span>דמי הבראה (5 ימים בשנה הראשונה, משולמים אחרי שנה מלאה)</span><span class="v" id="r-conv"></span></div>
 </section>
 
+<section class="calc res" aria-labelledby="h-once"><h2 id="h-once">תשלום חד־פעמי בתחילת ההעסקה</h2><div class="row"><span>דמי השמה ללשכה הפרטית<span class="sub"> – אם ההעסקה מסתיימת בתוך שנה (לא בגלל פטירה או מעבר לבית אבות), מגיע לכם עובד חלופי או החזר יחסי. <a href="https://www.gov.il/he/pages/employment_fees_for_employers_in_caregiving_201020" target="_blank" rel="noopener">רשות האוכלוסין</a></span></span><span class="v" id="r-bplace"></span></div></section>
 <div class="total"><span>עלות חודשית כוללת</span><span class="v" id="r-total"></span></div>
 <div class="total alt" id="t-out"><span>מהכיס, אחרי גמלת הסיעוד (<span id="r-ben"></span>)</span><span class="v" id="r-out"></span></div>
 
-<div class="note">החישוב הוא הערכה כללית ואינו ייעוץ משפטי או חשבונאי. הוא לא כולל עבודה בחגים (9 ימי חג בשנה, משולמים בנוסף), דמי כיס, החזרי הוצאות, ניכויי מס של העובדת או הסכמים טובים מהחוק. חופשה, ימי מחלה וחגים בתשלום כבר כלולים בשכר החודשי. סכומים שמגיעים לעובדת מעוגלים כלפי מעלה לשקל שלם.</div>
+<div class="note">החישוב הוא הערכה כללית ואינו ייעוץ משפטי או חשבונאי. דמי ההשמה החד־פעמיים מוצגים בנפרד ואינם בעלות החודשית. הוא לא כולל עבודה בחגים (9 ימי חג בשנה, משולמים בנוסף), דמי כיס, החזרי הוצאות, ניכויי מס של העובדת או הסכמים טובים מהחוק. חופשה, ימי מחלה וחגים בתשלום כבר כלולים בשכר החודשי. סכומים שמגיעים לעובדת מעוגלים כלפי מעלה לשקל שלם.</div>
 
 <div class="cta"><b style="font-size:21px">חישוב נוח ומעקב חודשי באמצעות <a href="https://app.one2onecaregiver.com/?lang=he">מערכת ONE2ONE</a></b><br>מערכת הניהול של ONE2ONE מחשבת שכר, תלוש בשפת העובדת, חופשה, חגים וגמר חשבון לפי החוק, ושומרת על הזכויות של שני הצדדים.<div class="actions"><a class="btn" href="https://app.one2onecaregiver.com/?lang=he">כניסה למערכת ONE2ONE</a><a class="btn" href="https://app.one2onecaregiver.com/register?lang=he">הרשמה למערכת</a><a class="btn" href="/qa/he/">שאלות ותשובות</a></div></div>
 <p class="gnote">לשם הנוחות, המטפלת מוזכרת באתר בלשון נקבה והמטופל בלשון זכר – הכול מיועד לנשים ולגברים כאחד.</p>
@@ -84,11 +89,11 @@
 <script>
 (function(){
 /* Defaults = the values table at build time; replaced by the live admin values (app /_api/public-values). */
-var V={minimum_wage_monthly:6443.85,national_insurance_employer_rate:3.6,pension_employer_component_rate:6.5,severance_reserve_rate_conservative:8.33,convalescence_day_rate_2026:451.5,medical_insurance_deduction_cap:168.8,weekly_rest_pay_rate:150,daily_wage_divisor:25,hourly_wage_divisor:182,housing_cap_tel_aviv:1257,housing_cap_jerusalem:1095,housing_cap_center:1030,housing_cap_north_south:999,care_cash_level_1:1708,care_cash_level_2:2484,care_cash_level_3:3478,care_cash_level_4:4471,care_cash_level_5:5465,care_cash_level_6:6458};
+var V={minimum_wage_monthly:6443.85,national_insurance_employer_rate:3.6,pension_employer_component_rate:6.5,severance_reserve_rate_conservative:8.33,convalescence_day_rate_2026:451.5,medical_insurance_deduction_cap:168.8,weekly_rest_pay_rate:150,daily_wage_divisor:25,hourly_wage_divisor:182,housing_cap_tel_aviv:1257,housing_cap_jerusalem:1095,housing_cap_center:1030,housing_cap_north_south:999,bureau_monthly_fee_max:70,bureau_placement_fee_max:2000,care_cash_level_1:1708,care_cash_level_2:2484,care_cash_level_3:3478,care_cash_level_4:4471,care_cash_level_5:5465,care_cash_level_6:6458};
 var $=function(i){return document.getElementById(i)};
 var fmt=function(x){return Math.round(x).toLocaleString("he-IL")+" ₪"};
 var up=function(x){return Math.ceil(x-1e-9)+0};
-var base=$("base"),touched=false;
+var base=$("base"),touched=false,btouched=false;
 function calc(){
   var minw=V.minimum_wage_monthly; $("minw").textContent=minw.toLocaleString("he-IL",{minimumFractionDigits:2});
   $("medcap").textContent=V.medical_insurance_deduction_cap.toLocaleString("he-IL",{minimumFractionDigits:2});
@@ -103,15 +108,18 @@ function calc(){
   $("w-25").style.display=ded>cap?"block":"none"; if(ded>cap) ded=cap; ded=Math.floor(ded);
   var ni=gross*V.national_insurance_employer_rate/100;
   var sev=b*V.severance_reserve_rate_conservative/100, pen=+$("month").value>=7?b*V.pension_employer_component_rate/100:0, conv=5*V.convalescence_day_rate_2026/12;
-  var total=gross-ded+ni+ins+sev+pen+conv, lv=+$("level").value, ben=lv?V["care_cash_level_"+lv]:0;
+  var bmax=V.bureau_monthly_fee_max,pmax=V.bureau_placement_fee_max; $("bmax").textContent=bmax; $("pmax").textContent=pmax.toLocaleString("he-IL");
+  if(!btouched&&$("bmon").value==="")$("bmon").value=bmax; if(!btouched&&$("bplace").value==="")$("bplace").value=pmax;
+  var bmon=Math.max(0,parseFloat($("bmon").value)||0), bplace=Math.max(0,parseFloat($("bplace").value)||0); $("w-bureau").style.display=(bmon>bmax||bplace>pmax)?"block":"none";
+  var total=gross-ded+ni+ins+bmon+sev+pen+conv, lv=+$("level").value, ben=lv?V["care_cash_level_"+lv]:0;
   $("r-base").textContent=fmt(up(b)); $("r-rest").textContent=fmt(restPay); $("r-ded").textContent=(ded?"−":"")+fmt(ded);
-  $("r-net").textContent=fmt(gross-ded); $("r-ni").textContent=fmt(ni); $("r-ins").textContent=fmt(ins);
+  $("r-net").textContent=fmt(gross-ded); $("r-ni").textContent=fmt(ni); $("r-ins").textContent=fmt(ins); $("r-bmon").textContent=fmt(bmon); $("r-bplace").textContent=fmt(bplace);
   $("r-sev").textContent=fmt(sev); $("r-pen").textContent=pen?fmt(pen):"–"; $("r-conv").textContent=fmt(conv);
   $("r-total").textContent=fmt(total); $("t-out").style.display=lv?"flex":"none"; $("r-ben").textContent=lv?fmt(ben):""; $("r-out").textContent=fmt(Math.max(0,total-ben));
 }
-["base","rest","month","level","housing","med","ins"].forEach(function(i){var e=$(i);e.addEventListener("input",function(){if(i==="base")touched=true;calc()});e.addEventListener("change",calc)});
+["base","rest","month","level","housing","med","ins","bmon","bplace"].forEach(function(i){var e=$(i);e.addEventListener("input",function(){if(i==="base")touched=true;if(i==="bmon"||i==="bplace")btouched=true;calc()});e.addEventListener("change",calc)});
 calc();
-fetch("https://app.one2onecaregiver.com/_api/public-values").then(function(r){return r.json()}).then(function(j){var x=(j&&j.values)||{};Object.keys(V).forEach(function(k){if(x[k]&&isFinite(+x[k].v)&&+x[k].v>0)V[k]=+x[k].v});if(!touched)base.value="";calc()}).catch(function(){});
+fetch("https://app.one2onecaregiver.com/_api/public-values").then(function(r){return r.json()}).then(function(j){var x=(j&&j.values)||{};Object.keys(V).forEach(function(k){if(x[k]&&isFinite(+x[k].v)&&+x[k].v>0)V[k]=+x[k].v});if(!touched)base.value="";if(!btouched){$("bmon").value="";$("bplace").value="";}calc()}).catch(function(){});
 })();
 </script>
 <script src="/pwa/clarity.js" defer></script>
