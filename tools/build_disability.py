@@ -74,7 +74,7 @@ page("D5.html", "היתר מרשות האוכלוסין", "אנשים עם מו�
 
 # DPath.html from Path.html
 s = open(os.path.join(OUT, "Path.html"), encoding="utf-8").read()
-lis = re.findall(r"<li style.*?</li>", s, re.S)
+lis = re.findall(r"<li (?:class=\"o2o-step\" )?style.*?</li>", s, re.S)
 tmpl = lis[3]
 def li(n, href, title, sub=""):
     x = re.sub(r'(justify-content:center">)\d+(</span>)', lambda m: m.group(1) + str(n) + m.group(2), tmpl, count=1)
