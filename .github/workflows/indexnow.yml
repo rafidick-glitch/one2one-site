@@ -1,0 +1,23 @@
+# Tells Bing (and other IndexNow engines) right away which pages changed in each push to main.
+# Only pages listed in sitemap.xml are sent, so pages hidden from search are never submitted.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['public/**/*.html', 'public/sitemap.xml']
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Wait for Cloudflare to publish the new pages
+        run: sleep 150
+      - name: Send changed pages to IndexNow
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
+        run: python3 tools/indexnow.py
