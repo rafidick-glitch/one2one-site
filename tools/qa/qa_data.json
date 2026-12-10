@@ -698,7 +698,7 @@
      "id": 64,
      "s": 4,
      "q": "צריך להפריש לפנסיה?",
-     "a": "במקום פנסיה רגילה, משלמים לעובדת תשלום מיוחד. המלצת ONE2ONE היא לא להפקיד כל חודש, אלא לשמור את הכסף בצד ולשלם בסוף ההעסקה, והמערכת מראה כל חודש כמה צריך להיות שמור. משרד העבודה מזכיר שהסכומים יכולים להגיע לעשרות אלפי שקלים, וממליץ לחסוך מראש.",
+     "a": "במקום פנסיה רגילה, משלמים לעובדת תשלום מיוחד. המלצת ONE2ONE היא לא להפקיד כל חודש בחשבון העובדת, אלא לשמור את הכסף בחשבון שלכם המיועד לצורך זה ולשלם בסוף ההעסקה, והמערכת מראה כל חודש כמה צריך להיות שמור. משרד העבודה מזכיר שהסכומים יכולים להגיע לעשרות אלפי שקלים, וממליץ לחסוך מראש.",
      "src": {
       "name": "משרד העבודה – אגרת למעסיק",
       "url": "https://www.gov.il/BlobFolder/generalpage/hiring-foreign-workers/he/workers-rights_forgein-workers_letter-employers.pdf"
@@ -2503,7 +2503,7 @@
      "id": 64,
      "s": 4,
      "q": "Must pension contributions be made?",
-     "a": "Instead of a regular pension, the caregiver receives a special payment. ONE2ONE recommends not depositing every month but keeping the money aside and paying at the end of employment; the system shows each month how much should be kept. The Ministry of Labor notes that the amounts can reach tens of thousands of shekels and recommends saving in advance.",
+     "a": "Instead of a regular pension, the caregiver receives a special payment. ONE2ONE recommends not depositing every month into the worker's account, but keeping the money in an account of your own set aside for this purpose and paying at the end of employment; the system shows each month how much should be kept. The Ministry of Labor notes that the amounts can reach tens of thousands of shekels and recommends saving in advance.",
      "src": {
       "name": "משרד העבודה – אגרת למעסיק",
       "url": "https://www.gov.il/BlobFolder/generalpage/hiring-foreign-workers/he/workers-rights_forgein-workers_letter-employers.pdf"
@@ -4308,7 +4308,7 @@
      "id": 64,
      "s": 4,
      "q": "Нужно ли отчислять в пенсию?",
-     "a": "Вместо обычной пенсии работнице платят особую выплату. ONE2ONE рекомендует не вносить каждый месяц, а откладывать деньги и платить в конце работы; система каждый месяц показывает, сколько должно быть отложено. Министерство труда напоминает, что суммы могут достигать десятков тысяч шекелей, и советует копить заранее.",
+     "a": "Вместо обычной пенсии работнице платят особую выплату. ONE2ONE рекомендует не вносить каждый месяц на счёт работницы, а держать деньги на своём счёте, отдельно предназначенном для этого, и платить в конце работы; система каждый месяц показывает, сколько должно быть отложено. Министерство труда напоминает, что суммы могут достигать десятков тысяч шекелей, и советует копить заранее.",
      "src": {
       "name": "משרד העבודה – אגרת למעסיק",
       "url": "https://www.gov.il/BlobFolder/generalpage/hiring-foreign-workers/he/workers-rights_forgein-workers_letter-employers.pdf"
@@ -6113,7 +6113,7 @@
      "id": 64,
      "s": 4,
      "q": "هل يجب الإيداع للتقاعد؟",
-     "a": "بدل التقاعد العادي تُدفع للعاملة دفعة خاصة. توصية ONE2ONE هي عدم الإيداع كل شهر، بل ادّخار المال جانباً والدفع في نهاية العمل، والنظام يُظهر كل شهر كم يجب أن يكون مدّخراً. وزارة العمل تذكّر بأن المبالغ قد تصل إلى عشرات آلاف الشواقل، وتوصي بالادّخار مسبقاً.",
+     "a": "بدل التقاعد العادي تُدفع للعاملة دفعة خاصة. توصية ONE2ONE هي عدم الإيداع كل شهر في حساب العاملة، بل الاحتفاظ بالمال في حساب خاص بكم مخصّص لهذا الغرض والدفع في نهاية العمل، والنظام يُظهر كل شهر كم يجب أن يكون مدّخراً. وزارة العمل تذكّر بأن المبالغ قد تصل إلى عشرات آلاف الشواقل، وتوصي بالادّخار مسبقاً.",
      "src": {
       "name": "משרד העבודה – אגרת למעסיק",
       "url": "https://www.gov.il/BlobFolder/generalpage/hiring-foreign-workers/he/workers-rights_forgein-workers_letter-employers.pdf"
