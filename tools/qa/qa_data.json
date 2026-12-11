@@ -1556,6 +1556,16 @@
      }
     },
     {
+     "id": 250,
+     "s": 8,
+     "q": "הילד צריך שתי מטפלות. יש תוספת לגמלה?",
+     "a": "כן. מקבל גמלת ילד נכה מקבל תוספת של {{child_two_caregivers_supplement}} ₪ לחודש לגמלה, כשמתקיימים שלושה תנאים יחד:\n• רופא ביטוח לאומי קבע שמצבו הרפואי והתלות שלו מחייבים שתי מטפלות.\n• יש לו היתר מרשות האוכלוסין להעסיק שתי מטפלות.\n• הוא מעסיק בפועל שתי מטפלות.\nאת ההיתר לעובדת השנייה מבקשים מרשות האוכלוסין, ואת התוספת – מביטוח לאומי.",
+     "src": {
+      "name": "ביטוח לאומי – גמלת ילד נכה",
+      "url": "https://www.btl.gov.il/benefits/Disabled_Child/Pages/default.aspx"
+     }
+    },
+    {
      "id": 214,
      "s": 8,
      "q": "מי חותם על החוזה כשהעובדת מטפלת בילד?",
@@ -3419,6 +3429,16 @@
      "src": {
       "name": "העסקת עובד זר לטיפול בילד נכה (כל זכות)",
       "url": "https://www.kolzchut.org.il/he/%D7%94%D7%A2%D7%A1%D7%A7%D7%AA_%D7%A2%D7%95%D7%91%D7%93_%D7%96%D7%A8_%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%9C_%D7%91%D7%99%D7%9C%D7%93_%D7%A0%D7%9B%D7%94"
+     }
+    },
+    {
+     "id": 250,
+     "s": 8,
+     "q": "Our child needs two caregivers. Is there a supplement to the allowance?",
+     "a": "Yes. A child who receives the disabled child allowance gets a supplement of {{child_two_caregivers_supplement}} NIS a month to the allowance, when all three conditions are met:\n• A National Insurance doctor decided that his medical condition and dependency require two caregivers.\n• He has a Population Authority permit to employ two caregivers.\n• He actually employs two caregivers.\nThe permit for the second caregiver is requested from the Population Authority, and the supplement from National Insurance.",
+     "src": {
+      "name": "National Insurance – disabled child allowance (Hebrew)",
+      "url": "https://www.btl.gov.il/benefits/Disabled_Child/Pages/default.aspx"
      }
     },
     {
@@ -5288,6 +5308,16 @@
      }
     },
     {
+     "id": 250,
+     "s": 8,
+     "q": "Ребёнку нужны две сиделки. Есть ли надбавка к пособию?",
+     "a": "Да. Получатель пособия на ребёнка-инвалида получает надбавку {{child_two_caregivers_supplement}} ₪ в месяц к пособию, если выполнены все три условия:\n• Врач Битуах Леуми определил, что его состояние и зависимость требуют двух сиделок.\n• У него есть разрешение Управления по делам населения на найм двух сиделок.\n• Он фактически нанимает двух сиделок.\nРазрешение на вторую сиделку запрашивают в Управлении по делам населения, а надбавку – в Битуах Леуми.",
+     "src": {
+      "name": "Битуах Леуми – пособие на ребёнка-инвалида (иврит)",
+      "url": "https://www.btl.gov.il/benefits/Disabled_Child/Pages/default.aspx"
+     }
+    },
+    {
      "id": 214,
      "s": 8,
      "q": "Кто подписывает договор, когда работница ухаживает за ребёнком?",
@@ -7154,6 +7184,16 @@
      }
     },
     {
+     "id": 250,
+     "s": 8,
+     "q": "طفلنا يحتاج إلى مقدّمتَي رعاية. هل توجد إضافة للمخصّص؟",
+     "a": "نعم. من يتلقى مخصّص الطفل المعاق يحصل على إضافة {{child_two_caregivers_supplement}} ₪ شهريًا للمخصّص، عندما تتحقق ثلاثة شروط معًا:\n• قرر طبيب التأمين الوطني أن حالته الطبية وتبعيته تستلزمان مقدّمتَي رعاية.\n• لديه تصريح من سلطة السكان لتشغيل مقدّمتَي رعاية.\n• يشغّل فعلًا مقدّمتَي رعاية.\nتصريح العاملة الثانية يُطلب من سلطة السكان، والإضافة من التأمين الوطني.",
+     "src": {
+      "name": "التأمين الوطني – مخصّص الطفل المعاق (بالعبرية)",
+      "url": "https://www.btl.gov.il/benefits/Disabled_Child/Pages/default.aspx"
+     }
+    },
+    {
      "id": 214,
      "s": 8,
      "q": "من يوقّع العقد عندما تعتني العاملة بطفل؟",
@@ -8013,6 +8053,10 @@
   "care_hours_level_1_personal": {
    "v": 5.5,
    "d": 1
+  },
+  "child_two_caregivers_supplement": {
+   "v": 7182,
+   "d": 0
   }
  }
 }
