@@ -177,7 +177,9 @@ def build():
             # Owner 10.12.2026: an answer with a calculator (Q&A 249) – the calculator itself runs in the Q&A page of the system
             CALC_LABEL = {"he": "🧮 לבדיקה במחשבון", "en": "🧮 Check in the calculator", "ru": "🧮 Проверить в калькуляторе", "ar": "🧮 الفحص في الحاسبة"}
             calc_btn = (f'<p><a class="btn" href="{APP}/qa/?lang={lang}#q{qid}" style="display:inline-block">{html.escape(CALC_LABEL.get(lang, CALC_LABEL["en"]))}</a></p>'
-                        if it.get("calc") else "")
+                        if it.get("calc") else
+                        f'<p><a class="btn" href="{APP}/qa/?lang={lang}#q{it["calcLink"]}" style="display:inline-block">{html.escape(CALC_LABEL.get(lang, CALC_LABEL["en"]))}</a></p>'
+                        if it.get("calcLink") else "")
             wa = "https://wa.me/?text=" + re.sub(r"[^A-Za-z0-9\-_.~]", lambda m: "%" + "%".join(f"{b:02X}" for b in m.group(0).encode()), q_text + "\n" + canonical)
             body = (f'<div class="crumbs"><a href="{HOME[lang]}">{html.escape(t["home"])}</a> › <a href="/qa/{lang}/">{html.escape(t["all"])}</a></div>'
                     f'<div class="section">{html.escape(section)}</div><h1>{html.escape(q_text)}</h1>'
