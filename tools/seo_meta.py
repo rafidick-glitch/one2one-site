@@ -164,7 +164,15 @@ def process(rel):
         if desc:
             add.append(f'<meta property="og:description" content="{html.escape(desc)}">')
         add.append(f'<meta property="og:url" content="{canon}">')
-        add.append(f'<meta property="og:image" content="{SITE}/pwa/icon-512.png">')
+        if lang == "he" and not rel.replace("\\", "/").startswith("caregivers/"):
+            # owner 11.12.2026: a large banner when a Hebrew page is shared on WhatsApp / Facebook
+            add.append(f'<meta property="og:image" content="{SITE}/images/og-care-he.jpg">')
+            add.append('<meta property="og:image:width" content="1200">')
+            add.append('<meta property="og:image:height" content="630">')
+            add.append('<meta property="og:image:alt" content="ONE2ONE CARE – המדריך המלא להעסקת מטפלת ומערכת חכמה לניהול העסקת המטפלת">')
+            add.append('<meta name="twitter:card" content="summary_large_image">')
+        else:
+            add.append(f'<meta property="og:image" content="{SITE}/pwa/icon-512.png">')
         if lang in LOCALE:
             add.append(f'<meta property="og:locale" content="{LOCALE[lang]}">')
     if os.path.basename(rel) == "index.html" and "/" not in rel.replace("\\", "/") and "Organization" not in head:
