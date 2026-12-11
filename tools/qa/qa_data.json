@@ -289,7 +289,7 @@
      "id": 26,
      "s": 1,
      "q": "מעסיק עובדת זרה זכאי לשעות טיפול אישי מביטוח לאומי. מה זה אומר?",
-     "a": "מספר שעות הטיפול השבועיות שביטוח לאומי נותן תלוי ברמת הגמלה (1 עד 6), שנקבעת לפי הניקוד במבחן התלות. למשל, ברמה 1 – {{care_hours_level_1}} שעות טיפול בשבוע, וברמה 4 מעסיק עובדת זרה זכאי ל-{{care_hours_level_4}} שעות שבועיות של טיפול אישי. כשיש גם חברת סיעוד, השעות האלה ממומנות על ידיה, והמטופל מממן את שאר המשרה.",
+     "a": "מספר שעות הטיפול השבועיות שביטוח לאומי נותן תלוי ברמת הגמלה (1 עד 6), שנקבעת לפי הניקוד במבחן התלות. למשל, ברמה 1 – {{care_hours_level_1_personal}} שעות טיפול אישי בבית בשבוע, או שירותים בשווי {{care_hours_level_1}} יחידות שירות (בלי טיפול אישי), או הכול בכסף, וברמה 4 מעסיק עובדת זרה זכאי ל-{{care_hours_level_4}} שעות שבועיות של טיפול אישי. כשיש גם חברת סיעוד, השעות האלה ממומנות על ידיה, והמטופל מממן את שאר המשרה.",
      "src": {
       "name": "כל זכות – העסקה משותפת של עובד זר בסיעוד ע\"י המטופל וחברת הסיעוד",
       "url": "https://www.kolzchut.org.il/he/העסקה_משותפת_של_עובד_זר_בסיעוד_ע\"י_המטופל_וחברת_הסיעוד"
@@ -2155,7 +2155,7 @@
      "id": 26,
      "s": 1,
      "q": "An employer of a foreign caregiver is entitled to personal-care hours from National Insurance. What does that mean?",
-     "a": "The number of weekly care hours National Insurance gives depends on the benefit level (1 to 6), set by the score in the dependency assessment. For example, level 1 gives {{care_hours_level_1}} care hours a week, and at level 4 an employer of a foreign caregiver is entitled to {{care_hours_level_4}} weekly hours of personal care. When there is also a nursing company, it funds these hours and the patient funds the rest of the full-time job.",
+     "a": "The number of weekly care hours National Insurance gives depends on the benefit level (1 to 6), set by the score in the dependency assessment. For example, level 1 gives {{care_hours_level_1_personal}} hours of personal care at home a week, or services worth {{care_hours_level_1}} service units (without personal care), or everything in cash, and at level 4 an employer of a foreign caregiver is entitled to {{care_hours_level_4}} weekly hours of personal care. When there is also a nursing company, it funds these hours and the patient funds the rest of the full-time job.",
      "src": {
       "name": "כל זכות – העסקה משותפת של עובד זר בסיעוד ע\"י המטופל וחברת הסיעוד",
       "url": "https://www.kolzchut.org.il/he/העסקה_משותפת_של_עובד_זר_בסיעוד_ע\"י_המטופל_וחברת_הסיעוד"
@@ -4021,7 +4021,7 @@
      "id": 26,
      "s": 1,
      "q": "Работодатель иностранной сиделки имеет право на часы личного ухода от Битуах Леуми. Что это значит?",
-     "a": "Количество недельных часов ухода от Битуах Леуми зависит от уровня пособия (от 1 до 6), который определяется по баллам в проверке зависимости. Например, на уровне 1 – {{care_hours_level_1}} часов ухода в неделю, а на уровне 4 работодатель иностранной сиделки имеет право на {{care_hours_level_4}} часов личного ухода в неделю. Если есть также компания по уходу, эти часы оплачивает она, а остальную часть полной ставки оплачивает подопечный.",
+     "a": "Количество недельных часов ухода от Битуах Леуми зависит от уровня пособия (от 1 до 6), который определяется по баллам в проверке зависимости. Например, на уровне 1 – {{care_hours_level_1_personal}} часа личного ухода дома в неделю, или услуги на {{care_hours_level_1}} единиц (без личного ухода), или всё деньгами, а на уровне 4 работодатель иностранной сиделки имеет право на {{care_hours_level_4}} часов личного ухода в неделю. Если есть также компания по уходу, эти часы оплачивает она, а остальную часть полной ставки оплачивает подопечный.",
      "src": {
       "name": "כל זכות – העסקה משותפת של עובד זר בסיעוד ע\"י המטופל וחברת הסיעוד",
       "url": "https://www.kolzchut.org.il/he/העסקה_משותפת_של_עובד_זר_בסיעוד_ע\"י_המטופל_וחברת_הסיעוד"
@@ -5887,7 +5887,7 @@
      "id": 26,
      "s": 1,
      "q": "يحق لمشغّل مقدّمة رعاية أجنبية ساعات رعاية شخصية من التأمين الوطني. ماذا يعني ذلك؟",
-     "a": "عدد ساعات الرعاية الأسبوعية التي يمنحها التأمين الوطني يتعلق بمستوى المخصّصات (من 1 إلى 6)، الذي يُحدَّد حسب النقاط في فحص التبعية. مثلاً، في المستوى 1 تُمنح {{care_hours_level_1}} ساعات رعاية في الأسبوع، وفي المستوى 4 يحق لمشغّل مقدّمة رعاية أجنبية {{care_hours_level_4}} ساعة رعاية شخصية أسبوعيًا. عندما توجد أيضًا شركة تمريض، فهي تموّل هذه الساعات، ويموّل المريض باقي الوظيفة الكاملة.",
+     "a": "عدد ساعات الرعاية الأسبوعية التي يمنحها التأمين الوطني يتعلق بمستوى المخصّصات (من 1 إلى 6)، الذي يُحدَّد حسب النقاط في فحص التبعية. مثلاً، في المستوى 1 تُمنح {{care_hours_level_1_personal}} ساعات رعاية شخصية في البيت أسبوعيًا، أو خدمات بقيمة {{care_hours_level_1}} وحدات خدمة (بدون رعاية شخصية)، أو كل المخصّص نقدًا، وفي المستوى 4 يحق لمشغّل مقدّمة رعاية أجنبية {{care_hours_level_4}} ساعة رعاية شخصية أسبوعيًا. عندما توجد أيضًا شركة تمريض، فهي تموّل هذه الساعات، ويموّل المريض باقي الوظيفة الكاملة.",
      "src": {
       "name": "כל זכות – העסקה משותפת של עובד זר בסיעוד ע\"י המטופל וחברת הסיעוד",
       "url": "https://www.kolzchut.org.il/he/העסקה_משותפת_של_עובד_זר_בסיעוד_ע\"י_המטופל_וחברת_הסיעוד"
@@ -8009,6 +8009,10 @@
   "care_income_couple_half": {
    "v": 30980,
    "d": 0
+  },
+  "care_hours_level_1_personal": {
+   "v": 5.5,
+   "d": 1
   }
  }
 }
